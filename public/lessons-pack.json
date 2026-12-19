@@ -560,6 +560,850 @@
     },
     {
       "day": 4,
+      "title": "Pouvoir & Règles du jeu",
+      "lessons": [
+        {
+          "id": "d4-peaky-on-the-house",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Négociation",
+          "media_title": "Peaky Blinders",
+          "media_type": "Série",
+          "character": "Thomas Shelby",
+          "grammar_notion": "Double sens de « on the house » (offert vs racket)",
+          "highlighted_phrase": "on the house",
+          "context": "Au Garrison, Grace demande à Tommy combien il a payé le costume qu'il portera aux courses. Il répond sans hausser le ton.",
+          "quote": "I don't pay for suits. My suits are on the house, or the house burns down.",
+          "literal_meaning": "Je ne paie pas mes costumes. Mes costumes sont offerts par la maison, ou la maison brûle.",
+          "real_subtext": "Ici, on ne me facture rien : soit on m'habille, soit on disparaît. Ce n'est pas un cadeau, c'est le prix de ma protection.",
+          "rule_explanation": "« On the house » veut dire « offert par l'établissement ». Tommy détourne la formule : le « cadeau » n'existe que parce que le refus a un coût. La seconde moitié (« or the house burns down ») révèle le vrai contrat.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Dans un bar, « it's on the house » signifie normalement que…",
+              "options": [
+                "La consommation est offerte par l'établissement",
+                "Le client doit régler avant de partir",
+                "La maison refuse de servir cet alcool"
+              ],
+              "answer_index": 0,
+              "explanation": "« On the house » = aux frais de la maison, donc gratuit pour le client."
+            },
+            {
+              "prompt": "Que révèle la seconde moitié, « or the house burns down » ?",
+              "options": [
+                "Tommy plaisante sur un incendie déjà arrivé chez le tailleur",
+                "Le « cadeau » est un racket : payer, c'est éviter la sanction",
+                "Il propose d'assurer le magasin contre le feu"
+              ],
+              "answer_index": 1,
+              "explanation": "La menace transforme la politesse commerciale en règle du jeu : on offre, ou on paie autrement."
+            }
+          ],
+          "mood": "nocturne"
+        },
+        {
+          "id": "d4-hoc-turn-over-the-table",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Conflit",
+          "media_title": "House of Cards",
+          "media_type": "Série",
+          "character": "Frank Underwood",
+          "grammar_notion": "Impératif + « turn over » (renverser le cadre)",
+          "highlighted_phrase": "turn over the table",
+          "context": "Un allié se plaint que les règles d'une tractation ont été écrites contre lui. Frank le fixe, sans compassion.",
+          "quote": "If you don't like how the table is set, turn over the table.",
+          "literal_meaning": "Si tu n'aimes pas comment la table est dressée, renverse la table.",
+          "real_subtext": "Arrête de gémir dans un cadre truqué. Si les règles te désavantagent, casse le jeu au lieu de demander qu'on te serve mieux.",
+          "rule_explanation": "« The table is set » décrit un cadre déjà préparé par d'autres. « Turn over the table » n'est pas un caprice : c'est l'ordre de sortir du jeu imposé et d'en imposer un nouveau.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que désigne « how the table is set » dans cette réplique ?",
+              "options": [
+                "Le menu prévu pour le dîner officiel",
+                "Le cadre et les règles déjà posés avant la discussion",
+                "La place attribuée à Frank en bout de table"
+              ],
+              "answer_index": 1,
+              "explanation": "La table « dressée » est une métaphore du dispositif : qui parle, dans quel ordre, avec quels leviers."
+            },
+            {
+              "prompt": "Quel conseil brutal Frank donne-t-il avec « turn over the table » ?",
+              "options": [
+                "Quitter la pièce pour calmer les esprits",
+                "Accepter le cadre et négocier à la marge",
+                "Casser une négociation biaisée au lieu de s'y plier"
+              ],
+              "answer_index": 2,
+              "explanation": "Renverser la table, c'est refuser de jouer une partie dont les règles ont été écrites contre toi."
+            }
+          ],
+          "mood": "throne"
+        },
+        {
+          "id": "d4-mad-men-at-all",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Sarcasme",
+          "media_title": "Mad Men",
+          "media_type": "Série",
+          "character": "Don Draper",
+          "grammar_notion": "« At all » en fin de négation (indifférence totale)",
+          "highlighted_phrase": "at all",
+          "context": "Peggy confronte Don : elle croit qu'il la jauge, la retient, la punit. Il la regarde à peine.",
+          "quote": "I don't think about you at all.",
+          "literal_meaning": "Je ne pense pas à toi du tout.",
+          "real_subtext": "Tu n'existes même pas dans ma tête. Ton ego a inventé une attention que je ne t'ai jamais donnée.",
+          "rule_explanation": "« Not… at all » pousse la négation jusqu'au zéro absolu. Sans « at all », la phrase pourrait encore laisser une place ; avec, Don efface Peggy du champ, ce qui blesse plus qu'une insulte.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que change « at all » par rapport à « I don't think about you » ?",
+              "options": [
+                "Il adoucit la phrase pour ménager Peggy",
+                "Il ferme toute exception : l'indifférence est totale",
+                "Il indique que Don y pensera plus tard"
+              ],
+              "answer_index": 1,
+              "explanation": "« At all » après une négation signifie « absolument pas », sans reste ni nuance."
+            },
+            {
+              "prompt": "Pourquoi cette réplique frappe-t-elle l'ego plus fort qu'une critique ?",
+              "options": [
+                "Parce qu'elle nie jusqu'à l'existence de l'autre dans l'esprit de Don",
+                "Parce qu'elle promet une conversation plus tard dans la journée",
+                "Parce qu'elle reconnaît le talent de Peggy sans le dire"
+              ],
+              "answer_index": 0,
+              "explanation": "Être critiqué, c'est encore compter. Ne pas être pensé « at all », c'est être hors radar."
+            }
+          ],
+          "mood": "steel"
+        },
+        {
+          "id": "d4-margin-call-speak-as-you-might",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Bureau",
+          "media_title": "Margin Call",
+          "media_type": "Film",
+          "character": "John Tuld",
+          "grammar_notion": "« Speak as you might to » (registre forcé, politesse glaciale)",
+          "highlighted_phrase": "Speak as you might to",
+          "context": "En pleine nuit de crise, un analyste noie le comité sous le jargon. Le PDG lève une main, très calme.",
+          "quote": "Speak as you might to a young child, or a golden retriever.",
+          "literal_meaning": "Parle comme tu le ferais à un jeune enfant, ou à un golden retriever.",
+          "real_subtext": "Ton jargon me fait perdre du temps. Dis-moi le risque en mots simples, maintenant.",
+          "rule_explanation": "« As you might to » introduit une comparaison de registre : parle comme tu parlerais à…. L'image de l'enfant et du chien n'est pas une blague : c'est un ordre de tuer le jargon sans hausser la voix.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que demande vraiment Tuld avec « Speak as you might to… » ?",
+              "options": [
+                "De ralentir pour que tout le monde prenne des notes",
+                "De reformuler sans jargon, comme pour quelqu'un qui n'a pas le code",
+                "De s'adresser uniquement aux plus jeunes de la salle"
+              ],
+              "answer_index": 1,
+              "explanation": "La formule impose un changement de registre : clarté brutale, pas démonstration technique."
+            },
+            {
+              "prompt": "Quel effet produit l'ajout « or a golden retriever » ?",
+              "options": [
+                "Il détend la réunion par une touche d'humour léger",
+                "Il montre que Tuld n'a pas compris le dossier",
+                "Il humilie froidement l'analyste tout en restant poli"
+              ],
+              "answer_index": 2,
+              "explanation": "Comparer l'auditoire à un chien, dit calmement, rabaisse celui qui parlait « trop haut »."
+            }
+          ],
+          "mood": "steel"
+        },
+        {
+          "id": "d4-godfather-strictly-business",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Négociation",
+          "media_title": "The Godfather",
+          "media_type": "Film",
+          "character": "Michael Corleone",
+          "grammar_notion": "« Strictly » + « business » (masque froid d'une décision brutale)",
+          "highlighted_phrase": "strictly business",
+          "context": "Sonny veut régler un affront dans le sang, par orgueil. Michael le coupe, voix basse, presque administrative.",
+          "quote": "It's not personal, Sonny. It's strictly business.",
+          "literal_meaning": "Ce n'est pas personnel, Sonny. C'est strictement les affaires.",
+          "real_subtext": "Range ta colère. Ce coup n'a rien d'une vendetta : je le fais parce qu'il sert l'intérêt, et ça le rend encore plus froid.",
+          "rule_explanation": "« Strictly » verrouille le cadre : uniquement, sans mélange. Opposer « personal » à « business » permet de justifier un acte violent comme une décision rationnelle, donc indiscutable.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que fait Michael en séparant « personal » et « business » ?",
+              "options": [
+                "Il refuse d'agir tant que l'émotion n'est pas retombée",
+                "Il présente un coup brutal comme une décision froide et nécessaire",
+                "Il propose de laisser Sonny gérer l'affaire en famille"
+              ],
+              "answer_index": 1,
+              "explanation": "Le masque « business » retire la morale et l'affect : il ne reste que l'intérêt."
+            },
+            {
+              "prompt": "Quelle nuance ajoute « strictly » devant « business » ?",
+              "options": [
+                "Il laisse encore une place à la vengeance personnelle",
+                "Il indique que l'affaire sera jugée au tribunal",
+                "Il ferme la porte : rien d'autre que le calcul ne compte"
+              ],
+              "answer_index": 2,
+              "explanation": "« Strictly » signifie « exclusivement ». Michael interdit à Sonny de ramener l'orgueil dans la décision."
+            }
+          ],
+          "mood": "throne"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "Guerre de bureau & Coups bas",
+      "lessons": [
+        {
+          "id": "d5-prada-by-all-means",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Sarcasme",
+          "media_title": "The Devil Wears Prada",
+          "media_type": "Film",
+          "character": "Miranda Priestly",
+          "grammar_notion": "« By all means » ironique (permission = ultimatum)",
+          "highlighted_phrase": "By all means",
+          "context": "Andy avance trop lentement sur une demande urgente. Miranda ne crie pas. Elle sourit à peine.",
+          "quote": "By all means, move at a glacial pace. You know how that thrills me.",
+          "literal_meaning": "Je t'en prie, avance à un rythme glaciaire. Tu sais comme ça me ravit.",
+          "real_subtext": "Accélère immédiatement. Chaque seconde de plus est une faute, et je la note.",
+          "rule_explanation": "« By all means » est d'ordinaire une permission chaleureuse (« je t'en prie »). Dans la bouche de Miranda, suivi d'un rythme « glacial » et d'un faux plaisir (« thrills me »), c'est un ultimatum glacé.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Pris au premier degré, que signifie « By all means » ?",
+              "options": [
+                "Une interdiction formelle de continuer",
+                "Une permission polie : « je t'en prie, vas-y »",
+                "Une demande de répéter plus lentement"
+              ],
+              "answer_index": 1,
+              "explanation": "« By all means » autorise ou encourage. C'est le ton et la suite qui retournent la formule."
+            },
+            {
+              "prompt": "Pourquoi la phrase de Miranda est-elle un ultimatum, pas une permission ?",
+              "options": [
+                "Parce qu'elle encourage vraiment Andy à prendre son temps",
+                "Parce qu'elle demande un délai jusqu'au lendemain",
+                "Parce que l'ironie transforme le feu vert en menace"
+              ],
+              "answer_index": 2,
+              "explanation": "« Glacial pace » + « thrills me » rendent la permission impossible à prendre au sérieux."
+            }
+          ],
+          "mood": "sharp"
+        },
+        {
+          "id": "d5-bear-just-nodding",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Bureau",
+          "media_title": "The Bear",
+          "media_type": "Série",
+          "character": "Carmy Berzatto",
+          "grammar_notion": "Question alternative + « just » (acquiescement passif)",
+          "highlighted_phrase": "are we just nodding?",
+          "context": "En plein coup de feu, Carmy donne une consigne. Toute la ligne hoche la tête sans lever les yeux.",
+          "quote": "Every second counts. Do you understand what I'm saying, or are we just nodding?",
+          "literal_meaning": "Chaque seconde compte. Tu comprends ce que je dis, ou on se contente de hocher la tête ?",
+          "real_subtext": "Arrête de faire semblant d'avoir capté. Si tu n'as pas compris, dis-le maintenant, pas après l'erreur.",
+          "rule_explanation": "« Or » oppose deux lectures : vraie compréhension vs geste vide. « Just nodding » réduit l'acquiescement à un réflexe. Carmy refuse le oui automatique sous pression.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que dénonce Carmy avec « are we just nodding? » ?",
+              "options": [
+                "Un accord de façade : on hoche sans avoir vraiment compris",
+                "Un refus ouvert de suivre la consigne en cuisine",
+                "Un problème de timing sur le dressage des assiettes"
+              ],
+              "answer_index": 0,
+              "explanation": "Hocher la tête n'est pas comprendre. « Just » réduit le geste à un automatisme."
+            },
+            {
+              "prompt": "Pourquoi oppose-t-il « understand » et « nodding » ?",
+              "options": [
+                "Pour demander à l'équipe de parler moins fort",
+                "Pour forcer une confirmation réelle plutôt qu'un oui poli",
+                "Pour indiquer que le service est déjà terminé"
+              ],
+              "answer_index": 1,
+              "explanation": "La question alternative casse le confort du silence : il faut dire si c'est clair, ou non."
+            }
+          ],
+          "mood": "chemistry"
+        },
+        {
+          "id": "d5-succession-serve-my-interests",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Bureau",
+          "media_title": "Succession",
+          "media_type": "Série",
+          "character": "Gerri Kellman",
+          "grammar_notion": "« Serve my interests » (recadrage transactionnel)",
+          "highlighted_phrase": "serve my interests",
+          "context": "Roman supplie Gerri de l'aider contre Logan, au nom de leur lien. Elle ne hausse pas le ton.",
+          "quote": "How does it serve my interests?",
+          "literal_meaning": "En quoi cela sert-il mes intérêts ?",
+          "real_subtext": "Ton urgence n'est pas la mienne. Si tu veux mon aide, montre-moi le gain, pas l'émotion.",
+          "rule_explanation": "« Serve someone's interests » signifie servir l'avantage de quelqu'un. La question n'attend pas un discours moral : elle ramène la demande sur le terrain du calcul, et souvent la tue.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que fait Gerri en répondant « How does it serve my interests? » ?",
+              "options": [
+                "Elle accepte d'aider Roman par loyauté personnelle",
+                "Elle recadre la demande : sans gain pour elle, elle ne bouge pas",
+                "Elle demande un délai pour consulter le conseil"
+              ],
+              "answer_index": 1,
+              "explanation": "La question n'est pas naïve. Elle force l'autre à justifier la demande en termes d'intérêt, pas d'affection."
+            }
+          ],
+          "mood": "steel"
+        },
+        {
+          "id": "d5-moneyball-dont-interrupt",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Négociation",
+          "media_title": "Moneyball",
+          "media_type": "Film",
+          "character": "Billy Beane",
+          "grammar_notion": "Impératif négatif « don't interrupt » (silence stratégique)",
+          "highlighted_phrase": "don't interrupt them",
+          "context": "En pleine série, un joueur veut forcer le jeu alors que l'adversaire s'enferre tout seul. Billy le retient.",
+          "quote": "When your enemy's making mistakes, don't interrupt them.",
+          "literal_meaning": "Quand ton ennemi fait des erreurs, ne l'interromps pas.",
+          "real_subtext": "Laisse-le s'enfoncer. Si tu parles ou forces maintenant, tu lui offres une sortie.",
+          "rule_explanation": "« Don't interrupt them » n'est pas de la politesse : c'est un ordre de silence. En négociation comme sur le terrain, couper l'autre pendant qu'il se trompe, c'est souvent le sauver.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quel levier Billy active-t-il avec « don't interrupt them » ?",
+              "options": [
+                "Le silence : laisser l'adversaire aggraver sa propre erreur",
+                "L'attaque immédiate avant qu'il ne se reprenne",
+                "La demande d'un temps mort pour changer de stratégie"
+              ],
+              "answer_index": 0,
+              "explanation": "Interrompre quelqu'un qui se trompe, c'est souvent lui donner une chance de se corriger."
+            },
+            {
+              "prompt": "Pourquoi « enemy » plutôt que « opponent » durcit-il la phrase ?",
+              "options": [
+                "Il rappelle qu'il s'agit d'un match amical",
+                "Il cadre la scène comme un rapport de force, pas un échange courtois",
+                "Il indique que Billy veut arrêter le match"
+              ],
+              "answer_index": 1,
+              "explanation": "« Enemy » sort du vocabulaire sportif neutre : on ne ménage pas celui d'en face."
+            }
+          ],
+          "mood": "steel"
+        },
+        {
+          "id": "d5-house-only-variable",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Sarcasme",
+          "media_title": "House M.D.",
+          "media_type": "Série",
+          "character": "Gregory House",
+          "grammar_notion": "« The only variable » (formule sceptique, réduction froide)",
+          "highlighted_phrase": "The only variable",
+          "context": "Un patient jure qu'il dit toute la vérité. House range le dossier sans lever les yeux.",
+          "quote": "Everybody lies. The only variable is about what.",
+          "literal_meaning": "Tout le monde ment. La seule variable, c'est à propos de quoi.",
+          "real_subtext": "Je ne cherche pas si tu mens. Je cherche où. Ta sincérité affichée ne m'intéresse pas.",
+          "rule_explanation": "« The only variable » emprunte le langage scientifique pour fermer le débat : le mensonge est une constante, seul le sujet change. « About what » laisse la phrase en suspens, comme un diagnostic.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que pose House comme acquis avec « Everybody lies » ?",
+              "options": [
+                "Que ce patient en particulier a un casier judiciaire",
+                "Que le mensonge est la règle, pas l'exception à prouver",
+                "Que l'équipe médicale doit cacher le diagnostic"
+              ],
+              "answer_index": 1,
+              "explanation": "House ne discute pas la possibilité du mensonge : il la traite comme une donnée de départ."
+            },
+            {
+              "prompt": "Quel effet produit « The only variable is about what » ?",
+              "options": [
+                "Il transforme l'interrogatoire en calcul froid : où est le mensonge ?",
+                "Il admet qu'il croit finalement le patient",
+                "Il demande au patient de choisir un sujet de conversation"
+              ],
+              "answer_index": 0,
+              "explanation": "« Variable » réduit la personne à un paramètre. House ne juge plus la morale, il localise la faille."
+            }
+          ],
+          "mood": "chemistry"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "Bluff, Pression & Interrogatoire",
+      "lessons": [
+        {
+          "id": "d6-bcs-half-measures",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Conflit",
+          "media_title": "Better Call Saul",
+          "media_type": "Série",
+          "character": "Mike Ehrmantraut",
+          "grammar_notion": "« No more » + « half measures » (fin des compromis timides)",
+          "highlighted_phrase": "half measures",
+          "context": "Walter propose encore un arrangement à moitié, pour gagner du temps. Mike le coupe, sans élever la voix.",
+          "quote": "No more half measures, Walter.",
+          "literal_meaning": "Plus de demi-mesures, Walter.",
+          "real_subtext": "Tes compromis mous nous ont déjà mis en danger. Soit on va au bout, soit on arrête.",
+          "rule_explanation": "« Half measures » désigne des actions incomplètes, des solutions à moitié. « No more » ferme la porte : Mike refuse désormais tout entre-deux.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que sont des « half measures » ici ?",
+              "options": [
+                "Des décisions prises trop vite, sans réflexion",
+                "Des compromis timides qui ne règlent rien vraiment",
+                "Des mesures de sécurité déjà validées par Mike"
+              ],
+              "answer_index": 1,
+              "explanation": "Une demi-mesure donne l'illusion d'agir tout en laissant le problème entier."
+            },
+            {
+              "prompt": "Que ferme « No more » en tête de phrase ?",
+              "options": [
+                "La possibilité de continuer à négocier à moitié",
+                "Le droit de Walter de poser une question",
+                "La conversation jusqu'au lendemain matin"
+              ],
+              "answer_index": 0,
+              "explanation": "« No more » est un arrêt net : cette stratégie est terminée."
+            }
+          ],
+          "mood": "chemistry"
+        },
+        {
+          "id": "d6-joker-never-for-free",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Négociation",
+          "media_title": "The Dark Knight",
+          "media_type": "Film",
+          "character": "The Joker",
+          "grammar_notion": "« Never do it for free » (positionnement de valeur)",
+          "highlighted_phrase": "never do it for free",
+          "context": "Des hommes de main discutent d'un service rendu « pour le principe ». Le Joker sourit, comme s'il donnait un cours.",
+          "quote": "If you're good at something, never do it for free.",
+          "literal_meaning": "Si tu es bon dans quelque chose, ne le fais jamais gratuitement.",
+          "real_subtext": "Ton talent a un prix. Le brader, c'est te rendre remplaçable et perdre le rapport de force.",
+          "rule_explanation": "La condition « If you're good at something » pose la compétence comme capital. « Never do it for free » transforme ce capital en règle de négociation : pas de valeur sans contrepartie.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quel principe de négociation le Joker pose-t-il ?",
+              "options": [
+                "Il faut aider gratuitement pour se faire des alliés",
+                "Une compétence réelle ne se brade pas : elle se fait payer",
+                "Il faut cacher son talent pour surprendre l'adversaire"
+              ],
+              "answer_index": 1,
+              "explanation": "« Never do it for free » fixe un plancher : le talent n'est pas un cadeau."
+            }
+          ],
+          "mood": "nocturne"
+        },
+        {
+          "id": "d6-true-detective-wrong-questions",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Conflit",
+          "media_title": "True Detective",
+          "media_type": "Série",
+          "character": "Rust Cohle",
+          "grammar_notion": "« The wrong + nom » (renverser le cadre de l'interrogatoire)",
+          "highlighted_phrase": "the wrong questions",
+          "context": "Deux inspecteurs croient tenir Rust. Ils empilent des questions fermées. Il les regarde comme s'ils s'étaient trompés de dossier.",
+          "quote": "You're asking the wrong questions.",
+          "literal_meaning": "Vous posez les mauvaises questions.",
+          "real_subtext": "Vous croyez mener l'interrogatoire, mais vous n'avez même pas compris l'affaire. C'est moi qui vois le vrai sujet.",
+          "rule_explanation": "« The wrong questions » ne nie pas les faits : il disqualifie la méthode. En une phrase, Rust passe d'interrogé à celui qui juge la qualité de l'enquête.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que refuse Rust en disant « You're asking the wrong questions » ?",
+              "options": [
+                "De répondre, parce que le cadre même de l'interrogatoire est faux",
+                "De rester dans la pièce plus de cinq minutes",
+                "De parler anglais avec ces inspecteurs"
+              ],
+              "answer_index": 0,
+              "explanation": "Il ne discute pas une réponse : il déclare que l'angle d'attaque est hors sujet."
+            },
+            {
+              "prompt": "Comment cette phrase renverse-t-elle le rapport de force ?",
+              "options": [
+                "Elle avoue implicitement qu'il est coupable",
+                "Elle place Rust au-dessus des enquêteurs, comme s'il corrigeait leur travail",
+                "Elle demande une pause pour appeler un avocat"
+              ],
+              "answer_index": 1,
+              "explanation": "Celui qui juge les questions n'est plus seulement celui qu'on interroge."
+            }
+          ],
+          "mood": "nocturne"
+        },
+        {
+          "id": "d6-ozark-lets-not-pretend",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Négociation",
+          "media_title": "Ozark",
+          "media_type": "Série",
+          "character": "Marty Byrde",
+          "grammar_notion": "« Let's not pretend » (crever l'abcès, arrêter le faux consensus)",
+          "highlighted_phrase": "Let's not pretend",
+          "context": "Face à un interlocuteur qui parle encore de « solution gagnant-gagnant », Marty pose les mains à plat sur la table.",
+          "quote": "Let's not pretend we're both walking out of here happy.",
+          "literal_meaning": "Ne faisons pas semblant que nous sortirons tous les deux heureux d'ici.",
+          "real_subtext": "Arrête le théâtre. Quelqu'un va perdre, et tu le sais aussi bien que moi.",
+          "rule_explanation": "« Let's not pretend » coupe une fiction partagée. Marty refuse le vocabulaire du compromis heureux pour forcer une lecture lucide du rapport de force.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que casse Marty avec « Let's not pretend » ?",
+              "options": [
+                "L'illusion d'un accord où tout le monde sortirait satisfait",
+                "La possibilité de reporter la réunion à plus tard",
+                "Le secret autour d'un chiffre déjà public"
+              ],
+              "answer_index": 0,
+              "explanation": "Il refuse de jouer la comédie du win-win alors que la table est déjà déséquilibrée."
+            },
+            {
+              "prompt": "Pourquoi « walking out of here happy » est-il volontairement concret ?",
+              "options": [
+                "Pour parler de l'heure de sortie du bâtiment",
+                "Pour ramener la négociation à un résultat réel, pas à un slogan",
+                "Pour proposer de continuer dehors, au calme"
+              ],
+              "answer_index": 1,
+              "explanation": "« Walk out happy » teste le résultat final : qui part vraiment gagnant ?"
+            }
+          ],
+          "mood": "nocturne"
+        },
+        {
+          "id": "d6-whiplash-good-job",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Bureau",
+          "media_title": "Whiplash",
+          "media_type": "Film",
+          "character": "Terence Fletcher",
+          "grammar_notion": "Superlative + citation de « good job » (le compliment tiède)",
+          "highlighted_phrase": "good job",
+          "context": "Un élève attend un mot d'encouragement après une prise correcte. Fletcher range sa partition, dégoûté.",
+          "quote": "There are no two words in the English language more harmful than 'good job'.",
+          "literal_meaning": "Il n'y a pas deux mots dans la langue anglaise plus nocifs que « good job ».",
+          "real_subtext": "Ton « assez bien » m'insulte. Le compliment tiède tue l'exigence et fabrique des médiocres contents d'eux.",
+          "rule_explanation": "Fletcher isole « good job » comme une citation toxique. Le superlatif « more harmful than » transforme une formule banale de management en danger : elle arrête le travail au lieu de le pousser.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Pourquoi Fletcher s'en prend-il à « good job » plutôt qu'à une insulte ?",
+              "options": [
+                "Parce que le compliment tiède fige le niveau au lieu d'exiger mieux",
+                "Parce que l'élève a demandé une augmentation",
+                "Parce que la formule est trop familière pour un orchestre"
+              ],
+              "answer_index": 0,
+              "explanation": "« Good job » clôt l'effort. Pour Fletcher, c'est plus dangereux qu'une critique, qui force encore à progresser."
+            },
+            {
+              "prompt": "Quel effet produit « no two words… more harmful than » ?",
+              "options": [
+                "Il adoucit le propos pour ménager l'élève",
+                "Il dramatise une formule banale pour en faire un interdit absolu",
+                "Il demande à la classe de trouver un synonyme plus poli"
+              ],
+              "answer_index": 1,
+              "explanation": "Le superlatif transforme un tic de langage en faute grave. C'est une pédagogie par la peur."
+            }
+          ],
+          "mood": "sharp"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Fausse politesse & Piques sociales",
+      "lessons": [
+        {
+          "id": "d7-crown-wouldnt-dream-of",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Quotidien",
+          "media_title": "The Crown",
+          "media_type": "Série",
+          "character": "Queen Elizabeth",
+          "grammar_notion": "« Wouldn't dream of » (fausse retenue qui met l'autre en faute)",
+          "highlighted_phrase": "wouldn't dream of",
+          "context": "On insiste pour que la reine s'impose dans une affaire privée. Elle sourit, parfaitement immobile.",
+          "quote": "I wouldn't dream of imposing.",
+          "literal_meaning": "Je n'oserais même pas rêver de m'imposer.",
+          "real_subtext": "Je n'ai pas besoin d'insister. C'est toi qui es en train de manquer aux formes, pas moi.",
+          "rule_explanation": "« Wouldn't dream of + V-ing » dit qu'une action est impensable. En politesse britannique, la formule peut être sincère… ou servir à souligner, sans hausser le ton, que l'autre a déjà trop demandé.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que signifie d'ordinaire « I wouldn't dream of… » ?",
+              "options": [
+                "Je refuse même d'envisager cette action",
+                "Je compte le faire dès demain matin",
+                "Je n'ai pas compris la demande"
+              ],
+              "answer_index": 0,
+              "explanation": "« Wouldn't dream of » marque un refus net, présenté comme une évidence morale."
+            },
+            {
+              "prompt": "Dans cette scène, quel effet social produit la phrase ?",
+              "options": [
+                "Elle accepte finalement de s'imposer dans le dossier",
+                "Elle se retire avec une politesse qui laisse l'autre face à son insistance",
+                "Elle demande un délai pour consulter le gouvernement"
+              ],
+              "answer_index": 1,
+              "explanation": "La reine n'attaque pas. Elle se retire si proprement que l'insistance de l'autre devient visible."
+            }
+          ],
+          "mood": "throne"
+        },
+        {
+          "id": "d7-sherlock-see-observe",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Sarcasme",
+          "media_title": "Sherlock",
+          "media_type": "Série",
+          "character": "Sherlock Holmes",
+          "grammar_notion": "Opposition « see » / « observe » (nuance lexicale + pique)",
+          "highlighted_phrase": "You see, but you do not observe",
+          "context": "Watson décrit une scène en restant à la surface. Sherlock le coupe, déjà ailleurs.",
+          "quote": "You see, but you do not observe. The distinction is clear.",
+          "literal_meaning": "Tu vois, mais tu n'observes pas. La distinction est claire.",
+          "real_subtext": "Tes yeux fonctionnent. Ton attention, non. Tu regardes sans lire ce qui est sous ton nez.",
+          "rule_explanation": "« See » = percevoir ; « observe » = examiner avec méthode. Sherlock oppose les deux verbes pour transformer une nuance lexicale en humiliation intellectuelle.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quelle différence Sherlock pose-t-il entre « see » et « observe » ?",
+              "options": [
+                "« See » est plus formel que « observe »",
+                "« See » = percevoir ; « observe » = examiner vraiment",
+                "Les deux verbes sont interchangeables en anglais"
+              ],
+              "answer_index": 1,
+              "explanation": "Voir, c'est recevoir l'image. Observer, c'est en tirer des indices."
+            },
+            {
+              "prompt": "À quoi sert « The distinction is clear » en fin de réplique ?",
+              "options": [
+                "À inviter Watson à reformuler sa description",
+                "À clore le débat et souligner que l'autre aurait dû le savoir",
+                "À admettre que Sherlock s'est mal exprimé"
+              ],
+              "answer_index": 1,
+              "explanation": "La phrase finale n'explique plus : elle constate que l'évidence a échappé à Watson."
+            }
+          ],
+          "mood": "nocturne"
+        },
+        {
+          "id": "d7-white-lotus-bless-your-heart",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Quotidien",
+          "media_title": "The White Lotus",
+          "media_type": "Série",
+          "character": "Harper",
+          "grammar_notion": "« Bless your heart » (fausse bienveillance US)",
+          "highlighted_phrase": "Bless your heart",
+          "context": "Au bord de la piscine, quelqu'un défend encore une version naïve de l'histoire. Harper penche la tête, presque tendre.",
+          "quote": "Bless your heart, you actually believe that.",
+          "literal_meaning": "Béni soit ton cœur, tu crois vraiment ça.",
+          "real_subtext": "Pauvre naïf. Tu gobes une histoire que personne de lucide n'avalerait.",
+          "rule_explanation": "Dans le Sud des États-Unis, « Bless your heart » peut être tendre… ou signifier « pauvre idiot ». « You actually believe that » lève le doute : ici, c'est une pique, pas une consolation.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Dans ce contexte, que signifie vraiment « Bless your heart » ?",
+              "options": [
+                "Une bénédiction sincère après une mauvaise nouvelle",
+                "Une fausse compassion qui traite l'autre de naïf",
+                "Une invitation à changer de sujet poliment"
+              ],
+              "answer_index": 1,
+              "explanation": "Le ton et la suite (« you actually believe that ») transforment la formule en mépris doux."
+            },
+            {
+              "prompt": "Que souligne « actually » dans « you actually believe that » ?",
+              "options": [
+                "La stupeur : l'autre croit encore une chose invraisemblable",
+                "Le fait que la conversation a déjà eu lieu hier",
+                "Une demande de preuves écrites"
+              ],
+              "answer_index": 0,
+              "explanation": "« Actually » marque l'incrédulité : tu y crois vraiment, malgré l'évidence."
+            }
+          ],
+          "mood": "sharp"
+        },
+        {
+          "id": "d7-glass-onion-just-dumb",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Sarcasme",
+          "media_title": "Glass Onion",
+          "media_type": "Film",
+          "character": "Benoit Blanc",
+          "grammar_notion": "Correction sèche « No — it's just dumb » (dégonfler un bluff)",
+          "highlighted_phrase": "it's just dumb",
+          "context": "Quelqu'un admire encore le plan du meurtre comme un coup de génie. Blanc coupe net, presque vexé.",
+          "quote": "It's so dumb, it's brilliant. No — it's just dumb.",
+          "literal_meaning": "C'est si bête que c'en est brillant. Non — c'est juste bête.",
+          "real_subtext": "Arrête de romantiser. Il n'y a pas de génie caché : le plan est stupide, point.",
+          "rule_explanation": "« So + adjectif + it's + adjectif » fabrique un paradoxe admiratif. Blanc le reprend pour le casser : « No » annule le twist, et « just » réduit le tout à la bêtise nue.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que fait Blanc en reprenant « It's so dumb, it's brilliant » ?",
+              "options": [
+                "Il cite l'admiration des autres pour mieux la démonter",
+                "Il valide enfin le génie du plan",
+                "Il demande qu'on lui réexplique le mobile"
+              ],
+              "answer_index": 0,
+              "explanation": "Il laisse la formule briller une seconde, puis la casse."
+            },
+            {
+              "prompt": "Quel coup porte « No — it's just dumb » ?",
+              "options": [
+                "Il reconnaît que le plan était trop complexe pour lui",
+                "Il refuse le mythe du génie et ramène le plan à sa stupidité",
+                "Il propose une autre théorie plus élégante"
+              ],
+              "answer_index": 1,
+              "explanation": "« Just » interdit toute lecture brillante : il ne reste que la bêtise."
+            }
+          ],
+          "mood": "sharp"
+        },
+        {
+          "id": "d7-marriage-story-waiting-to-talk",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Quotidien",
+          "media_title": "Marriage Story",
+          "media_type": "Film",
+          "character": "Nicole",
+          "grammar_notion": "Opposition « listening » / « waiting for your turn » (faux dialogue)",
+          "highlighted_phrase": "waiting for your turn to talk",
+          "context": "En pleine dispute, Charlie hoche la tête, déjà prêt à répondre. Nicole s'arrête au milieu de sa phrase.",
+          "quote": "You're not listening, you're just waiting for your turn to talk.",
+          "literal_meaning": "Tu n'écoutes pas, tu attends juste ton tour pour parler.",
+          "real_subtext": "Tu fais semblant d'entendre. En vrai, tu prépares déjà ta défense au lieu de recevoir ce que je dis.",
+          "rule_explanation": "« Not X, just Y » corrige une illusion. « Waiting for your turn to talk » décrit l'écoute de façade : le silence n'est qu'une file d'attente avant la réplique.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que dénonce Nicole avec « waiting for your turn to talk » ?",
+              "options": [
+                "Un vrai travail d'écoute avant de répondre calmement",
+                "Un faux dialogue : l'autre prépare sa réplique au lieu d'entendre",
+                "Le fait que Charlie parle trop bas pour être compris"
+              ],
+              "answer_index": 1,
+              "explanation": "Attendre son tour n'est pas écouter. C'est seulement patienter pour reprendre la parole."
+            },
+            {
+              "prompt": "Quel rôle joue « just » dans la seconde moitié ?",
+              "options": [
+                "Il réduit l'attitude de Charlie à une impatience, rien de plus noble",
+                "Il indique que Charlie a déjà fini de parler",
+                "Il adoucit le reproche pour relancer la discussion"
+              ],
+              "answer_index": 0,
+              "explanation": "« Just » enlève toute excuse : il n'y a pas d'écoute, seulement l'attente du tour."
+            }
+          ],
+          "mood": "sharp"
+        }
+      ]
+    },
+    {
+      "day": 8,
       "title": "Phrasal verbs piégeux & Quotidien",
       "lessons": [
         {
@@ -591,7 +1435,8 @@
               "answer_index": 0,
               "explanation": "L'enthousiasme de façade (« really looking forward to ») contraste avec le contexte tendu et annonce un recadrage."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d4-put-up-with",
@@ -622,7 +1467,8 @@
               "answer_index": 1,
               "explanation": "« Put up with » exprime la tolérance contrainte face à un comportement ou une situation pénible."
             }
-          ]
+          ],
+          "mood": "chemistry"
         },
         {
           "id": "d4-play-it-down",
@@ -663,7 +1509,8 @@
               "answer_index": 2,
               "explanation": "« See right through someone » signifie démasquer instantanément une façade ou une manipulation."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d4-get-away-with",
@@ -694,7 +1541,8 @@
               "answer_index": 0,
               "explanation": "« Get away with » porte toujours l'idée d'une faute volontaire qu'on espérait faire passer sans sanction."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d4-take-it-upon-oneself",
@@ -725,12 +1573,13 @@
               "answer_index": 1,
               "explanation": "Associer un compliment (« thoughtful ») à « without asking » crée un sarcasme net : le sénateur lui reproche son ingérence."
             }
-          ]
+          ],
+          "mood": "sharp"
         }
       ]
     },
     {
-      "day": 5,
+      "day": 9,
       "title": "Modaux, Doutes & Pression implicite",
       "lessons": [
         {
@@ -762,7 +1611,8 @@
               "answer_index": 1,
               "explanation": "Ici « must » traduit la certitude logique : trois appels à minuit impliquent forcément un problème grave."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d5-cant-have-disbelief",
@@ -793,7 +1643,8 @@
               "answer_index": 1,
               "explanation": "« Can't have + V-ed » sert à exprimer l'incrédulité ou l'impossibilité logique face à un événement passé."
             }
-          ]
+          ],
+          "mood": "chemistry"
         },
         {
           "id": "d5-supposed-to-reproach",
@@ -824,7 +1675,8 @@
               "answer_index": 1,
               "explanation": "L'interro-négative avec « supposed to » est une question rhétorique qui met la pression sur la personne en faute."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d5-neednt-have-wasted",
@@ -855,7 +1707,8 @@
               "answer_index": 0,
               "explanation": "« Needn't have + V-ed » implique toujours que l'effort a réellement eu lieu et qu'il était superflu."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d5-might-as-well-resignation",
@@ -896,12 +1749,13 @@
               "answer_index": 1,
               "explanation": "« Call it a day » signifie décider d'arrêter une activité ou une journée de travail."
             }
-          ]
+          ],
+          "mood": "steel"
         }
       ]
     },
     {
-      "day": 6,
+      "day": 10,
       "title": "Hypothèses, Regrets & Rapports de force",
       "lessons": [
         {
@@ -933,7 +1787,8 @@
               "answer_index": 0,
               "explanation": "« Sit through » s'emploie pour un film, une réunion ou un dîner qu'on subit par politesse sans plaisir."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d6-had-better-warning",
@@ -964,7 +1819,8 @@
               "answer_index": 1,
               "explanation": "Malgré la forme « had », « had better » concerne le présent/futur et annonce des conséquences négatives en cas d'échec."
             }
-          ]
+          ],
+          "mood": "chemistry"
         },
         {
           "id": "d6-wish-past-regret",
@@ -995,7 +1851,8 @@
               "answer_index": 1,
               "explanation": "Devant un participe passé (« told »), la contraction « 'd » est toujours « had » (past perfect)."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d6-about-time-impatience",
@@ -1026,7 +1883,8 @@
               "answer_index": 1,
               "explanation": "C'est un prétérit modal (irréel du présent) : il signale que le changement aurait dû se faire depuis longtemps."
             }
-          ]
+          ],
+          "mood": "throne"
         },
         {
           "id": "d6-were-it-not-for",
@@ -1067,12 +1925,13 @@
               "answer_index": 0,
               "explanation": "L'inversion conditionnelle élève le registre et accentue la distance hiérarchique."
             }
-          ]
+          ],
+          "mood": "nocturne"
         }
       ]
     },
     {
-      "day": 7,
+      "day": 11,
       "title": "Litotes, Ellipses & Sous-entendus fins",
       "lessons": [
         {
@@ -1104,7 +1963,8 @@
               "answer_index": 1,
               "explanation": "« Not bad at all » fonctionne ici comme une litote : dire moins pour signifier beaucoup plus."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d7-no-wonder-clarity",
@@ -1135,7 +1995,8 @@
               "answer_index": 1,
               "explanation": "« No wonder » sert à relier immédiatement une cause qu'on vient de découvrir à un comportement qui semblait bizarre."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d7-wouldnt-exactly-call",
@@ -1166,7 +2027,8 @@
               "answer_index": 1,
               "explanation": "Le conditionnel « wouldn't » + « exactly » atténue la forme pour mieux exposer l'absurdité de l'euphémisme."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d7-so-much-for-irony",
@@ -1197,7 +2059,8 @@
               "answer_index": 1,
               "explanation": "« So much for X » marque toujours la déception ironique face à un objectif raté."
             }
-          ]
+          ],
+          "mood": "chemistry"
         },
         {
           "id": "d7-with-all-due-respect",
@@ -1238,12 +2101,13 @@
               "answer_index": 0,
               "explanation": "Le contraste lexical décrédibilise immédiatement la proposition en la réduisant à un pari aveugle."
             }
-          ]
+          ],
+          "mood": "throne"
         }
       ]
     },
     {
-      "day": 8,
+      "day": 12,
       "title": "Politesse froide & Bureau",
       "lessons": [
         {
@@ -1285,7 +2149,8 @@
               "answer_index": 0,
               "explanation": "Plutôt que de renvoyer le mail, il oblige Mark à admettre devant le groupe qu'il n'a pas cherché."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d8-always-ing-annoyance",
@@ -1316,7 +2181,8 @@
               "answer_index": 1,
               "explanation": "La combinaison « be + always + V-ing » sert à exprimer l'irritation face à un comportement qui revient trop souvent."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d8-might-want-to-hedging",
@@ -1357,7 +2223,8 @@
               "answer_index": 1,
               "explanation": "Qualifier le travail de « first draft » (brouillon) alors que le junior le pensait fini recadre d'entrée le niveau d'exigence."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d8-would-shift-blame",
@@ -1388,7 +2255,8 @@
               "answer_index": 1,
               "explanation": "C'est un classique du refus diplomatique : empathie de façade, puis transfert de responsabilité vers un tiers."
             }
-          ]
+          ],
+          "mood": "throne"
         },
         {
           "id": "d8-by-all-means-irony",
@@ -1419,12 +2287,13 @@
               "answer_index": 2,
               "explanation": "Le contraste entre la permission polie (« By all means ») et la menace voilée (« watch what happens ») crée une ironie sèche."
             }
-          ]
+          ],
+          "mood": "sharp"
         }
       ]
     },
     {
-      "day": 9,
+      "day": 13,
       "title": "Conflit, Reproches & Limites",
       "lessons": [
         {
@@ -1456,7 +2325,8 @@
               "answer_index": 1,
               "explanation": "La tag question combinée à « actually » exprime la stupéfaction et attend un démenti."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d9-should-have-blame",
@@ -1487,7 +2357,8 @@
               "answer_index": 1,
               "explanation": "La forme passée « should have + V-ed » implique toujours que l'action attendue n'a pas eu lieu."
             }
-          ]
+          ],
+          "mood": "chemistry"
         },
         {
           "id": "d9-passive-evasion",
@@ -1528,7 +2399,8 @@
               "answer_index": 0,
               "explanation": "Réintroduire le sujet « we » force à assumer directement la faute."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d9-would-you-mind-cold",
@@ -1559,7 +2431,8 @@
               "answer_index": 1,
               "explanation": "En anglais, plus la formule de politesse est élaborée en contexte tendu, plus la distance et l'autorité sont marquées."
             }
-          ]
+          ],
+          "mood": "nocturne"
         },
         {
           "id": "d9-if-you-say-so",
@@ -1600,12 +2473,13 @@
               "answer_index": 0,
               "explanation": "« Happen to » exprime normalement le hasard ; utilisé après « Funny how », il accuse de préméditation."
             }
-          ]
+          ],
+          "mood": "sharp"
         }
       ]
     },
     {
-      "day": 10,
+      "day": 14,
       "title": "Négociation, Pouvoir & Sous-entendus",
       "lessons": [
         {
@@ -1637,7 +2511,8 @@
               "answer_index": 0,
               "explanation": "C'est la formule standard de relance pro : polie sur la forme, ferme sur le rappel du délai (« since Tuesday »)."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d10-used-to-contrast",
@@ -1668,7 +2543,8 @@
               "answer_index": 1,
               "explanation": "« Used to » marque toujours une rupture nette entre un avant et un maintenant."
             }
-          ]
+          ],
+          "mood": "chemistry"
         },
         {
           "id": "d10-second-conditional-warning",
@@ -1699,7 +2575,8 @@
               "answer_index": 1,
               "explanation": "Prononcé à voix basse juste avant d'entrer, « If I were you, I wouldn't » signale un danger concret."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d10-litotes-not-ideal",
@@ -1730,7 +2607,8 @@
               "answer_index": 1,
               "explanation": "L'adverbe « exactly » renforce l'ironie froide de la litote : plus le ton est calme, plus la situation est grave."
             }
-          ]
+          ],
+          "mood": "throne"
         },
         {
           "id": "d10-inversion-had-i-known",
@@ -1771,7 +2649,8 @@
               "answer_index": 0,
               "explanation": "La menace implicite est que la simple existence de cette discussion est déjà une faveur accordée."
             }
-          ]
+          ],
+          "mood": "throne"
         }
       ]
     }
