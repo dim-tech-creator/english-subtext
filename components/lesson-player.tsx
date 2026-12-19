@@ -105,7 +105,7 @@ function LessonSession({
             {progressLabel}
           </p>
         </div>
-        <nav aria-label="Jours" className="mt-4 flex flex-wrap gap-x-3 gap-y-1">
+        <nav aria-label="Jours" className="mt-4 flex gap-x-3 overflow-x-auto whitespace-nowrap pb-1">
           {days.map((item, itemIndex) => {
             const selected = itemIndex === dayIndex;
             return (
@@ -114,7 +114,7 @@ function LessonSession({
                 type="button"
                 onClick={() => selectDay(itemIndex)}
                 aria-current={selected ? "true" : undefined}
-                className={`text-sm ${selected ? "text-ink" : "text-muted hover:text-ink"}`}
+                className={`shrink-0 text-sm ${selected ? "text-ink" : "text-muted hover:text-ink"}`}
               >
                 Jour {item.day}
               </button>
