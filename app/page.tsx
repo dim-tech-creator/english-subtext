@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import { connection } from "next/server";
 import { LessonPlayer } from "@/components/lesson-player";
-import { dayIndexForDate, parseLessonsPack } from "@/lib/lessons";
+import { parseLessonsPack } from "@/lib/lessons";
 import rawPack from "@/public/lessons-pack.json";
 
 export default function Home() {
@@ -34,8 +34,7 @@ async function DailyPack() {
     );
   }
 
-  const initialDayIndex = dayIndexForDate(new Date(), days.length);
-  return <LessonPlayer days={days} initialDayIndex={initialDayIndex} />;
+  return <LessonPlayer days={days} />;
 }
 
 function PackFallback() {

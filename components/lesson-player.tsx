@@ -1,46 +1,262 @@
 "use client";
 
-import { useEffect, useRef, useState, type RefObject } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, type RefObject } from "react";
 import type { DayPack, Lesson } from "@/lib/lessons";
+import {
+  completedToday,
+  displayedStreak,
+  emptyProgress,
+  formatCountdown,
+  loadProgress,
+  localDateString,
+  msUntilLocalMidnight,
+  padShot,
+  perfectScore,
+  progressSnapshot,
+  recordShot,
+  saveProgress,
+  sceneStatus,
+  shareText,
+  shotIndexForDate,
+  statusSquares,
+  subscribeProgress,
+  type ProgressState,
+  type SceneStatus,
+} from "@/lib/progress";
 
 type LessonPlayerProps = {
   days: DayPack[];
-  initialDayIndex: number;
 };
 
-export function LessonPlayer({ days, initialDayIndex }: LessonPlayerProps) {
-  const [dayIndex, setDayIndex] = useState(initialDayIndex);
-  const safeIndex = dayIndex >= 0 && dayIndex < days.length ? dayIndex : 0;
-  const day = days[safeIndex];
+type View = "hub" | "play" | "debrief";
+
+export function LessonPlayer({ days }: LessonPlayerProps) {
+  const mounted = useSyncExternalStore(subscribeProgress, () => true, () => false);
+  const progressJson = useSyncExternalStore(subscribeProgress, progressSnapshot, () => "");
+  const progress = mounted && progressJson ? loadProgress() : emptyProgress();
+  const today = mounted ? localDateString() : null;
+  const [view, setView] = useState<View>("hub");
+  const [activeDay, setActiveDay] = useState<number | null>(null);
+  const [sessionResults, setSessionResults] = useState<SceneStatus[]>([]);
+  const [sessionKey, setSessionKey] = useState(0);
+
+  const dailyIndex = today ? shotIndexForDate(new Date(`${today}T12:00:00`), days.length) : 0;
+  const dailyDay = days[dailyIndex] ?? days[0];
+  const streak = today ? displayedStreak(progress.streak, today) : 0;
+  const completedCount = days.filter((day) => progress.days[String(day.day)]).length;
+
+  function startShot(day: number) {
+    setActiveDay(day);
+    setSessionResults([]);
+    setSessionKey((current) => current + 1);
+    setView("play");
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function finishShot(results: SceneStatus[]) {
+    if (activeDay === null || !today) return;
+    const isDaily = dailyDay?.day === activeDay;
+    const next = recordShot(progress, activeDay, results, isDaily, today);
+    saveProgress(next);
+    setSessionResults(results);
+    setView("debrief");
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function backToHub() {
+    setView("hub");
+    setActiveDay(null);
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  const playing = days.find((day) => day.day === activeDay) ?? null;
 
   return (
-    <LessonSession
-      key={day.day}
-      days={days}
-      dayIndex={safeIndex}
-      onSelectDay={setDayIndex}
-    />
+    <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-4 py-6">
+      {view === "hub" || !playing ? (
+        <Hub
+          days={days}
+          mounted={mounted}
+          progress={progress}
+          today={today}
+          dailyDay={dailyDay?.day ?? null}
+          streak={streak}
+          completedCount={completedCount}
+          onStart={startShot}
+        />
+      ) : view === "play" ? (
+        <ShotPlayer
+          key={`${playing.day}-${sessionKey}`}
+          day={playing}
+          onBack={backToHub}
+          onFinish={finishShot}
+        />
+      ) : (
+        <Debrief
+          day={playing}
+          results={sessionResults}
+          isDaily={dailyDay?.day === playing.day}
+          streak={streak}
+          onReplay={() => startShot(playing.day)}
+          onHub={backToHub}
+        />
+      )}
+    </div>
   );
 }
 
-function LessonSession({
+function Hub({
   days,
-  dayIndex,
-  onSelectDay,
+  mounted,
+  progress,
+  today,
+  dailyDay,
+  streak,
+  completedCount,
+  onStart,
 }: {
   days: DayPack[];
-  dayIndex: number;
-  onSelectDay: (index: number) => void;
+  mounted: boolean;
+  progress: ProgressState;
+  today: string | null;
+  dailyDay: number | null;
+  streak: number;
+  completedCount: number;
+  onStart: (day: number) => void;
 }) {
-  const lessons = days[dayIndex].lessons;
+  const daily = days.find((day) => day.day === dailyDay) ?? days[0];
+  const dailyProgress = daily ? progress.days[String(daily.day)] : undefined;
+  const dailyDone = Boolean(today && completedToday(dailyProgress, today));
+
+  return (
+    <>
+      <header className="flex items-start justify-between gap-4">
+        <div>
+          <p className="text-[11px] font-medium uppercase tracking-[0.22em] text-muted">
+            Shot du jour
+          </p>
+          <h1 className="font-serif text-[2rem] leading-none tracking-tight text-ink">
+            Sous-entendu
+          </h1>
+        </div>
+        <div className="pt-1 text-right text-sm leading-6 text-ink">
+          <p>🔥 {mounted ? streak : 0} j</p>
+          <p className="text-muted">
+            {mounted ? completedCount : 0} / {days.length} shots
+          </p>
+        </div>
+      </header>
+
+      {daily ? (
+        <section className="mt-6 rounded-2xl border border-line bg-paper-raised px-4 py-4">
+          <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
+            Shot du jour · #{padShot(daily.day)}
+          </p>
+          <h2 className="mt-2 font-serif text-[1.7rem] leading-tight tracking-tight text-ink">
+            {daily.title}
+          </h2>
+          <p className="mt-2 text-sm text-muted">5 scènes · ~3 min</p>
+
+          {mounted && dailyDone && dailyProgress ? (
+            <div className="mt-4">
+              <ResultSquares results={dailyProgress.lastResults} />
+              <p className="mt-3 font-serif text-3xl tracking-tight text-ink">
+                {dailyProgress.lastScore}
+                <span className="text-xl text-muted">/5</span>
+              </p>
+              <Countdown />
+              <button
+                type="button"
+                onClick={() => onStart(daily.day)}
+                className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full border border-line px-5 text-[0.98rem] font-medium text-ink"
+              >
+                Rejouer
+              </button>
+            </div>
+          ) : (
+            <button
+              type="button"
+              onClick={() => onStart(daily.day)}
+              disabled={!mounted}
+              className="mt-5 flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-5 text-[0.98rem] font-medium text-paper transition-opacity hover:opacity-90 disabled:opacity-60"
+            >
+              Lancer le Shot du Jour →
+            </button>
+          )}
+        </section>
+      ) : null}
+
+      <section className="mt-8">
+        <h2 className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+          La saison
+        </h2>
+        <div className="mt-3 grid grid-cols-1 gap-2.5 min-[420px]:grid-cols-2">
+          {days.map((day) => {
+            const saved = mounted ? progress.days[String(day.day)] : undefined;
+            const mastered = (saved?.bestScore ?? 0) >= 5;
+            const partial = Boolean(saved) && !mastered;
+            const isToday = mounted && day.day === dailyDay;
+
+            return (
+              <button
+                key={day.day}
+                type="button"
+                onClick={() => onStart(day.day)}
+                className={`rounded-2xl border px-3.5 py-3 text-left ${
+                  mastered
+                    ? "border-good/50 bg-good-soft"
+                    : "border-line bg-paper-raised"
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
+                    Shot #{padShot(day.day)}
+                  </p>
+                  {isToday ? (
+                    <span className="text-[11px] font-medium uppercase tracking-[0.12em] text-accent">
+                      Aujourd&apos;hui
+                    </span>
+                  ) : null}
+                </div>
+                <p className="mt-1.5 text-sm font-medium leading-5 text-ink">{day.title}</p>
+                <div className="mt-2 flex items-center justify-between gap-2 text-xs text-muted">
+                  {mastered ? (
+                    <span className="font-medium text-good">5/5 ✓</span>
+                  ) : partial && saved ? (
+                    <span>
+                      {saved.bestScore}/5 · Revanche
+                    </span>
+                  ) : (
+                    <span>À faire</span>
+                  )}
+                  {saved ? <MiniSquares results={saved.lastResults} /> : null}
+                </div>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+    </>
+  );
+}
+
+function ShotPlayer({
+  day,
+  onBack,
+  onFinish,
+}: {
+  day: DayPack;
+  onBack: () => void;
+  onFinish: (results: SceneStatus[]) => void;
+}) {
+  const lessons = day.lessons;
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, number>>({});
-  const [results, setResults] = useState<boolean[]>([]);
+  const [results, setResults] = useState<SceneStatus[]>([]);
   const revealRef = useRef<HTMLDivElement>(null);
 
   const total = lessons.length;
-  const done = index >= total;
-  const lesson = done ? null : lessons[index];
+  const lesson = lessons[index];
   const allAnswered = lesson
     ? lesson.questions.every((_, questionIndex) => answers[questionIndex] !== undefined)
     : false;
@@ -61,85 +277,52 @@ function LessonSession({
 
   function goNext() {
     if (!lesson || !allAnswered) return;
-    const correct = lesson.questions.every(
+    const correctCount = lesson.questions.filter(
       (question, questionIndex) => answers[questionIndex] === question.answer_index,
-    );
-    setResults((current) => [...current, correct]);
+    ).length;
+    const nextResults = [
+      ...results,
+      sceneStatus(correctCount, lesson.questions.length),
+    ];
+    if (index === total - 1) {
+      onFinish(nextResults);
+      return;
+    }
+    setResults(nextResults);
     setAnswers({});
     setIndex((current) => current + 1);
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
-  function restart() {
-    setIndex(0);
-    setAnswers({});
-    setResults([]);
-    window.scrollTo({ top: 0, behavior: "auto" });
-  }
-
-  function selectDay(nextIndex: number) {
-    if (nextIndex === dayIndex) {
-      restart();
-      return;
-    }
-    onSelectDay(nextIndex);
-    window.scrollTo({ top: 0, behavior: "auto" });
-  }
-
-  const score = results.filter(Boolean).length;
-  const progressLabel = done ? `${total} / ${total}` : `${index + 1} / ${total}`;
-
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-4 py-6">
+    <>
       <header className="mb-6">
-        <div className="flex items-end justify-between gap-4">
-          <div>
-            <p className="text-[11px] font-medium uppercase tracking-[0.22em] text-muted">
-              Aujourd&apos;hui
-            </p>
-            <h1 className="font-serif text-[2rem] leading-none tracking-tight text-ink">
-              Sous-entendu
-            </h1>
-          </div>
-          <p className="pb-0.5 text-sm tabular-nums text-muted" aria-live="polite">
-            {progressLabel}
+        <div className="flex items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={onBack}
+            className="text-sm text-muted hover:text-ink"
+          >
+            ← Retour
+          </button>
+          <p className="text-sm font-medium text-ink">Shot #{padShot(day.day)}</p>
+          <p className="text-sm tabular-nums text-muted" aria-live="polite">
+            {index + 1} / {total}
           </p>
         </div>
-        <nav aria-label="Jours" className="mt-4 flex gap-x-3 overflow-x-auto whitespace-nowrap pb-1">
-          {days.map((item, itemIndex) => {
-            const selected = itemIndex === dayIndex;
-            return (
-              <button
-                key={item.day}
-                type="button"
-                onClick={() => selectDay(itemIndex)}
-                aria-current={selected ? "true" : undefined}
-                className={`shrink-0 text-sm ${selected ? "text-ink" : "text-muted hover:text-ink"}`}
-              >
-                Jour {item.day}
-              </button>
-            );
-          })}
-        </nav>
         <div className="mt-4 flex gap-1.5" aria-hidden="true">
-          {lessons.map((item, itemIndex) => {
-            const filled = done || itemIndex < index;
-            const current = !done && itemIndex === index;
-            return (
-              <span
-                key={item.id}
-                className={`h-1 flex-1 rounded-full ${
-                  filled ? "bg-ink" : current ? "bg-accent" : "bg-line"
-                }`}
-              />
-            );
-          })}
+          {lessons.map((item, itemIndex) => (
+            <span
+              key={item.id}
+              className={`h-1 flex-1 rounded-full ${
+                itemIndex < index ? "bg-ink" : itemIndex === index ? "bg-accent" : "bg-line"
+              }`}
+            />
+          ))}
         </div>
       </header>
 
-      {done ? (
-        <ScoreScreen score={score} total={total} onRestart={restart} />
-      ) : lesson ? (
+      {lesson ? (
         <LessonView
           key={lesson.id}
           lesson={lesson}
@@ -151,8 +334,138 @@ function LessonSession({
           onNext={goNext}
         />
       ) : null}
-    </div>
+    </>
   );
+}
+
+function Debrief({
+  day,
+  results,
+  isDaily,
+  streak,
+  onReplay,
+  onHub,
+}: {
+  day: DayPack;
+  results: SceneStatus[];
+  isDaily: boolean;
+  streak: number;
+  onReplay: () => void;
+  onHub: () => void;
+}) {
+  const [copied, setCopied] = useState(false);
+  const score = perfectScore(results);
+
+  async function copyResult() {
+    const text = shareText(day.day, results, streak);
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(true);
+    } catch {
+      setCopied(false);
+    }
+  }
+
+  return (
+    <main className="flex flex-1 flex-col">
+      <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+        Shot #{padShot(day.day)}
+      </p>
+      <h1 className="mt-2 font-serif text-[2rem] leading-none tracking-tight text-ink">
+        {day.title}
+      </h1>
+
+      <div className="mt-6">
+        <ResultSquares results={results} large />
+      </div>
+
+      <p className="mt-5 font-serif text-6xl leading-none tracking-tight text-ink">
+        {score}
+        <span className="text-3xl text-muted">/5</span>
+      </p>
+      <p className="mt-4 max-w-sm text-lg leading-8 text-ink/90">{verdictFor(score)}</p>
+
+      {isDaily ? (
+        <div className="mt-5 rounded-2xl border border-line bg-paper-raised px-4 py-3">
+          <p className="text-sm text-ink">🔥 {streak} jour{streak > 1 ? "s" : ""}</p>
+          <Countdown />
+        </div>
+      ) : null}
+
+      <button
+        type="button"
+        onClick={copyResult}
+        className="mt-6 flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-5 text-[0.98rem] font-medium text-paper"
+      >
+        {copied ? "Copié ✓" : "Copier mon résultat"}
+      </button>
+      <div className="mt-3 grid grid-cols-2 gap-2.5">
+        <button
+          type="button"
+          onClick={onReplay}
+          className="flex min-h-12 items-center justify-center rounded-full border border-line px-4 text-sm font-medium text-ink"
+        >
+          Rejouer ce shot
+        </button>
+        <button
+          type="button"
+          onClick={onHub}
+          className="flex min-h-12 items-center justify-center rounded-full border border-line px-4 text-sm font-medium text-ink"
+        >
+          Retour au hub
+        </button>
+      </div>
+    </main>
+  );
+}
+
+function Countdown() {
+  const [remaining, setRemaining] = useState(() => msUntilLocalMidnight());
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setRemaining(msUntilLocalMidnight());
+    }, 1000);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  return (
+    <p className="mt-2 text-sm tabular-nums text-muted">
+      Prochain shot dans {formatCountdown(remaining)}
+    </p>
+  );
+}
+
+function ResultSquares({
+  results,
+  large = false,
+}: {
+  results: SceneStatus[];
+  large?: boolean;
+}) {
+  return (
+    <p
+      className={large ? "text-4xl tracking-[0.18em]" : "text-sm tracking-[0.08em]"}
+      aria-label={statusSquares(results)}
+    >
+      {statusSquares(results)}
+    </p>
+  );
+}
+
+function MiniSquares({ results }: { results: SceneStatus[] }) {
+  return (
+    <span className="text-[11px] tracking-[0.04em]" aria-hidden="true">
+      {statusSquares(results)}
+    </span>
+  );
+}
+
+function verdictFor(score: number) {
+  if (score >= 5) return "Sang-froid chirurgical. Rien ne te passe sous le nez.";
+  if (score === 4) return "Solide. Une seule esquive t'a échappé.";
+  if (score >= 2) return "Tu captes l'ambiance, mais le bluff passe encore.";
+  return "Tu t'es fait balader. Prends ta revanche.";
 }
 
 function LessonView({
@@ -381,48 +694,3 @@ function HighlightedQuote({
   );
 }
 
-function ScoreScreen({
-  score,
-  total,
-  onRestart,
-}: {
-  score: number;
-  total: number;
-  onRestart: () => void;
-}) {
-  return (
-    <main className="flex flex-1 flex-col items-start justify-center py-8">
-      <p className="text-[11px] font-medium uppercase tracking-[0.22em] text-muted">
-        Score
-      </p>
-      <p className="mt-3 font-serif text-7xl leading-none tracking-tight text-ink">
-        {score}
-        <span className="text-4xl text-muted">/{total}</span>
-      </p>
-      <p className="mt-5 max-w-sm text-lg leading-8 text-ink/90">
-        {scoreMessage(score, total)}
-      </p>
-      <p className="mt-2 max-w-sm text-sm leading-6 text-muted">
-        Une leçon compte quand toutes ses réponses sont justes.
-      </p>
-      <button
-        type="button"
-        onClick={onRestart}
-        className="mt-8 flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-5 text-[0.98rem] font-medium text-paper transition-opacity hover:opacity-90 sm:w-auto sm:px-8"
-      >
-        Recommencer
-      </button>
-    </main>
-  );
-}
-
-function scoreMessage(score: number, total: number) {
-  if (score === total) {
-    return "Chaque sous-entendu était lisible. Rien ne t'a échappé.";
-  }
-  if (score === 0) {
-    return "Aucune leçon entièrement juste. Les règles, elles, restent.";
-  }
-  const noun = score > 1 ? "leçons entièrement justes" : "leçon entièrement juste";
-  return `${score} ${noun} sur ${total}.`;
-}
