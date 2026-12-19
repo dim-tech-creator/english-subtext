@@ -3,6 +3,7 @@
 export const CEFR_LEVELS = ["A2", "B1", "B2", "C1"] as const;
 export const LEVEL_LABELS = ["Signal", "Mécanique", "Nuance", "Réplique"] as const;
 export const MEDIA_TYPES = ["Série", "Film"] as const;
+export const MOODS = ["chemistry", "steel", "throne", "sharp", "nocturne"] as const;
 
 /** Calendar used to rotate the day's pack. The app is written for this timezone. */
 export const PACK_TIME_ZONE = "Europe/Paris";
@@ -10,6 +11,7 @@ export const PACK_TIME_ZONE = "Europe/Paris";
 export type CefrLevel = (typeof CEFR_LEVELS)[number];
 export type LevelLabel = (typeof LEVEL_LABELS)[number];
 export type MediaType = (typeof MEDIA_TYPES)[number];
+export type Mood = (typeof MOODS)[number];
 
 export type Question = {
   prompt: string;
@@ -37,6 +39,7 @@ export type Lesson = {
   start_sec: number | null;
   end_sec: number | null;
   questions: Question[];
+  mood?: Mood;
 };
 
 export type DayPack = {
@@ -68,7 +71,10 @@ const LESSON_KEYS = [
   "start_sec",
   "end_sec",
   "questions",
+  "mood",
 ] as const;
+
+const REQUIRED_LESSON_KEYS = LESSON_KEYS.filter((key) => key !== "mood");
 
 const QUESTION_KEYS = [
   "prompt",
@@ -217,7 +223,7 @@ function parseLesson(
   }
 
   rejectUnknownKeys(value, LESSON_KEYS, path, errors);
-  requireKeys(value, LESSON_KEYS, path, errors);
+  requireKeys(value, REQUIRED_LESSON_KEYS, path, errors);
 
   const id = readString(value.id, `${path}.id`, errors);
   if (id && !ID_PATTERN.test(id)) {
@@ -274,6 +280,14 @@ function parseLesson(
     errors.push(
       `${path}.highlighted_phrase doit apparaître exactement dans quote`,
     );
+  }
+
+  const mood = value.mood;
+  if (
+    mood !== undefined &&
+    (typeof mood !== "string" || !MOODS.includes(mood as Mood))
+  ) {
+    errors.push(`${path}.mood doit être l'un de : ${MOODS.join(", ")}`);
   }
 
   const youtubeId = readStringOrNull(value.youtube_id, `${path}.youtube_id`, errors);
@@ -348,6 +362,9 @@ function parseLesson(
     start_sec: startSec,
     end_sec: endSec,
     questions,
+    ...(typeof mood === "string" && MOODS.includes(mood as Mood)
+      ? { mood: mood as Mood }
+      : {}),
   };
 }
 

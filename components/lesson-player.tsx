@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore, type RefObject } from "react";
 import type { DayPack, Lesson } from "@/lib/lessons";
+import { moodStyle, shotMood } from "@/lib/moods";
+import { MoodMark } from "@/components/mood-mark";
 import {
   completedToday,
   displayedStreak,
@@ -283,32 +285,40 @@ function Hub({
             const mastered = (saved?.bestScore ?? 0) >= 5;
             const partial = Boolean(saved) && !mastered;
             const isToday = mounted && day.day === dailyDay;
+            const moodName = shotMood(day.lessons);
+            const mood = moodStyle(moodName === "default" ? undefined : moodName);
+            const nocturne = moodName === "nocturne";
 
             return (
               <button
                 key={day.day}
                 type="button"
                 onClick={() => onStart(day.day)}
-                className={`rounded-2xl border px-3.5 py-3 text-left ${
-                  mastered
-                    ? "border-good/50 bg-good-soft"
-                    : "border-line bg-paper-raised"
+                className={`relative overflow-hidden rounded-2xl border px-3.5 py-3 text-left ${
+                  nocturne
+                    ? "border-[#2A303C] bg-[#171A21] text-[#F4F1EA]"
+                    : mastered
+                      ? "border-good/50 bg-good-soft"
+                      : "border-line bg-paper-raised"
                 }`}
               >
+                {moodName !== "default" ? (
+                  <span className={`absolute inset-y-0 left-0 w-1 ${mood.accentBar}`} />
+                ) : null}
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
+                  <p className={`text-[11px] font-medium uppercase tracking-[0.16em] ${nocturne ? "text-[#9AA3B2]" : "text-muted"}`}>
                     Shot #{padShot(day.day)}
                   </p>
                   {isToday ? (
-                    <span className="text-[11px] font-medium uppercase tracking-[0.12em] text-accent">
+                    <span className={`text-[11px] font-medium uppercase tracking-[0.12em] ${nocturne ? "text-[#E05A47]" : "text-accent"}`}>
                       Aujourd&apos;hui
                     </span>
                   ) : null}
                 </div>
-                <p className="mt-1.5 text-sm font-medium leading-5 text-ink">{day.title}</p>
-                <div className="mt-2 flex items-center justify-between gap-2 text-xs text-muted">
+                <p className={`mt-1.5 text-sm font-medium leading-5 ${nocturne ? "text-[#F4F1EA]" : "text-ink"}`}>{day.title}</p>
+                <div className={`mt-2 flex items-center justify-between gap-2 text-xs ${nocturne ? "text-[#9AA3B2]" : "text-muted"}`}>
                   {mastered ? (
-                    <span className="font-medium text-good">5/5 ✓</span>
+                    <span className={`font-medium ${nocturne ? "text-[#6EE7B7]" : "text-good"}`}>5/5 ✓</span>
                   ) : partial && saved ? (
                     <span>
                       {saved.bestScore}/5 · Revanche
@@ -415,11 +425,17 @@ function Hub({
           <div className="mt-4 grid gap-2.5">
             {visibleKeys.map(({ day, lesson }) => {
               const unlocked = mounted && progress.lessonHistory[lesson.id];
+              const mood = moodStyle(lesson.mood);
+              const nocturne = lesson.mood === "nocturne";
               if (!unlocked) {
                 return (
                   <div
                     key={lesson.id}
-                    className="rounded-2xl border border-line px-4 py-3 text-sm text-muted"
+                    className={`rounded-2xl border px-4 py-3 text-sm ${
+                      nocturne
+                        ? "border-[#2A303C] bg-[#171A21] text-[#9AA3B2]"
+                        : "border-line text-muted"
+                    }`}
                   >
                     🔒 Shot #{padShot(day)}
                   </div>
@@ -429,18 +445,19 @@ function Hub({
               return (
                 <article
                   key={lesson.id}
-                  className="rounded-2xl border border-line bg-paper-raised px-4 py-3"
+                  className={`relative overflow-hidden rounded-2xl border px-4 py-3 ${mood.card} ${mood.border}`}
                 >
-                  <p className="font-serif text-xl leading-snug text-ink">
+                  <span className={`absolute inset-y-0 left-0 w-1 ${mood.accentBar}`} />
+                  <p className={`font-serif text-xl leading-snug ${mood.ink}`}>
                     {lesson.highlighted_phrase}
                   </p>
-                  <p className="mt-1 text-xs text-muted">
+                  <p className={`mt-1 text-xs ${mood.muted}`}>
                     {lesson.theme} · {lesson.media_title}
                   </p>
-                  <p className="mt-2 truncate text-sm leading-6 text-ink/90">
+                  <p className={`mt-2 truncate text-sm leading-6 ${mood.ink}`}>
                     {lesson.real_subtext}
                   </p>
-                  <p className="mt-1 text-xs text-muted">{lesson.grammar_notion}</p>
+                  <p className={`mt-1 text-xs ${mood.muted}`}>{lesson.grammar_notion}</p>
                 </article>
               );
             })}
@@ -474,6 +491,7 @@ function ShotPlayer({
 
   const total = lessons.length;
   const lesson = lessons[index];
+  const mood = moodStyle(lesson?.mood);
   const allAnswered = lesson
     ? lesson.questions.every((_, questionIndex) => answers[questionIndex] !== undefined)
     : false;
@@ -515,18 +533,18 @@ function ShotPlayer({
   }
 
   return (
-    <>
+    <div className={`-mx-4 -my-6 min-h-dvh px-4 py-6 transition-colors duration-300 ${mood.page}`}>
       <header className="mb-6">
         <div className="flex items-center justify-between gap-3">
           <button
             type="button"
             onClick={onBack}
-            className="text-sm text-muted hover:text-ink"
+            className={`text-sm ${mood.muted}`}
           >
             ← Retour
           </button>
-          <p className="text-sm font-medium text-ink">Shot #{padShot(day.day)}</p>
-          <p className="text-sm tabular-nums text-muted" aria-live="polite">
+          <p className={`text-sm font-medium ${mood.ink}`}>Shot #{padShot(day.day)}</p>
+          <p className={`text-sm tabular-nums ${mood.muted}`} aria-live="polite">
             {index + 1} / {total}
           </p>
         </div>
@@ -534,8 +552,12 @@ function ShotPlayer({
           {lessons.map((item, itemIndex) => (
             <span
               key={item.id}
-              className={`h-1 flex-1 rounded-full ${
-                itemIndex < index ? "bg-ink" : itemIndex === index ? "bg-accent" : "bg-line"
+              className={`h-1 flex-1 rounded-full transition-colors duration-300 ${
+                itemIndex < index
+                  ? mood.progressOn
+                  : itemIndex === index
+                    ? mood.progressNow
+                    : mood.progressOff
               }`}
             />
           ))}
@@ -554,7 +576,7 @@ function ShotPlayer({
           onNext={goNext}
         />
       ) : null}
-    </>
+    </div>
   );
 }
 
@@ -737,6 +759,8 @@ function LessonView({
   const currentAnswered = answers[openQuestion] !== undefined;
   const canOpenNext =
     currentAnswered && openQuestion < lesson.questions.length - 1;
+  const mood = moodStyle(lesson.mood);
+  const moodName = lesson.mood ?? "default";
 
   useEffect(() => {
     if (openQuestion === 0) return;
@@ -753,33 +777,35 @@ function LessonView({
 
   return (
     <main className="flex flex-1 flex-col">
-      <article className="rounded-2xl border border-line bg-paper-raised px-4 py-4">
-        <div className="flex items-start justify-between gap-3">
-          <p className="text-sm leading-6 text-muted">
+      <article className={`relative overflow-hidden rounded-2xl border px-4 py-4 transition-colors duration-300 ${mood.card} ${mood.border}`}>
+        <MoodMark mood={moodName} className={mood.watermark} />
+        <div className="relative flex items-start justify-between gap-3">
+          <p className={`text-sm leading-6 ${mood.muted}`}>
             {lesson.media_title} · {lesson.character}
           </p>
-          <span className="shrink-0 rounded-full border border-line px-2 py-0.5 text-[11px] font-medium tracking-[0.08em] text-muted">
+          <span className={`shrink-0 rounded-full border px-2 py-0.5 text-[11px] font-medium tracking-[0.08em] ${mood.badge}`}>
             {lesson.cefr_level}
           </span>
         </div>
 
-        <p className="mt-3 text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+        <p className={`relative mt-3 text-[11px] font-medium uppercase tracking-[0.18em] ${mood.muted}`}>
           La scène
         </p>
-        <p className="mt-1.5 text-[0.95rem] leading-6 text-ink/90">{lesson.context}</p>
+        <p className={`relative mt-1.5 text-[0.95rem] leading-6 ${mood.ink}`}>{lesson.context}</p>
 
-        <p className="mt-4 text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+        <p className={`relative mt-4 text-[11px] font-medium uppercase tracking-[0.18em] ${mood.muted}`}>
           La réplique
         </p>
         <blockquote
           lang="en"
           translate="no"
-          className="mt-1.5 text-pretty font-serif text-[1.45rem] leading-snug tracking-tight text-ink sm:text-[1.65rem]"
+          className={`relative mt-1.5 text-pretty font-serif text-[1.45rem] leading-snug tracking-tight sm:text-[1.65rem] ${mood.ink}`}
         >
           <HighlightedQuote
             quote={lesson.quote}
             phrase={lesson.highlighted_phrase}
             active={allAnswered}
+            markClass={mood.mark}
           />
         </blockquote>
       </article>
@@ -793,13 +819,13 @@ function LessonView({
             <div
               key={`${lesson.id}-${questionIndex}`}
               ref={questionIndex === openQuestion ? nextQuestionRef : undefined}
-              className={questionIndex > 0 ? "mt-6 scroll-mt-6 border-t border-line pt-6" : "scroll-mt-6"}
+              className={questionIndex > 0 ? `mt-6 scroll-mt-6 border-t pt-6 ${mood.border}` : "scroll-mt-6"}
             >
-              <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+              <p className={`text-[11px] font-medium uppercase tracking-[0.18em] ${mood.muted}`}>
                 Question {questionIndex + 1}
                 {lesson.questions.length > 1 ? ` / ${lesson.questions.length}` : ""}
               </p>
-              <h2 className="mt-2 text-lg font-medium leading-7 text-ink">
+              <h2 className={`mt-2 text-lg font-medium leading-7 ${mood.ink}`}>
                 {question.prompt}
               </h2>
 
@@ -808,12 +834,12 @@ function LessonView({
                   const isSelected = selected === optionIndex;
                   const isCorrect = optionIndex === question.answer_index;
                   const tone = !answered
-                    ? "border-line bg-paper-raised text-ink hover:border-ink/40"
+                    ? mood.buttonIdle
                     : isCorrect
-                      ? "border-good bg-good-soft text-ink"
+                      ? mood.buttonCorrect
                       : isSelected
-                        ? "border-bad bg-bad-soft text-ink"
-                        : "border-line bg-paper-raised text-muted";
+                        ? mood.buttonWrong
+                        : mood.buttonDim;
 
                   return (
                     <button
@@ -826,12 +852,12 @@ function LessonView({
                       <span className="flex items-start justify-between gap-3">
                         <span>{option}</span>
                         {answered && isCorrect ? (
-                          <span className="shrink-0 text-xs font-medium uppercase tracking-[0.12em] text-good">
+                          <span className={`shrink-0 text-xs font-medium uppercase tracking-[0.12em] ${mood.good}`}>
                             Juste
                           </span>
                         ) : null}
                         {answered && isSelected && !isCorrect ? (
-                          <span className="shrink-0 text-xs font-medium uppercase tracking-[0.12em] text-bad">
+                          <span className={`shrink-0 text-xs font-medium uppercase tracking-[0.12em] ${mood.bad}`}>
                             Faux
                           </span>
                         ) : null}
@@ -845,12 +871,12 @@ function LessonView({
                 <div className="mt-3" aria-live="polite">
                   <p
                     className={`text-sm font-medium ${
-                      selected === question.answer_index ? "text-good" : "text-bad"
+                      selected === question.answer_index ? mood.good : mood.bad
                     }`}
                   >
                     {selected === question.answer_index ? "Juste." : "Pas tout à fait."}
                   </p>
-                  <p className="mt-1.5 text-[0.95rem] leading-6 text-ink/85">
+                  <p className={`mt-1.5 text-[0.95rem] leading-6 ${mood.ink}`}>
                     {question.explanation}
                   </p>
                 </div>
@@ -860,7 +886,7 @@ function LessonView({
                 <button
                   type="button"
                   onClick={openNextQuestion}
-                  className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-5 text-[0.98rem] font-medium text-paper transition-opacity hover:opacity-90"
+                  className={`mt-4 flex min-h-12 w-full items-center justify-center rounded-full px-5 text-[0.98rem] font-medium transition-opacity hover:opacity-90 ${mood.primaryButton}`}
                 >
                   Question suivante →
                 </button>
@@ -873,32 +899,32 @@ function LessonView({
       {allAnswered ? (
         <div ref={revealRef} className="mt-8">
           <div className="grid gap-3">
-            <div className="border-l-2 border-line py-1 pl-4">
-              <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+            <div className={`border-l-2 py-1 pl-4 ${mood.revealLiteral}`}>
+              <p className={`text-[11px] font-medium uppercase tracking-[0.18em] ${mood.muted}`}>
                 Ce qu&apos;il dit
               </p>
-              <p className="mt-1.5 text-[0.98rem] leading-7 text-muted">
+              <p className={`mt-1.5 text-[0.98rem] leading-7 ${mood.muted}`}>
                 {lesson.literal_meaning}
               </p>
             </div>
-            <div className="rounded-xl bg-subtext-soft px-4 py-3">
-              <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-subtext">
+            <div className={`rounded-xl px-4 py-3 ${mood.revealSubtext}`}>
+              <p className={`text-[11px] font-medium uppercase tracking-[0.18em] ${mood.revealSubtextLabel}`}>
                 Ce qu&apos;il veut vraiment dire
               </p>
-              <p className="mt-1.5 text-[1.02rem] font-medium leading-7 text-ink">
+              <p className={`mt-1.5 text-[1.02rem] font-medium leading-7 ${mood.ink}`}>
                 {lesson.real_subtext}
               </p>
             </div>
           </div>
 
-          <div className="mt-4 rounded-xl border border-line bg-paper-raised px-4 py-3">
-            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
+          <div className={`mt-4 rounded-xl border px-4 py-3 ${mood.keyBox}`}>
+            <p className={`text-[11px] font-medium uppercase tracking-[0.18em] ${mood.keyLabel}`}>
               La clé d&apos;anglais
             </p>
-            <p className="mt-2 text-[1.02rem] font-semibold leading-7 text-ink">
+            <p className={`mt-2 text-[1.02rem] font-semibold leading-7 ${mood.ink}`}>
               {lesson.grammar_notion}
             </p>
-            <p className="mt-1.5 text-[0.98rem] leading-7 text-ink/90">
+            <p className={`mt-1.5 text-[0.98rem] leading-7 ${mood.ink}`}>
               {lesson.rule_explanation}
             </p>
           </div>
@@ -906,7 +932,7 @@ function LessonView({
           <button
             type="button"
             onClick={onNext}
-            className="mt-6 flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-5 text-[0.98rem] font-medium text-paper transition-opacity hover:opacity-90"
+            className={`mt-6 flex min-h-12 w-full items-center justify-center rounded-full px-5 text-[0.98rem] font-medium transition-opacity hover:opacity-90 ${mood.primaryButton}`}
           >
             {isLast ? "Voir le score" : "Leçon suivante"}
           </button>
@@ -920,10 +946,12 @@ function HighlightedQuote({
   quote,
   phrase,
   active,
+  markClass,
 }: {
   quote: string;
   phrase: string;
   active: boolean;
+  markClass: string;
 }) {
   const start = active ? quote.indexOf(phrase) : -1;
 
@@ -934,7 +962,7 @@ function HighlightedQuote({
   return (
     <>
       “{quote.slice(0, start)}
-      <mark className="rounded-sm bg-mark px-0.5 text-ink">{phrase}</mark>
+      <mark className={`rounded-sm px-0.5 ${markClass}`}>{phrase}</mark>
       {quote.slice(start + phrase.length)}”
     </>
   );

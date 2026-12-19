@@ -43,7 +43,8 @@
               "answer_index": 0,
               "explanation": "« In danger » = subir la menace ; « the danger » = incarner la menace soi-même."
             }
-          ]
+          ],
+          "mood": "chemistry"
         },
         {
           "id": "d1-suits-play-the-man",
@@ -74,7 +75,8 @@
               "answer_index": 0,
               "explanation": "« To play someone » en négociation signifie lire son jeu, anticiper ses réactions et l'amener où on veut."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d1-got-true-king",
@@ -105,7 +107,8 @@
               "answer_index": 1,
               "explanation": "Mettre « no » directement devant un nom (« no true king ») donne un verdict catégorique."
             }
-          ]
+          ],
+          "mood": "throne"
         },
         {
           "id": "d1-succession-serious",
@@ -146,7 +149,8 @@
               "answer_index": 0,
               "explanation": "Le « but » renverse la phrase : la marque d'affection du début rend la condamnation finale encore plus froide."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d1-social-network-invented",
@@ -177,7 +181,8 @@
               "answer_index": 0,
               "explanation": "Le conditionnel mixte relie une identité prétendue dans le présent à une absence de résultat concret dans le passé."
             }
-          ]
+          ],
+          "mood": "sharp"
         }
       ]
     },
@@ -214,7 +219,8 @@
               "answer_index": 1,
               "explanation": "En négociation ou en conflit, « cute » infantilise l'interlocuteur pour balayer son argument d'un revers de main."
             }
-          ]
+          ],
+          "mood": "nocturne"
         },
         {
           "id": "d2-not-a-request",
@@ -245,7 +251,8 @@
               "answer_index": 0,
               "explanation": "La bascule de « ask » à « telling you » supprime toute marge de négociation."
             }
-          ]
+          ],
+          "mood": "nocturne"
         },
         {
           "id": "d2-bold-move-plays-out",
@@ -286,7 +293,8 @@
               "answer_index": 1,
               "explanation": "Le « for you » à la fin cible personnellement l'interlocuteur : ce n'est pas le projet qu'elle observe, c'est sa future sanction."
             }
-          ]
+          ],
+          "mood": "nocturne"
         },
         {
           "id": "d2-when-you-come-back",
@@ -317,7 +325,8 @@
               "answer_index": 1,
               "explanation": "Dire « when » plutôt que « if » présuppose qu'il va céder : c'est un renversement total du rapport de force."
             }
-          ]
+          ],
+          "mood": "nocturne"
         },
         {
           "id": "d2-who-buys-it",
@@ -358,7 +367,8 @@
               "answer_index": 0,
               "explanation": "« Only sorry you got caught » distingue le vrai remords de la simple panique d'être démasqué."
             }
-          ]
+          ],
+          "mood": "nocturne"
         }
       ]
     },
@@ -395,7 +405,8 @@
               "answer_index": 1,
               "explanation": "« Funny thing is » sert à poser calmement une contradiction imparable."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d3-keep-telling-yourself",
@@ -426,7 +437,8 @@
               "answer_index": 1,
               "explanation": "L'ajout « if it helps you sleep at night » enfonce le clou : tu te racontes une histoire rassurante qui est fausse."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d3-read-the-room",
@@ -457,7 +469,8 @@
               "answer_index": 1,
               "explanation": "« Read the room » est un avertissement social immédiat : tu es en train de faire un gros hors-sujet émotionnel."
             }
-          ]
+          ],
+          "mood": "sharp"
         },
         {
           "id": "d3-dont-flatter-yourself",
@@ -498,7 +511,8 @@
               "answer_index": 1,
               "explanation": "« Cross someone's mind » désigne une pensée même fugitive : avec « didn't even », c'est le néant absolu."
             }
-          ]
+          ],
+          "mood": "steel"
         },
         {
           "id": "d3-far-be-it-from-me",
@@ -539,7 +553,8 @@
               "answer_index": 0,
               "explanation": "L'écart entre le compliment hyperbolique (« genius ») et la question terre-à-terre (« who is paying? ») ridiculise le plan sans élever la voix."
             }
-          ]
+          ],
+          "mood": "steel"
         }
       ]
     },
