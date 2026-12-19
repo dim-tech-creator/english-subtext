@@ -103,3 +103,49 @@ button:focus-visible {
     radial-gradient(80% 60% at 100% 100%, rgb(225 29 72 / 0.16), transparent 48%),
     linear-gradient(165deg, #0a0d14 0%, #140b0f 100%);
 }
+
+@keyframes rank-up-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes rank-halo-pulse {
+  0%,
+  100% {
+    opacity: 0.42;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.88;
+    transform: scale(1.07);
+  }
+}
+
+.rank-up-card {
+  animation: rank-up-in 0.7s ease-out both;
+}
+
+.rank-halo {
+  animation: rank-halo-pulse 2.4s ease-in-out infinite;
+}
+
+.rank-progress-fill {
+  transition: width 0.8s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rank-up-card,
+  .rank-halo {
+    animation: none;
+  }
+
+  .rank-progress-fill {
+    transition: none;
+  }
+}

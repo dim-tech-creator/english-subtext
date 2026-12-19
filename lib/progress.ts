@@ -16,6 +16,7 @@ export type DayProgress = {
 export type StreakState = {
   count: number;
   lastDailyDate: string | null;
+  bestCount: number;
 };
 
 export type LessonHistoryEntry = {
@@ -37,11 +38,26 @@ export type LessonResult = {
 };
 
 export type RankInfo = {
-  name: string;
-  nextName: string | null;
+  name: RankName;
+  nextName: RankName | null;
   points: number;
   nextAt: number | null;
   progress: number;
+  remaining: number | null;
+};
+
+export type ThemePalette = {
+  theme: string | null;
+  primary: string;
+  secondary: string;
+  signature: string | null;
+};
+
+export type Trophy = {
+  id: string;
+  title: string;
+  condition: string;
+  earned: boolean;
 };
 
 const STATUS_RANK: Record<SceneStatus, number> = {
@@ -50,7 +66,7 @@ const STATUS_RANK: Record<SceneStatus, number> = {
   perfect: 2,
 };
 
-const RANK_STEPS = [
+export const RANK_STEPS = [
   { name: "Touriste", min: 0 },
   { name: "Observateur", min: 5 },
   { name: "Décodeur", min: 15 },
@@ -58,12 +74,49 @@ const RANK_STEPS = [
   { name: "Intouchable", min: 45 },
 ] as const;
 
+export type RankName = (typeof RANK_STEPS)[number]["name"];
+
+export const THEME_FILTERS = [
+  "Conflit",
+  "Négociation",
+  "Bureau",
+  "Sarcasme",
+  "Quotidien",
+] as const;
+
+export const THEME_PALETTES: Record<
+  (typeof THEME_FILTERS)[number],
+  { primary: string; secondary: string; signature: string }
+> = {
+  Conflit: { primary: "#22C55E", secondary: "#F59E0B", signature: "Sang-froid" },
+  Négociation: { primary: "#38BDF8", secondary: "#D4AF37", signature: "Closer" },
+  Bureau: { primary: "#818CF8", secondary: "#C5CAD6", signature: "Politique interne" },
+  Sarcasme: { primary: "#F05438", secondary: "#FB923C", signature: "Lame sèche" },
+  Quotidien: { primary: "#F59E0B", secondary: "#FBBF24", signature: "Radar social" },
+};
+
+const RANK_DEFAULT_PALETTES: Record<RankName, { primary: string; secondary: string }> = {
+  Touriste: { primary: "#E8B86D", secondary: "#F5F2EB" },
+  Observateur: { primary: "#93C5FD", secondary: "#E8B86D" },
+  Décodeur: { primary: "#34D399", secondary: "#E8B86D" },
+  Stratège: { primary: "#818CF8", secondary: "#D4AF37" },
+  Intouchable: { primary: "#D4AF37", secondary: "#F5F2EB" },
+};
+
+const RANK_UP_LINES: Record<RankName, string> = {
+  Touriste: "Le premier cadre est posé.",
+  Observateur: "Le cadre se resserre. Tu commences à voir.",
+  Décodeur: "Le sous-entendu n'a plus nulle part où se cacher.",
+  Stratège: "Tu lis la pièce avant qu'elle ne se joue.",
+  Intouchable: "Plus rien ne passe. Le sous-entendu t'appartient.",
+};
+
 const STATUSES: SceneStatus[] = ["perfect", "partial", "miss"];
 
 export function emptyProgress(): ProgressState {
   return {
     days: {},
-    streak: { count: 0, lastDailyDate: null },
+    streak: { count: 0, lastDailyDate: null, bestCount: 0 },
     lessonHistory: {},
   };
 }
@@ -204,10 +257,14 @@ export function loadProgress(): ProgressState {
       streakRecord && typeof streakRecord.lastDailyDate === "string"
         ? streakRecord.lastDailyDate
         : null;
+    const storedBest =
+      streakRecord && typeof streakRecord.bestCount === "number" && streakRecord.bestCount >= 0
+        ? Math.floor(streakRecord.bestCount)
+        : 0;
 
     return {
       days,
-      streak: { count, lastDailyDate },
+      streak: { count, lastDailyDate, bestCount: Math.max(count, storedBest) },
       lessonHistory: readLessonHistory(record.lessonHistory),
     };
   } catch {
@@ -280,7 +337,116 @@ export function rankInfo(history: Record<string, LessonHistoryEntry>): RankInfo 
     points,
     nextAt: next?.min ?? null,
     progress: next ? Math.min(100, Math.round((gained / span) * 100)) : 100,
+    remaining: next ? Math.max(0, next.min - points) : null,
   };
+}
+
+/** Absolute fill toward the next rank threshold, matching `X / Y scènes`. */
+export function rankBarPercent(points: number, nextAt: number | null): number {
+  if (!nextAt) return 100;
+  return Math.min(100, Math.round((points / nextAt) * 100));
+}
+
+export function rankIndex(name: RankName): number {
+  return RANK_STEPS.findIndex((step) => step.name === name);
+}
+
+export function rankUpLine(rank: RankName): string {
+  return RANK_UP_LINES[rank];
+}
+
+export function isThemeName(value: string): value is (typeof THEME_FILTERS)[number] {
+  return (THEME_FILTERS as readonly string[]).includes(value);
+}
+
+export function dominantTheme(
+  history: Record<string, LessonHistoryEntry>,
+): (typeof THEME_FILTERS)[number] | null {
+  const stats = themeStats(history).filter((stat) => stat.played > 0);
+  if (stats.length === 0) return null;
+
+  return [...stats].sort((a, b) => {
+    if (b.played !== a.played) return b.played - a.played;
+    if (b.rate !== a.rate) return b.rate - a.rate;
+    return THEME_FILTERS.indexOf(a.theme as (typeof THEME_FILTERS)[number]) -
+      THEME_FILTERS.indexOf(b.theme as (typeof THEME_FILTERS)[number]);
+  })[0].theme as (typeof THEME_FILTERS)[number];
+}
+
+export function themePalette(theme: string | null, rank: RankName): ThemePalette {
+  if (theme && isThemeName(theme)) {
+    const palette = THEME_PALETTES[theme];
+    return {
+      theme,
+      primary: palette.primary,
+      secondary: palette.secondary,
+      signature: palette.signature,
+    };
+  }
+
+  const fallback = RANK_DEFAULT_PALETTES[rank];
+  return {
+    theme: null,
+    primary: fallback.primary,
+    secondary: fallback.secondary,
+    signature: null,
+  };
+}
+
+export function sceneWord(count: number): string {
+  return count > 1 ? "scènes" : "scène";
+}
+
+export function trophies(
+  state: ProgressState,
+  totalShots: number,
+): Trophy[] {
+  const keys = Object.keys(state.lessonHistory).length;
+  const shots = completedShotCount(state);
+  const perfectShot = Object.values(state.days).some((day) => day.bestScore >= 5);
+  const specialist = themeStats(state.lessonHistory).some(
+    (stat) => stat.played >= 5 && stat.rate >= 80,
+  );
+  const seasonDone = totalShots > 0 && shots >= totalShots;
+
+  return [
+    {
+      id: "first-shot",
+      title: "Premier Shot",
+      condition: "Terminer un shot",
+      earned: shots >= 1,
+    },
+    {
+      id: "perfect-five",
+      title: "Sans-faute 5/5",
+      condition: "Réussir les 5 scènes d'un shot",
+      earned: perfectShot,
+    },
+    {
+      id: "streak-three",
+      title: "Flamme 3 jours",
+      condition: "Enchaîner 3 shots du jour",
+      earned: state.streak.bestCount >= 3,
+    },
+    {
+      id: "ten-keys",
+      title: "10 Clés débloquées",
+      condition: "Ouvrir 10 clés dans le coffre",
+      earned: keys >= 10,
+    },
+    {
+      id: "specialist",
+      title: "Spécialiste 80 %+",
+      condition: "80 %+ sur au moins 5 scènes d'un thème",
+      earned: specialist,
+    },
+    {
+      id: "full-season",
+      title: "Saison complète",
+      condition: "Terminer tous les shots de la saison",
+      earned: seasonDone,
+    },
+  ];
 }
 
 export function recordShot(
@@ -306,9 +472,11 @@ export function recordShot(
   let streak = state.streak;
   if (isDaily && streak.lastDailyDate !== today) {
     const continues = streak.lastDailyDate === shiftDate(today, -1);
+    const count = continues ? streak.count + 1 : 1;
     streak = {
-      count: continues ? streak.count + 1 : 1,
+      count,
       lastDailyDate: today,
+      bestCount: Math.max(streak.bestCount, count),
     };
   }
 
@@ -365,14 +533,6 @@ export function shareText(
     "english-subtext.vercel.app",
   ].join("\n");
 }
-
-export const THEME_FILTERS = [
-  "Conflit",
-  "Négociation",
-  "Bureau",
-  "Sarcasme",
-  "Quotidien",
-] as const;
 
 export type ThemeStat = {
   theme: string;

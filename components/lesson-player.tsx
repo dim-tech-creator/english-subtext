@@ -4,9 +4,12 @@ import { useEffect, useRef, useState, useSyncExternalStore, type RefObject } fro
 import type { DayPack, Lesson } from "@/lib/lessons";
 import { moodNameOf, moodStyle, shotMood, type MoodName, type MoodStyle } from "@/lib/moods";
 import { MoodArtwork } from "@/components/mood-artwork";
+import { ProfileView } from "@/components/profile-view";
+import { RankAvatar } from "@/components/rank-avatar";
 import {
   completedToday,
   displayedStreak,
+  dominantTheme,
   emptyProgress,
   featuredDayNumber,
   formatCountdown,
@@ -15,18 +18,21 @@ import {
   msUntilLocalMidnight,
   padShot,
   perfectScore,
-  precisionRate,
   progressSnapshot,
+  rankBarPercent,
   rankInfo,
+  rankUpLine,
   recordShot,
   saveProgress,
   sceneStatus,
+  sceneWord,
   shareText,
   statusSquares,
   subscribeProgress,
   THEME_FILTERS,
-  themeStats,
+  themePalette,
   type ProgressState,
+  type RankName,
   type SceneStatus,
 } from "@/lib/progress";
 
@@ -59,12 +65,20 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
   const rank = rankInfo(progress.lessonHistory);
   const keyCount = Object.keys(progress.lessonHistory).length;
   const totalKeys = days.reduce((sum, day) => sum + day.lessons.length, 0);
+  const theme = mounted ? dominantTheme(progress.lessonHistory) : null;
   const [debriefMeta, setDebriefMeta] = useState({
     rankName: rank.name,
+    previousRankName: rank.name,
     rankUp: false,
     newKeys: 0,
     nextName: rank.nextName,
-    progress: rank.progress,
+    progress: rankBarPercent(rank.points, rank.nextAt),
+    previousProgress: rankBarPercent(rank.points, rank.nextAt),
+    points: rank.points,
+    nextAt: rank.nextAt,
+    remaining: rank.remaining,
+    gain: 0,
+    theme: null as string | null,
   });
 
   function startShot(day: number) {
@@ -81,7 +95,7 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
   ) {
     if (activeDay === null || !today) return;
     const isDaily = dailyDay?.day === activeDay;
-    const beforeRank = rankInfo(progress.lessonHistory).name;
+    const beforeRank = rankInfo(progress.lessonHistory);
     const beforeKeys = Object.keys(progress.lessonHistory).length;
     const next = recordShot(progress, activeDay, results, isDaily, today, lessons);
     const afterRank = rankInfo(next.lessonHistory);
@@ -89,10 +103,20 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
     setSessionResults(results);
     setDebriefMeta({
       rankName: afterRank.name,
-      rankUp: afterRank.name !== beforeRank,
+      previousRankName: beforeRank.name,
+      rankUp: afterRank.name !== beforeRank.name,
       newKeys: Object.keys(next.lessonHistory).length - beforeKeys,
       nextName: afterRank.nextName,
-      progress: afterRank.progress,
+      progress: rankBarPercent(afterRank.points, afterRank.nextAt),
+      previousProgress:
+        afterRank.name !== beforeRank.name
+          ? 0
+          : rankBarPercent(beforeRank.points, beforeRank.nextAt),
+      points: afterRank.points,
+      nextAt: afterRank.nextAt,
+      remaining: afterRank.remaining,
+      gain: Math.max(0, afterRank.points - beforeRank.points),
+      theme: dominantTheme(next.lessonHistory),
     });
     setView("debrief");
     window.scrollTo({ top: 0, behavior: "auto" });
@@ -118,6 +142,7 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
           streak={streak}
           completedCount={completedCount}
           rankName={rank.name}
+          theme={theme}
           keyCount={keyCount}
           totalKeys={totalKeys}
           onStart={startShot}
@@ -136,10 +161,17 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
           isDaily={dailyDay?.day === playing.day}
           streak={streak}
           rankName={debriefMeta.rankName}
+          previousRankName={debriefMeta.previousRankName}
           rankUp={debriefMeta.rankUp}
           newKeys={debriefMeta.newKeys}
           nextName={debriefMeta.nextName}
           rankProgress={debriefMeta.progress}
+          previousProgress={debriefMeta.previousProgress}
+          points={debriefMeta.points}
+          nextAt={debriefMeta.nextAt}
+          remaining={debriefMeta.remaining}
+          gain={debriefMeta.gain}
+          theme={debriefMeta.theme}
           onReplay={() => startShot(playing.day)}
           onHub={backToHub}
         />
@@ -157,6 +189,7 @@ function Hub({
   streak,
   completedCount,
   rankName,
+  theme,
   keyCount,
   totalKeys,
   onStart,
@@ -168,7 +201,8 @@ function Hub({
   dailyDay: number | null;
   streak: number;
   completedCount: number;
-  rankName: string;
+  rankName: RankName;
+  theme: string | null;
   keyCount: number;
   totalKeys: number;
   onStart: (day: number) => void;
@@ -178,11 +212,6 @@ function Hub({
   const daily = days.find((day) => day.day === dailyDay) ?? days[0];
   const dailyProgress = daily ? progress.days[String(daily.day)] : undefined;
   const dailyDone = Boolean(today && completedToday(dailyProgress, today));
-  const stats = themeStats(progress.lessonHistory);
-  const playedThemes = stats.filter((stat) => stat.played > 0);
-  const strongest = [...playedThemes].sort((a, b) => b.rate - a.rate)[0];
-  const weakest = [...playedThemes].sort((a, b) => a.rate - b.rate)[0];
-  const rank = rankInfo(progress.lessonHistory);
   const keys = days.flatMap((day) =>
     day.lessons.map((lesson) => ({ day: day.day, lesson })),
   );
@@ -203,11 +232,20 @@ function Hub({
             Sous-entendu
           </h1>
         </div>
-        <div className="pt-1 text-right text-sm leading-6 text-ink">
-          <p>🔥 {mounted ? streak : 0} j</p>
-          <p className="text-muted">
-            {mounted ? completedCount : 0} / {days.length} shots
-          </p>
+        <div className="flex items-start gap-2.5 pt-1 text-right text-sm leading-6 text-ink">
+          <RankAvatar
+            rank={mounted ? rankName : "Touriste"}
+            theme={theme}
+            size={34}
+            glow
+          />
+          <div>
+            <p className="font-medium">{mounted ? rankName : "Touriste"}</p>
+            <p>🔥 {mounted ? streak : 0} j</p>
+            <p className="text-muted">
+              {mounted ? completedCount : 0} / {days.length} shots
+            </p>
+          </div>
         </div>
       </header>
 
@@ -232,8 +270,15 @@ function Hub({
       </nav>
 
       {tab === "shots" ? (
-        <p className="mt-4 text-sm text-muted">
-          Rang : {mounted ? rankName : "Touriste"} · {mounted ? keyCount : 0}/{totalKeys} clés
+        <p className="mt-4 flex items-center gap-2 text-sm text-muted">
+          <RankAvatar
+            rank={mounted ? rankName : "Touriste"}
+            theme={theme}
+            size={22}
+          />
+          <span>
+            Rang : {mounted ? rankName : "Touriste"} · {mounted ? keyCount : 0}/{totalKeys} clés
+          </span>
         </p>
       ) : null}
 
@@ -343,76 +388,13 @@ function Hub({
       ) : null}
 
       {tab === "profil" ? (
-        <section className="mt-6">
-          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-paper-raised px-4 py-4">
-            <span className="film-grain absolute inset-0" />
-            <div className="relative">
-              <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
-                Rang
-              </p>
-              <p className="mt-2 font-serif text-3xl tracking-tight text-ink">
-                {mounted ? rank.name : "Touriste"}
-              </p>
-              <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-white/10">
-                <div
-                  className="h-full rounded-full bg-ink"
-                  style={{ width: `${mounted ? rank.progress : 0}%` }}
-                />
-              </div>
-              <p className="mt-2 text-sm text-muted">
-                {rank.nextName
-                  ? `${rank.progress}% vers ${rank.nextName}`
-                  : "Rang maximum atteint"}
-              </p>
-              <dl className="mt-4 grid grid-cols-3 gap-2 text-center text-sm">
-                <div>
-                  <dt className="text-xs text-muted">Shots</dt>
-                  <dd className="mt-1 font-medium text-ink">{mounted ? completedCount : 0}</dd>
-                </div>
-                <div>
-                  <dt className="text-xs text-muted">Streak</dt>
-                  <dd className="mt-1 font-medium text-ink">{mounted ? streak : 0} j</dd>
-                </div>
-                <div>
-                  <dt className="text-xs text-muted">Précision</dt>
-                  <dd className="mt-1 font-medium text-ink">
-                    {mounted ? precisionRate(progress.lessonHistory) : 0}%
-                  </dd>
-                </div>
-              </dl>
-            </div>
-          </div>
-
-          <div className="mt-5 grid gap-3">
-            {stats.map((stat) => (
-              <div key={stat.theme}>
-                <div className="flex items-baseline justify-between gap-3 text-sm">
-                  <p className="text-ink">{stat.theme}</p>
-                  <p className="text-muted">
-                    {stat.played === 0 ? "—" : `${stat.rate}% · ${stat.played}`}
-                  </p>
-                </div>
-                <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/10">
-                  <div
-                    className="h-full rounded-full bg-subtext"
-                    style={{ width: `${stat.played === 0 ? 0 : stat.rate}%` }}
-                  />
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {playedThemes.length >= 2 && strongest && weakest ? (
-            <div className="mt-5 grid gap-2.5">
-              <p className="rounded-2xl border border-white/10 bg-paper-raised px-4 py-3 text-sm leading-6 text-ink">
-                Point fort · {strongest.theme}
-              </p>
-              <p className="rounded-2xl border border-white/10 bg-paper-raised px-4 py-3 text-sm leading-6 text-ink">
-                Angle mort · {weakest.theme}
-              </p>
-            </div>
-          ) : null}
-        </section>
+        <ProfileView
+          mounted={mounted}
+          progress={progress}
+          streak={streak}
+          completedCount={completedCount}
+          totalShots={days.length}
+        />
       ) : null}
 
       {tab === "cles" ? (
@@ -595,10 +577,17 @@ function Debrief({
   isDaily,
   streak,
   rankName,
+  previousRankName,
   rankUp,
   newKeys,
   nextName,
   rankProgress,
+  previousProgress,
+  points,
+  nextAt,
+  remaining,
+  gain,
+  theme,
   onReplay,
   onHub,
 }: {
@@ -606,18 +595,32 @@ function Debrief({
   results: SceneStatus[];
   isDaily: boolean;
   streak: number;
-  rankName: string;
+  rankName: RankName;
+  previousRankName: RankName;
   rankUp: boolean;
   newKeys: number;
-  nextName: string | null;
+  nextName: RankName | null;
   rankProgress: number;
+  previousProgress: number;
+  points: number;
+  nextAt: number | null;
+  remaining: number | null;
+  gain: number;
+  theme: string | null;
   onReplay: () => void;
   onHub: () => void;
 }) {
   const [copied, setCopied] = useState(false);
+  const [barWidth, setBarWidth] = useState(previousProgress);
   const score = perfectScore(results);
   const moodName = shotMood(day.lessons);
   const mood = moodStyle(moodName === "default" ? undefined : moodName);
+  const palette = themePalette(theme, rankName);
+
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => setBarWidth(rankProgress));
+    return () => window.cancelAnimationFrame(frame);
+  }, [rankProgress]);
 
   async function copyResult() {
     const text = shareText(day.day, results, streak, rankName);
@@ -631,6 +634,36 @@ function Debrief({
 
   return (
     <main className="flex flex-1 flex-col">
+      {rankUp ? (
+        <section
+          className="rank-up-card relative mb-6 overflow-hidden rounded-2xl border px-4 py-6 text-center"
+          style={{
+            borderColor: `${palette.primary}66`,
+            background: `radial-gradient(80% 70% at 50% 0%, ${palette.primary}2E, #13161F 62%)`,
+            boxShadow: `0 0 28px ${palette.primary}33`,
+          }}
+        >
+          <span className="film-grain absolute inset-0" />
+          <div className="relative">
+            <p
+              className="text-[11px] font-semibold uppercase tracking-[0.22em]"
+              style={{ color: palette.primary }}
+            >
+              NOUVEAU RANG DÉBLOQUÉ
+            </p>
+            <div className="mt-4 flex justify-center">
+              <RankAvatar rank={rankName} theme={theme} size={124} glow />
+            </div>
+            <p className="mt-4 font-serif text-2xl tracking-tight text-ink">
+              {previousRankName} → {rankName}
+            </p>
+            <p className="mx-auto mt-2 max-w-xs text-sm leading-6 text-ink/90">
+              {rankUpLine(rankName)}
+            </p>
+          </div>
+        </section>
+      ) : null}
+
       <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
         Shot #{padShot(day.day)}
       </p>
@@ -651,15 +684,30 @@ function Debrief({
       <div className={`relative mt-5 overflow-hidden rounded-2xl border px-4 py-3 ${mood.surface} ${mood.border}`}>
         <MoodChrome moodName={moodName} mood={mood} compact />
         <div className="relative z-10">
-          <p className="text-sm text-ink">
-            Rang : {rankName}
-            {rankUp ? " · Nouveau rang" : ""}
-          </p>
-          <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/10">
-            <div className="h-full rounded-full bg-ink" style={{ width: `${rankProgress}%` }} />
+          <div className="flex items-center gap-2.5">
+            <RankAvatar rank={rankName} theme={theme} size={32} glow={rankUp} />
+            <div>
+              <p className="text-sm text-ink">Rang : {rankName}</p>
+              <p className="text-xs text-muted">
+                +{gain} {sceneWord(gain)}
+                {nextAt ? ` · ${points} / ${nextAt}` : ""}
+              </p>
+            </div>
+          </div>
+          <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-white/10">
+            <div
+              className="rank-progress-fill h-full rounded-full"
+              style={{
+                width: `${barWidth}%`,
+                background: `linear-gradient(90deg, ${palette.primary}, ${palette.secondary})`,
+                boxShadow: `0 0 12px ${palette.primary}88`,
+              }}
+            />
           </div>
           <p className="mt-2 text-sm text-muted">
-            {nextName ? `${rankProgress}% vers ${nextName}` : "Rang maximum atteint"}
+            {nextName && remaining !== null
+              ? `Encore ${remaining} ${sceneWord(remaining)} avant ${nextName}`
+              : "Rang maximum atteint"}
           </p>
           <p className="mt-2 text-sm text-ink">
             {newKeys} nouvelle{newKeys > 1 ? "s" : ""} clé{newKeys > 1 ? "s" : ""} dans le coffre
