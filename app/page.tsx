@@ -24,7 +24,7 @@ async function DailyPack() {
       error instanceof Error ? error.message : "Le fichier de leçons est illisible.";
 
     return (
-      <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col justify-center px-5">
+      <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col justify-center px-4 py-6">
         <p className="text-[11px] font-medium uppercase tracking-[0.22em] text-muted">
           Sous-entendu
         </p>
@@ -40,7 +40,7 @@ async function DailyPack() {
 
 function PackFallback() {
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pb-10 pt-6 sm:px-6 sm:pt-10">
+    <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-4 py-6">
       <p className="text-[11px] font-medium uppercase tracking-[0.22em] text-muted">
         Aujourd&apos;hui
       </p>

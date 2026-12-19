@@ -90,8 +90,8 @@ function LessonSession({
   const progressLabel = done ? `${total} / ${total}` : `${index + 1} / ${total}`;
 
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pb-10 pt-6 sm:px-6 sm:pt-10">
-      <header className="mb-8">
+    <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-4 py-6">
+      <header className="mb-6">
         <div className="flex items-end justify-between gap-4">
           <div>
             <p className="text-[11px] font-medium uppercase tracking-[0.22em] text-muted">
@@ -141,6 +141,7 @@ function LessonSession({
         <ScoreScreen score={score} total={total} onRestart={restart} />
       ) : lesson ? (
         <LessonView
+          key={lesson.id}
           lesson={lesson}
           answers={answers}
           allAnswered={allAnswered}
@@ -171,15 +172,29 @@ function LessonView({
   onChoose: (questionIndex: number, optionIndex: number) => void;
   onNext: () => void;
 }) {
-  const visibleCount = lesson.questions.findIndex(
-    (_, questionIndex) => answers[questionIndex] === undefined,
-  );
-  const shownQuestions =
-    visibleCount === -1 ? lesson.questions.length : visibleCount + 1;
+  const [openQuestion, setOpenQuestion] = useState(0);
+  const nextQuestionRef = useRef<HTMLDivElement>(null);
+  const shownQuestions = Math.min(openQuestion + 1, lesson.questions.length);
+  const currentAnswered = answers[openQuestion] !== undefined;
+  const canOpenNext =
+    currentAnswered && openQuestion < lesson.questions.length - 1;
+
+  useEffect(() => {
+    if (openQuestion === 0) return;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    nextQuestionRef.current?.scrollIntoView({
+      behavior: reduceMotion ? "auto" : "smooth",
+      block: "start",
+    });
+  }, [openQuestion]);
+
+  function openNextQuestion() {
+    setOpenQuestion((current) => Math.min(current + 1, lesson.questions.length - 1));
+  }
 
   return (
     <main className="flex flex-1 flex-col">
-      <article className="rounded-2xl border border-line bg-paper-raised px-5 py-5 sm:px-6 sm:py-6">
+      <article className="rounded-2xl border border-line bg-paper-raised px-4 py-4">
         <div className="flex items-start justify-between gap-3">
           <p className="text-sm leading-6 text-muted">
             {lesson.media_title} · {lesson.character}
@@ -189,18 +204,18 @@ function LessonView({
           </span>
         </div>
 
-        <p className="mt-5 text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+        <p className="mt-3 text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
           La scène
         </p>
-        <p className="mt-2 text-[0.98rem] leading-7 text-ink/90">{lesson.context}</p>
+        <p className="mt-1.5 text-[0.95rem] leading-6 text-ink/90">{lesson.context}</p>
 
-        <p className="mt-6 text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+        <p className="mt-4 text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
           La réplique
         </p>
         <blockquote
           lang="en"
           translate="no"
-          className="mt-2 font-serif text-[1.7rem] leading-snug tracking-tight text-ink sm:text-[1.9rem]"
+          className="mt-1.5 text-pretty font-serif text-[1.45rem] leading-snug tracking-tight text-ink sm:text-[1.65rem]"
         >
           <HighlightedQuote
             quote={lesson.quote}
@@ -210,7 +225,7 @@ function LessonView({
         </blockquote>
       </article>
 
-      <section className="mt-6" aria-label="Questions">
+      <section className="mt-5" aria-label="Questions">
         {lesson.questions.slice(0, shownQuestions).map((question, questionIndex) => {
           const selected = answers[questionIndex];
           const answered = selected !== undefined;
@@ -218,7 +233,8 @@ function LessonView({
           return (
             <div
               key={`${lesson.id}-${questionIndex}`}
-              className={questionIndex > 0 ? "mt-8 border-t border-line pt-8" : ""}
+              ref={questionIndex === openQuestion ? nextQuestionRef : undefined}
+              className={questionIndex > 0 ? "mt-6 scroll-mt-6 border-t border-line pt-6" : "scroll-mt-6"}
             >
               <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
                 Question {questionIndex + 1}
@@ -267,7 +283,7 @@ function LessonView({
               </div>
 
               {answered ? (
-                <div className="mt-4" aria-live="polite">
+                <div className="mt-3" aria-live="polite">
                   <p
                     className={`text-sm font-medium ${
                       selected === question.answer_index ? "text-good" : "text-bad"
@@ -275,10 +291,20 @@ function LessonView({
                   >
                     {selected === question.answer_index ? "Juste." : "Pas tout à fait."}
                   </p>
-                  <p className="mt-2 text-[0.95rem] leading-7 text-ink/85">
+                  <p className="mt-1.5 text-[0.95rem] leading-6 text-ink/85">
                     {question.explanation}
                   </p>
                 </div>
+              ) : null}
+
+              {canOpenNext && questionIndex === openQuestion ? (
+                <button
+                  type="button"
+                  onClick={openNextQuestion}
+                  className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-5 text-[0.98rem] font-medium text-paper transition-opacity hover:opacity-90"
+                >
+                  Question suivante →
+                </button>
               ) : null}
             </div>
           );
