@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, useSyncExternalStore, type RefObject } fro
 import type { DayPack, Lesson } from "@/lib/lessons";
 import { moodNameOf, moodStyle, shotMood, type MoodName, type MoodStyle } from "@/lib/moods";
 import { MoodArtwork } from "@/components/mood-artwork";
+import { VideoClip } from "@/components/video-clip";
 import { ProfileView } from "@/components/profile-view";
 import { RankAvatar } from "@/components/rank-avatar";
 import {
@@ -888,6 +889,16 @@ function LessonView({
               markClass={mood.mark}
             />
           </blockquote>
+
+          {lesson.clip && !allAnswered ? (
+            <VideoClip
+              key={`snippet-${Object.keys(answers).length}`}
+              mode="snippet"
+              clip={lesson.clip}
+              mood={mood}
+              title={`${lesson.media_title} — ${lesson.character}`}
+            />
+          ) : null}
         </div>
       </article>
 
@@ -1002,6 +1013,15 @@ function LessonView({
               </p>
             </div>
           </div>
+
+          {lesson.clip ? (
+            <VideoClip
+              mode="full"
+              clip={lesson.clip}
+              mood={mood}
+              title={`${lesson.media_title} — ${lesson.character}`}
+            />
+          ) : null}
 
           <div className={`mt-4 rounded-xl border px-4 py-3 ${mood.keyBox}`}>
             <p className={`text-[11px] font-medium uppercase tracking-[0.18em] ${mood.keyLabel}`}>

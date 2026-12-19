@@ -20,6 +20,13 @@ export type Question = {
   explanation: string;
 };
 
+export type LessonClip = {
+  youtubeId: string;
+  start?: number;
+  end?: number;
+  fullDuration?: string;
+};
+
 export type Lesson = {
   id: string;
   cefr_level: CefrLevel;
@@ -40,6 +47,7 @@ export type Lesson = {
   end_sec: number | null;
   questions: Question[];
   mood?: Mood;
+  clip?: LessonClip;
 };
 
 export type DayPack = {
@@ -72,9 +80,12 @@ const LESSON_KEYS = [
   "end_sec",
   "questions",
   "mood",
+  "clip",
 ] as const;
 
-const REQUIRED_LESSON_KEYS = LESSON_KEYS.filter((key) => key !== "mood");
+const REQUIRED_LESSON_KEYS = LESSON_KEYS.filter(
+  (key) => key !== "mood" && key !== "clip",
+);
 
 const QUESTION_KEYS = [
   "prompt",
@@ -86,6 +97,8 @@ const QUESTION_KEYS = [
 const DAY_KEYS = ["day", "title", "lessons"] as const;
 
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const YOUTUBE_ID_PATTERN = /^[A-Za-z0-9_-]{11}$/;
+const CLIP_KEYS = ["youtubeId", "start", "end", "fullDuration"] as const;
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -153,6 +166,61 @@ function requireKeys(
       errors.push(`${path}.${key} est obligatoire`);
     }
   }
+}
+
+function readOptionalSeconds(
+  value: unknown,
+  path: string,
+  errors: string[],
+): number | undefined {
+  if (value === undefined) return undefined;
+  if (typeof value !== "number" || !Number.isFinite(value) || value < 0) {
+    errors.push(`${path} doit être un nombre positif ou nul`);
+    return undefined;
+  }
+  return value;
+}
+
+function parseClip(
+  value: unknown,
+  path: string,
+  errors: string[],
+): LessonClip | null {
+  if (!isRecord(value)) {
+    errors.push(`${path} doit être un objet`);
+    return null;
+  }
+
+  rejectUnknownKeys(value, CLIP_KEYS, path, errors);
+  requireKeys(value, ["youtubeId"], path, errors);
+
+  const youtubeId = readString(value.youtubeId, `${path}.youtubeId`, errors);
+  if (youtubeId && !YOUTUBE_ID_PATTERN.test(youtubeId)) {
+    errors.push(`${path}.youtubeId doit être un identifiant YouTube de 11 caractères`);
+  }
+
+  const start = readOptionalSeconds(value.start, `${path}.start`, errors);
+  const end = readOptionalSeconds(value.end, `${path}.end`, errors);
+  if (typeof start === "number" && typeof end === "number" && end <= start) {
+    errors.push(`${path}.end doit être supérieur à start`);
+  }
+
+  let fullDuration: string | undefined;
+  if (value.fullDuration !== undefined) {
+    const duration = readString(value.fullDuration, `${path}.fullDuration`, errors);
+    if (duration) fullDuration = duration;
+  }
+
+  if (!youtubeId || !YOUTUBE_ID_PATTERN.test(youtubeId)) {
+    return null;
+  }
+
+  return {
+    youtubeId,
+    ...(typeof start === "number" ? { start } : {}),
+    ...(typeof end === "number" ? { end } : {}),
+    ...(fullDuration ? { fullDuration } : {}),
+  };
 }
 
 function parseQuestion(
@@ -290,6 +358,9 @@ function parseLesson(
     errors.push(`${path}.mood doit être l'un de : ${MOODS.join(", ")}`);
   }
 
+  const clip =
+    value.clip === undefined ? undefined : parseClip(value.clip, `${path}.clip`, errors);
+
   const youtubeId = readStringOrNull(value.youtube_id, `${path}.youtube_id`, errors);
   const startSec = readNumberOrNull(value.start_sec, `${path}.start_sec`, errors);
   const endSec = readNumberOrNull(value.end_sec, `${path}.end_sec`, errors);
@@ -338,7 +409,8 @@ function parseLesson(
     youtubeId === undefined ||
     startSec === undefined ||
     endSec === undefined ||
-    questions.length < 1
+    questions.length < 1 ||
+    (value.clip !== undefined && !clip)
   ) {
     return null;
   }
@@ -365,6 +437,7 @@ function parseLesson(
     ...(typeof mood === "string" && MOODS.includes(mood as Mood)
       ? { mood: mood as Mood }
       : {}),
+    ...(clip ? { clip } : {}),
   };
 }
 

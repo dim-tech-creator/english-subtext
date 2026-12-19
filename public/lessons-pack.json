@@ -22,6 +22,12 @@
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
+          "clip": {
+            "youtubeId": "zAjJYkUnTEs",
+            "start": 89,
+            "end": 95,
+            "fullDuration": "2:12"
+          },
           "questions": [
             {
               "prompt": "Pourquoi Walter dit-il « I am » au lieu de « I'm » ?",
