@@ -1,19 +1,19 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #f6f1e7;
-  --paper-raised: #fffdf8;
-  --ink: #1c1915;
-  --muted: #6d665c;
-  --line: #e4dccf;
-  --accent: #9a3412;
-  --good: #1b6b43;
-  --good-soft: #e7f3ec;
-  --bad: #9f2d2d;
-  --bad-soft: #f8e9e6;
-  --subtext: #16324f;
-  --subtext-soft: #e7eef5;
-  --mark: #f3e0b5;
+  --paper: #090a0f;
+  --paper-raised: #13161f;
+  --ink: #f5f2eb;
+  --muted: #949ba8;
+  --line: rgb(255 255 255 / 0.1);
+  --accent: #e8b86d;
+  --good: #34d399;
+  --good-soft: #12352c;
+  --bad: #f87171;
+  --bad-soft: #3f1d1d;
+  --subtext: #93c5fd;
+  --subtext-soft: #152033;
+  --mark: #3a2a12;
 }
 
 @theme inline {
@@ -35,15 +35,71 @@
 }
 
 html {
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 body {
-  background: var(--paper);
+  background:
+    radial-gradient(90% 55% at 50% -10%, rgb(232 184 109 / 0.07), transparent 52%),
+    radial-gradient(70% 40% at 100% 100%, rgb(56 89 140 / 0.08), transparent 46%),
+    var(--paper);
   color: var(--ink);
 }
 
 button:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 3px;
+}
+
+.film-grain {
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+.mood-surface-default {
+  background-color: #0e1016;
+  background-image:
+    radial-gradient(90% 70% at 100% 0%, rgb(232 184 109 / 0.12), transparent 48%),
+    linear-gradient(165deg, #12141b 0%, #0e1016 100%);
+}
+
+.mood-surface-chemistry {
+  background-color: #0b1610;
+  background-image:
+    radial-gradient(120% 80% at 0% 0%, rgb(34 197 94 / 0.22), transparent 52%),
+    radial-gradient(90% 70% at 100% 100%, rgb(245 158 11 / 0.16), transparent 50%),
+    linear-gradient(165deg, #0b1610 0%, #121810 48%, #1b150a 100%);
+}
+
+.mood-surface-steel {
+  background-color: #0a101d;
+  background-image:
+    radial-gradient(110% 75% at 0% 0%, rgb(125 211 252 / 0.2), transparent 50%),
+    radial-gradient(80% 60% at 100% 100%, rgb(212 175 55 / 0.14), transparent 48%),
+    linear-gradient(165deg, #0a101d 0%, #0f172a 100%);
+}
+
+.mood-surface-throne {
+  background-color: #120e10;
+  background-image:
+    radial-gradient(100% 70% at 8% 0%, rgb(190 18 60 / 0.18), transparent 50%),
+    radial-gradient(85% 65% at 100% 100%, rgb(180 83 9 / 0.18), transparent 48%),
+    linear-gradient(165deg, #160b0e 0%, #120e10 46%, #1b140c 100%);
+}
+
+.mood-surface-sharp {
+  background-color: #111116;
+  background-image:
+    radial-gradient(110% 75% at 100% 0%, rgb(240 84 56 / 0.22), transparent 52%),
+    linear-gradient(165deg, #130d0e 0%, #111116 100%);
+}
+
+.mood-surface-nocturne {
+  background-color: #0a0d14;
+  background-image:
+    radial-gradient(90% 70% at 0% 0%, rgb(30 58 138 / 0.28), transparent 52%),
+    radial-gradient(80% 60% at 100% 100%, rgb(225 29 72 / 0.16), transparent 48%),
+    linear-gradient(165deg, #0a0d14 0%, #140b0f 100%);
 }

@@ -7,8 +7,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "Le shot du jour pour lire ce que l'anglais veut vraiment dire.",
     start_url: "/",
     display: "standalone",
-    background_color: "#f6f1e7",
-    theme_color: "#1c1915",
+    background_color: "#090A0F",
+    theme_color: "#090A0F",
     icons: [
       {
         src: "/icon-192.png",

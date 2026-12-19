@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore, type RefObject } from "react";
 import type { DayPack, Lesson } from "@/lib/lessons";
-import { moodStyle, shotMood } from "@/lib/moods";
-import { MoodMark } from "@/components/mood-mark";
+import { moodNameOf, moodStyle, shotMood, type MoodName, type MoodStyle } from "@/lib/moods";
+import { MoodArtwork } from "@/components/mood-artwork";
 import {
   completedToday,
   displayedStreak,
@@ -189,6 +189,8 @@ function Hub({
   const visibleKeys = keys.filter(
     ({ lesson }) => themeFilter === "Tous" || lesson.theme === themeFilter,
   );
+  const dailyMoodName = daily ? shotMood(daily.lessons) : "default";
+  const dailyMood = moodStyle(dailyMoodName === "default" ? undefined : dailyMoodName);
 
   return (
     <>
@@ -236,41 +238,46 @@ function Hub({
       ) : null}
 
       {tab === "shots" && daily ? (
-        <section className="mt-6 rounded-2xl border border-line bg-paper-raised px-4 py-4">
-          <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
-            Shot du jour · #{padShot(daily.day)}
-          </p>
-          <h2 className="mt-2 font-serif text-[1.7rem] leading-tight tracking-tight text-ink">
-            {daily.title}
-          </h2>
-          <p className="mt-2 text-sm text-muted">5 scènes · ~3 min</p>
+        <section
+          className={`relative mt-6 overflow-hidden rounded-2xl border px-4 py-5 ${dailyMood.surface} ${dailyMood.border}`}
+        >
+          <MoodChrome moodName={dailyMoodName} mood={dailyMood} />
+          <div className="relative z-10">
+            <p className={`text-[11px] font-semibold uppercase tracking-[0.22em] ${dailyMood.series}`}>
+              Shot du jour · #{padShot(daily.day)}
+            </p>
+            <h2 className="mt-2 font-serif text-[1.7rem] leading-tight tracking-tight text-ink">
+              {daily.title}
+            </h2>
+            <p className="mt-2 text-sm text-muted">5 scènes · ~3 min</p>
 
-          {mounted && dailyDone && dailyProgress ? (
-            <div className="mt-4">
-              <ResultSquares results={dailyProgress.lastResults} />
-              <p className="mt-3 font-serif text-3xl tracking-tight text-ink">
-                {dailyProgress.lastScore}
-                <span className="text-xl text-muted">/5</span>
-              </p>
-              <Countdown />
+            {mounted && dailyDone && dailyProgress ? (
+              <div className="mt-4">
+                <ResultSquares results={dailyProgress.lastResults} />
+                <p className="mt-3 font-serif text-3xl tracking-tight text-ink">
+                  {dailyProgress.lastScore}
+                  <span className="text-xl text-muted">/5</span>
+                </p>
+                <Countdown />
+                <button
+                  type="button"
+                  onClick={() => onStart(daily.day)}
+                  className={`mt-4 flex min-h-12 w-full items-center justify-center rounded-full border px-5 text-[0.98rem] font-medium ${dailyMood.ghostButton}`}
+                >
+                  Rejouer
+                </button>
+              </div>
+            ) : (
               <button
                 type="button"
                 onClick={() => onStart(daily.day)}
-                className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full border border-line px-5 text-[0.98rem] font-medium text-ink"
+                disabled={!mounted}
+                className={`mt-5 flex min-h-12 w-full items-center justify-center rounded-full px-5 text-[0.98rem] font-semibold transition-opacity hover:opacity-90 disabled:opacity-60 ${dailyMood.primaryButton}`}
               >
-                Rejouer
+                Lancer le Shot du Jour →
               </button>
-            </div>
-          ) : (
-            <button
-              type="button"
-              onClick={() => onStart(daily.day)}
-              disabled={!mounted}
-              className="mt-5 flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-5 text-[0.98rem] font-medium text-paper transition-opacity hover:opacity-90 disabled:opacity-60"
-            >
-              Lancer le Shot du Jour →
-            </button>
-          )}
+            )}
+          </div>
         </section>
       ) : null}
 
@@ -287,46 +294,46 @@ function Hub({
             const isToday = mounted && day.day === dailyDay;
             const moodName = shotMood(day.lessons);
             const mood = moodStyle(moodName === "default" ? undefined : moodName);
-            const nocturne = moodName === "nocturne";
 
             return (
               <button
                 key={day.day}
                 type="button"
                 onClick={() => onStart(day.day)}
-                className={`relative overflow-hidden rounded-2xl border px-3.5 py-3 text-left ${
-                  nocturne
-                    ? "border-[#2A303C] bg-[#171A21] text-[#F4F1EA]"
-                    : mastered
-                      ? "border-good/50 bg-good-soft"
-                      : "border-line bg-paper-raised"
-                }`}
+                className={`relative overflow-hidden rounded-2xl border px-3.5 py-3 text-left ${mood.surface} ${mood.border}`}
               >
-                {moodName !== "default" ? (
-                  <span className={`absolute inset-y-0 left-0 w-1 ${mood.accentBar}`} />
-                ) : null}
-                <div className="flex items-center justify-between gap-2">
-                  <p className={`text-[11px] font-medium uppercase tracking-[0.16em] ${nocturne ? "text-[#9AA3B2]" : "text-muted"}`}>
-                    Shot #{padShot(day.day)}
-                  </p>
-                  {isToday ? (
-                    <span className={`text-[11px] font-medium uppercase tracking-[0.12em] ${nocturne ? "text-[#E05A47]" : "text-accent"}`}>
-                      Aujourd&apos;hui
-                    </span>
-                  ) : null}
-                </div>
-                <p className={`mt-1.5 text-sm font-medium leading-5 ${nocturne ? "text-[#F4F1EA]" : "text-ink"}`}>{day.title}</p>
-                <div className={`mt-2 flex items-center justify-between gap-2 text-xs ${nocturne ? "text-[#9AA3B2]" : "text-muted"}`}>
-                  {mastered ? (
-                    <span className={`font-medium ${nocturne ? "text-[#6EE7B7]" : "text-good"}`}>5/5 ✓</span>
-                  ) : partial && saved ? (
-                    <span>
-                      {saved.bestScore}/5 · Revanche
-                    </span>
-                  ) : (
-                    <span>À faire</span>
-                  )}
-                  {saved ? <MiniSquares results={saved.lastResults} /> : null}
+                <span className={`absolute inset-x-0 top-0 z-[1] h-[2px] ${mood.glowBar}`} />
+                <MoodArtwork mood={moodName} className={mood.artwork} compact />
+                <span
+                  aria-hidden="true"
+                  className={`pointer-events-none absolute -right-1 bottom-0 font-serif text-6xl leading-none ${mood.seasonNumber}`}
+                >
+                  {padShot(day.day)}
+                </span>
+                <div className="relative z-10">
+                  <div className="flex items-center justify-between gap-2">
+                    <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
+                      Shot #{padShot(day.day)}
+                    </p>
+                    {isToday ? (
+                      <span className={`text-[11px] font-medium uppercase tracking-[0.12em] ${mood.accent}`}>
+                        Aujourd&apos;hui
+                      </span>
+                    ) : null}
+                  </div>
+                  <p className="mt-1.5 text-sm font-medium leading-5 text-ink">{day.title}</p>
+                  <div className="mt-2 flex items-center justify-between gap-2 text-xs text-muted">
+                    {mastered ? (
+                      <span className="font-medium text-emerald-300">5/5 ✓</span>
+                    ) : partial && saved ? (
+                      <span>
+                        {saved.bestScore}/5 · Revanche
+                      </span>
+                    ) : (
+                      <span>À faire</span>
+                    )}
+                    {saved ? <MiniSquares results={saved.lastResults} /> : null}
+                  </div>
                 </div>
               </button>
             );
@@ -337,40 +344,43 @@ function Hub({
 
       {tab === "profil" ? (
         <section className="mt-6">
-          <div className="rounded-2xl border border-line bg-paper-raised px-4 py-4">
-            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
-              Rang
-            </p>
-            <p className="mt-2 font-serif text-3xl tracking-tight text-ink">
-              {mounted ? rank.name : "Touriste"}
-            </p>
-            <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-line">
-              <div
-                className="h-full rounded-full bg-ink"
-                style={{ width: `${mounted ? rank.progress : 0}%` }}
-              />
+          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-paper-raised px-4 py-4">
+            <span className="film-grain absolute inset-0" />
+            <div className="relative">
+              <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+                Rang
+              </p>
+              <p className="mt-2 font-serif text-3xl tracking-tight text-ink">
+                {mounted ? rank.name : "Touriste"}
+              </p>
+              <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-white/10">
+                <div
+                  className="h-full rounded-full bg-ink"
+                  style={{ width: `${mounted ? rank.progress : 0}%` }}
+                />
+              </div>
+              <p className="mt-2 text-sm text-muted">
+                {rank.nextName
+                  ? `${rank.progress}% vers ${rank.nextName}`
+                  : "Rang maximum atteint"}
+              </p>
+              <dl className="mt-4 grid grid-cols-3 gap-2 text-center text-sm">
+                <div>
+                  <dt className="text-xs text-muted">Shots</dt>
+                  <dd className="mt-1 font-medium text-ink">{mounted ? completedCount : 0}</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-muted">Streak</dt>
+                  <dd className="mt-1 font-medium text-ink">{mounted ? streak : 0} j</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-muted">Précision</dt>
+                  <dd className="mt-1 font-medium text-ink">
+                    {mounted ? precisionRate(progress.lessonHistory) : 0}%
+                  </dd>
+                </div>
+              </dl>
             </div>
-            <p className="mt-2 text-sm text-muted">
-              {rank.nextName
-                ? `${rank.progress}% vers ${rank.nextName}`
-                : "Rang maximum atteint"}
-            </p>
-            <dl className="mt-4 grid grid-cols-3 gap-2 text-center text-sm">
-              <div>
-                <dt className="text-xs text-muted">Shots</dt>
-                <dd className="mt-1 font-medium text-ink">{mounted ? completedCount : 0}</dd>
-              </div>
-              <div>
-                <dt className="text-xs text-muted">Streak</dt>
-                <dd className="mt-1 font-medium text-ink">{mounted ? streak : 0} j</dd>
-              </div>
-              <div>
-                <dt className="text-xs text-muted">Précision</dt>
-                <dd className="mt-1 font-medium text-ink">
-                  {mounted ? precisionRate(progress.lessonHistory) : 0}%
-                </dd>
-              </div>
-            </dl>
           </div>
 
           <div className="mt-5 grid gap-3">
@@ -382,7 +392,7 @@ function Hub({
                     {stat.played === 0 ? "—" : `${stat.rate}% · ${stat.played}`}
                   </p>
                 </div>
-                <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-line">
+                <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/10">
                   <div
                     className="h-full rounded-full bg-subtext"
                     style={{ width: `${stat.played === 0 ? 0 : stat.rate}%` }}
@@ -394,10 +404,10 @@ function Hub({
 
           {playedThemes.length >= 2 && strongest && weakest ? (
             <div className="mt-5 grid gap-2.5">
-              <p className="rounded-2xl border border-line bg-paper-raised px-4 py-3 text-sm leading-6 text-ink">
+              <p className="rounded-2xl border border-white/10 bg-paper-raised px-4 py-3 text-sm leading-6 text-ink">
                 Point fort · {strongest.theme}
               </p>
-              <p className="rounded-2xl border border-line bg-paper-raised px-4 py-3 text-sm leading-6 text-ink">
+              <p className="rounded-2xl border border-white/10 bg-paper-raised px-4 py-3 text-sm leading-6 text-ink">
                 Angle mort · {weakest.theme}
               </p>
             </div>
@@ -425,17 +435,13 @@ function Hub({
           <div className="mt-4 grid gap-2.5">
             {visibleKeys.map(({ day, lesson }) => {
               const unlocked = mounted && progress.lessonHistory[lesson.id];
+              const moodName = moodNameOf(lesson.mood);
               const mood = moodStyle(lesson.mood);
-              const nocturne = lesson.mood === "nocturne";
               if (!unlocked) {
                 return (
                   <div
                     key={lesson.id}
-                    className={`rounded-2xl border px-4 py-3 text-sm ${
-                      nocturne
-                        ? "border-[#2A303C] bg-[#171A21] text-[#9AA3B2]"
-                        : "border-line text-muted"
-                    }`}
+                    className="rounded-2xl border border-white/10 bg-[#13161F] px-4 py-3 text-sm text-muted"
                   >
                     🔒 Shot #{padShot(day)}
                   </div>
@@ -445,19 +451,21 @@ function Hub({
               return (
                 <article
                   key={lesson.id}
-                  className={`relative overflow-hidden rounded-2xl border px-4 py-3 ${mood.card} ${mood.border}`}
+                  className={`relative overflow-hidden rounded-2xl border px-4 py-3 ${mood.surface} ${mood.border}`}
                 >
-                  <span className={`absolute inset-y-0 left-0 w-1 ${mood.accentBar}`} />
-                  <p className={`font-serif text-xl leading-snug ${mood.ink}`}>
-                    {lesson.highlighted_phrase}
-                  </p>
-                  <p className={`mt-1 text-xs ${mood.muted}`}>
-                    {lesson.theme} · {lesson.media_title}
-                  </p>
-                  <p className={`mt-2 truncate text-sm leading-6 ${mood.ink}`}>
-                    {lesson.real_subtext}
-                  </p>
-                  <p className={`mt-1 text-xs ${mood.muted}`}>{lesson.grammar_notion}</p>
+                  <MoodChrome moodName={moodName} mood={mood} compact />
+                  <div className="relative z-10">
+                    <p className={`font-serif text-xl leading-snug ${mood.ink}`}>
+                      {lesson.highlighted_phrase}
+                    </p>
+                    <p className={`mt-1 text-xs ${mood.muted}`}>
+                      {lesson.theme} · {lesson.media_title}
+                    </p>
+                    <p className={`mt-2 truncate text-sm leading-6 ${mood.ink}`}>
+                      {lesson.real_subtext}
+                    </p>
+                    <p className={`mt-1 text-xs ${mood.muted}`}>{lesson.grammar_notion}</p>
+                  </div>
                 </article>
               );
             })}
@@ -568,6 +576,7 @@ function ShotPlayer({
         <LessonView
           key={lesson.id}
           lesson={lesson}
+          sceneIndex={index}
           answers={answers}
           allAnswered={allAnswered}
           isLast={index === total - 1}
@@ -607,6 +616,8 @@ function Debrief({
 }) {
   const [copied, setCopied] = useState(false);
   const score = perfectScore(results);
+  const moodName = shotMood(day.lessons);
+  const mood = moodStyle(moodName === "default" ? undefined : moodName);
 
   async function copyResult() {
     const text = shareText(day.day, results, streak, rankName);
@@ -637,24 +648,27 @@ function Debrief({
       </p>
       <p className="mt-4 max-w-sm text-lg leading-8 text-ink/90">{verdictFor(score)}</p>
 
-      <div className="mt-5 rounded-2xl border border-line bg-paper-raised px-4 py-3">
-        <p className="text-sm text-ink">
-          Rang : {rankName}
-          {rankUp ? " · Nouveau rang" : ""}
-        </p>
-        <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-line">
-          <div className="h-full rounded-full bg-ink" style={{ width: `${rankProgress}%` }} />
+      <div className={`relative mt-5 overflow-hidden rounded-2xl border px-4 py-3 ${mood.surface} ${mood.border}`}>
+        <MoodChrome moodName={moodName} mood={mood} compact />
+        <div className="relative z-10">
+          <p className="text-sm text-ink">
+            Rang : {rankName}
+            {rankUp ? " · Nouveau rang" : ""}
+          </p>
+          <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/10">
+            <div className="h-full rounded-full bg-ink" style={{ width: `${rankProgress}%` }} />
+          </div>
+          <p className="mt-2 text-sm text-muted">
+            {nextName ? `${rankProgress}% vers ${nextName}` : "Rang maximum atteint"}
+          </p>
+          <p className="mt-2 text-sm text-ink">
+            {newKeys} nouvelle{newKeys > 1 ? "s" : ""} clé{newKeys > 1 ? "s" : ""} dans le coffre
+          </p>
         </div>
-        <p className="mt-2 text-sm text-muted">
-          {nextName ? `${rankProgress}% vers ${nextName}` : "Rang maximum atteint"}
-        </p>
-        <p className="mt-2 text-sm text-ink">
-          {newKeys} nouvelle{newKeys > 1 ? "s" : ""} clé{newKeys > 1 ? "s" : ""} dans le coffre
-        </p>
       </div>
 
       {isDaily ? (
-        <div className="mt-5 rounded-2xl border border-line bg-paper-raised px-4 py-3">
+        <div className="mt-5 rounded-2xl border border-white/10 bg-paper-raised px-4 py-3">
           <p className="text-sm text-ink">🔥 {streak} jour{streak > 1 ? "s" : ""}</p>
           <Countdown />
         </div>
@@ -671,14 +685,14 @@ function Debrief({
         <button
           type="button"
           onClick={onReplay}
-          className="flex min-h-12 items-center justify-center rounded-full border border-line px-4 text-sm font-medium text-ink"
+          className="flex min-h-12 items-center justify-center rounded-full border border-white/15 px-4 text-sm font-medium text-ink"
         >
           Rejouer ce shot
         </button>
         <button
           type="button"
           onClick={onHub}
-          className="flex min-h-12 items-center justify-center rounded-full border border-line px-4 text-sm font-medium text-ink"
+          className="flex min-h-12 items-center justify-center rounded-full border border-white/15 px-4 text-sm font-medium text-ink"
         >
           Retour au hub
         </button>
@@ -738,6 +752,7 @@ function verdictFor(score: number) {
 
 function LessonView({
   lesson,
+  sceneIndex,
   answers,
   allAnswered,
   isLast,
@@ -746,6 +761,7 @@ function LessonView({
   onNext,
 }: {
   lesson: Lesson;
+  sceneIndex: number;
   answers: Record<number, number>;
   allAnswered: boolean;
   isLast: boolean;
@@ -760,7 +776,7 @@ function LessonView({
   const canOpenNext =
     currentAnswered && openQuestion < lesson.questions.length - 1;
   const mood = moodStyle(lesson.mood);
-  const moodName = lesson.mood ?? "default";
+  const moodName = moodNameOf(lesson.mood);
 
   useEffect(() => {
     if (openQuestion === 0) return;
@@ -777,37 +793,48 @@ function LessonView({
 
   return (
     <main className="flex flex-1 flex-col">
-      <article className={`relative overflow-hidden rounded-2xl border px-4 py-4 transition-colors duration-300 ${mood.card} ${mood.border}`}>
-        <MoodMark mood={moodName} className={mood.watermark} />
-        <div className="relative flex items-start justify-between gap-3">
-          <p className={`text-sm leading-6 ${mood.muted}`}>
-            {lesson.media_title} · {lesson.character}
+      <article className={`relative overflow-hidden rounded-2xl border px-4 py-5 transition-colors duration-300 ${mood.surface} ${mood.border}`}>
+        <MoodChrome moodName={moodName} mood={mood} />
+        <div className="relative z-10">
+          <div className="flex items-start justify-between gap-3">
+            <p className="min-w-0 text-xs leading-6">
+              <span className={`font-semibold uppercase tracking-widest ${mood.series}`}>
+                {lesson.media_title}
+              </span>
+              <span className="text-[#C9CED6]"> · {lesson.character}</span>
+            </p>
+            <div className="flex shrink-0 items-start gap-2">
+              {moodName === "nocturne" ? (
+                <span className="pt-1 font-mono text-[10px] tracking-[0.18em] text-rose-300">
+                  ● REC
+                </span>
+              ) : null}
+              <LevelBadge
+                moodName={moodName}
+                mood={mood}
+                level={lesson.cefr_level}
+                index={sceneIndex + 1}
+              />
+            </div>
+          </div>
+
+          <p className={`mt-4 border-l-2 pl-3 text-[0.95rem] italic leading-6 text-[#B7BDC8] ${mood.contextBar}`}>
+            {lesson.context}
           </p>
-          <span className={`shrink-0 rounded-full border px-2 py-0.5 text-[11px] font-medium tracking-[0.08em] ${mood.badge}`}>
-            {lesson.cefr_level}
-          </span>
+
+          <blockquote
+            lang="en"
+            translate="no"
+            className="mt-5 text-pretty font-serif text-2xl leading-snug tracking-tight text-[#F8F5EE] sm:text-[28px]"
+          >
+            <HighlightedQuote
+              quote={lesson.quote}
+              phrase={lesson.highlighted_phrase}
+              active={allAnswered}
+              markClass={mood.mark}
+            />
+          </blockquote>
         </div>
-
-        <p className={`relative mt-3 text-[11px] font-medium uppercase tracking-[0.18em] ${mood.muted}`}>
-          La scène
-        </p>
-        <p className={`relative mt-1.5 text-[0.95rem] leading-6 ${mood.ink}`}>{lesson.context}</p>
-
-        <p className={`relative mt-4 text-[11px] font-medium uppercase tracking-[0.18em] ${mood.muted}`}>
-          La réplique
-        </p>
-        <blockquote
-          lang="en"
-          translate="no"
-          className={`relative mt-1.5 text-pretty font-serif text-[1.45rem] leading-snug tracking-tight sm:text-[1.65rem] ${mood.ink}`}
-        >
-          <HighlightedQuote
-            quote={lesson.quote}
-            phrase={lesson.highlighted_phrase}
-            active={allAnswered}
-            markClass={mood.mark}
-          />
-        </blockquote>
       </article>
 
       <section className="mt-5" aria-label="Questions">
@@ -847,20 +874,25 @@ function LessonView({
                       type="button"
                       disabled={answered}
                       onClick={() => onChoose(questionIndex, optionIndex)}
-                      className={`min-h-12 rounded-xl border px-4 py-3 text-left text-[0.98rem] leading-6 transition-colors disabled:cursor-default ${tone}`}
+                      className={`min-h-12 rounded-xl border px-3.5 py-3 text-left text-[0.98rem] leading-6 transition-colors disabled:cursor-default ${tone}`}
                     >
-                      <span className="flex items-start justify-between gap-3">
-                        <span>{option}</span>
-                        {answered && isCorrect ? (
-                          <span className={`shrink-0 text-xs font-medium uppercase tracking-[0.12em] ${mood.good}`}>
-                            Juste
-                          </span>
-                        ) : null}
-                        {answered && isSelected && !isCorrect ? (
-                          <span className={`shrink-0 text-xs font-medium uppercase tracking-[0.12em] ${mood.bad}`}>
-                            Faux
-                          </span>
-                        ) : null}
+                      <span className="flex items-start gap-3">
+                        <span className={`mt-0.5 w-5 shrink-0 font-mono text-xs font-semibold ${mood.optionIndex}`}>
+                          {String.fromCharCode(65 + optionIndex)}
+                        </span>
+                        <span className="flex min-w-0 flex-1 items-start justify-between gap-3">
+                          <span>{option}</span>
+                          {answered && isCorrect ? (
+                            <span className={`shrink-0 text-xs font-medium uppercase tracking-[0.12em] ${mood.good}`}>
+                              Juste
+                            </span>
+                          ) : null}
+                          {answered && isSelected && !isCorrect ? (
+                            <span className={`shrink-0 text-xs font-medium uppercase tracking-[0.12em] ${mood.bad}`}>
+                              Faux
+                            </span>
+                          ) : null}
+                        </span>
                       </span>
                     </button>
                   );
@@ -942,6 +974,64 @@ function LessonView({
   );
 }
 
+function MoodChrome({
+  moodName,
+  mood,
+  compact = false,
+}: {
+  moodName: MoodName;
+  mood: MoodStyle;
+  compact?: boolean;
+}) {
+  return (
+    <>
+      <span className={`absolute inset-x-0 top-0 z-[1] h-[2px] ${mood.glowBar}`} />
+      <MoodArtwork mood={moodName} className={mood.artwork} compact={compact} />
+      <span className="film-grain absolute inset-0 z-[1]" />
+      {mood.innerFrame ? (
+        <span className={`pointer-events-none absolute z-[1] ${mood.innerFrame}`} />
+      ) : null}
+      {moodName === "nocturne" ? <ViewfinderCorners /> : null}
+    </>
+  );
+}
+
+function ViewfinderCorners() {
+  return (
+    <>
+      <span className="pointer-events-none absolute left-2.5 top-2.5 z-[2] h-4 w-4 border-l border-t border-white/70" />
+      <span className="pointer-events-none absolute right-2.5 top-2.5 z-[2] h-4 w-4 border-r border-t border-rose-300/80" />
+      <span className="pointer-events-none absolute bottom-2.5 left-2.5 z-[2] h-4 w-4 border-b border-l border-white/70" />
+      <span className="pointer-events-none absolute bottom-2.5 right-2.5 z-[2] h-4 w-4 border-b border-r border-rose-300/80" />
+    </>
+  );
+}
+
+function LevelBadge({
+  moodName,
+  mood,
+  level,
+  index,
+}: {
+  moodName: MoodName;
+  mood: MoodStyle;
+  level: string;
+  index: number;
+}) {
+  if (moodName === "chemistry") {
+    return (
+      <span className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-[3px] border border-emerald-400 bg-emerald-950/85 shadow-[0_0_18px_rgba(52,211,153,0.38)]">
+        <span className="absolute left-1 top-0.5 font-mono text-[8px] leading-none text-emerald-300/85">
+          {String(index).padStart(2, "0")}
+        </span>
+        <span className="text-sm font-bold tracking-wide text-emerald-50">{level}</span>
+      </span>
+    );
+  }
+
+  return <span className={`shrink-0 ${mood.badge}`}>{level}</span>;
+}
+
 function HighlightedQuote({
   quote,
   phrase,
@@ -967,4 +1057,3 @@ function HighlightedQuote({
     </>
   );
 }
-
