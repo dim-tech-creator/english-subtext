@@ -188,184 +188,214 @@
     },
     {
       "day": 2,
-      "title": "Bluff, Tension & Coups bas",
+      "title": "Polar, Menaces & Sang-froid",
       "lessons": [
         {
-          "id": "d2-cute-dismissal",
+          "id": "d2-wire-best-not-miss",
           "cefr_level": "A2",
           "level_label": "Signal",
           "theme": "Conflit",
-          "media_title": "Pitch Black (Thriller financier)",
-          "media_type": "Film",
-          "character": "Elena, investisseuse",
-          "grammar_notion": "« Cute » utilisé comme arme de mépris",
-          "highlighted_phrase": "That's cute",
-          "context": "En pleine négociation de rachat, un jeune fondateur pose sa valorisation gonflée sur la table. Elena jette un œil au chiffre et sourit à peine.",
-          "quote": "That's cute. Now show me the real numbers.",
-          "literal_meaning": "C'est mignon. Maintenant montre-moi les vrais chiffres.",
-          "real_subtext": "Ton chiffre est risible, arrête de me prendre pour une débutante.",
-          "rule_explanation": "En dehors d'un compliment sincère, « That's cute » adressé à un adulte en situation sérieuse sert à le rabaisser froidement, comme un « c'est mignon tout plein » bien cinglant.",
+          "media_title": "The Wire",
+          "media_type": "Série",
+          "character": "Omar Little",
+          "grammar_notion": "« You best not » (avertissement oral, sans « had »)",
+          "highlighted_phrase": "you best not",
+          "context": "Dans une ruelle de Baltimore, un dealer croit pouvoir menacer Omar et récupérer la drogue. Omar ne hausse même pas la voix.",
+          "quote": "You come at the king, you best not miss.",
+          "literal_meaning": "Si tu t'en prends au roi, tu as intérêt à ne pas rater.",
+          "real_subtext": "Si tu oses me viser, tu n'auras pas de seconde chance. Rate, et c'est toi qui tombes.",
+          "rule_explanation": "À l'oral, « you best not » est la forme ramassée de « you had better not ». L'ellipse de « had » rend l'avertissement plus sec, plus rue, plus définitif : ce n'est plus un conseil, c'est une sentence.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Elle sourit à peine et lâche « That's cute ». Quel signal vient-elle de t'envoyer ?",
+              "prompt": "Omar lâche « you best not miss ». Quel avertissement vient-il de poser ?",
               "options": [
-                "Elle trouve ton pitch original et veut creuser l'idée",
-                "Elle te ridiculise sèchement et te traite comme un amateur",
-                "Elle apprécie ton optimisme avant de négocier à la baisse"
+                "Tu as intérêt à réussir du premier coup, sinon tu en paieras le prix",
+                "Il te laisse une seconde chance si tu t'excuses tout de suite",
+                "Il te demande de viser quelqu'un d'autre que lui"
+              ],
+              "answer_index": 0,
+              "explanation": "« You best not miss » ferme la porte : l'échec n'est pas une option, c'est une condamnation."
+            },
+            {
+              "prompt": "Pourquoi « you best not » sonne-t-il plus glacial qu'un simple « don't miss » ?",
+              "options": [
+                "Parce que c'est une formule polie pour ménager l'adversaire",
+                "Parce que l'oral ramasse « you had better not » en ordre sec, sans négociation",
+                "Parce que « best » veut dire qu'Omar admire ton courage"
               ],
               "answer_index": 1,
-              "explanation": "En négociation ou en conflit, « cute » infantilise l'interlocuteur pour balayer son argument d'un revers de main."
+              "explanation": "Sans « had », la phrase claque comme un verdict de rue : tu ferais mieux, point."
             }
           ],
           "mood": "nocturne"
         },
         {
-          "id": "d2-not-a-request",
+          "id": "d2-training-day-can-prove",
           "cefr_level": "B1",
           "level_label": "Mécanique",
-          "theme": "Négociation",
-          "media_title": "Parking B2 (Polar)",
-          "media_type": "Série",
-          "character": "Marcus",
-          "grammar_notion": "Contraste « didn't ask » vs « I'm telling you »",
-          "highlighted_phrase": "didn't ask",
-          "context": "À 23 h dans un parking souterrain, Marcus pose la main sur la portière avant que son associé ne démarre.",
-          "quote": "I didn't ask if you were free tomorrow. I'm telling you to be there.",
-          "literal_meaning": "Je ne t'ai pas demandé si tu étais libre demain. Je te dis d'être là.",
-          "real_subtext": "Tu n'as aucun choix : annule tout le reste et pointe-toi.",
-          "rule_explanation": "Opposer « ask » (demander) à « tell » au présent continu (« I'm telling you ») recadre instantanément le rapport de force : la discussion est close, c'est un ordre.",
+          "theme": "Conflit",
+          "media_title": "Training Day",
+          "media_type": "Film",
+          "character": "Alonzo Harris",
+          "grammar_notion": "« What you can prove » (la preuve bat le savoir)",
+          "highlighted_phrase": "what you can prove",
+          "context": "Un jeune flic croit tenir Alonzo parce qu'il a vu ce qui s'est passé. Alonzo le recadre, calme, presque pédagogique.",
+          "quote": "It's not what you know, it's what you can prove.",
+          "literal_meaning": "Ce n'est pas ce que tu sais, c'est ce que tu peux prouver.",
+          "real_subtext": "Ta certitude ne vaut rien ici. Sans preuve, tu n'as aucun levier contre moi.",
+          "rule_explanation": "Opposer « what you know » à « what you can prove » déplace le rapport de force : le savoir intime ne compte pas, seule la preuve opposable compte. « Can » insiste sur la capacité réelle, pas sur l'intention.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Tu viens de répondre « Je vais regarder mon agenda ». Que coupe net cette réplique ?",
+              "prompt": "Le jeune flic dit qu'il sait ce qui s'est passé. Que lui oppose Alonzo ?",
               "options": [
-                "L'illusion que tu avais ton mot à dire sur ce rendez-vous",
-                "Un malentendu sur l'heure exacte de la réunion de demain",
-                "Son envie de te laisser préparer le dossier seul"
-              ],
-              "answer_index": 0,
-              "explanation": "La bascule de « ask » à « telling you » supprime toute marge de négociation."
-            }
-          ],
-          "mood": "nocturne"
-        },
-        {
-          "id": "d2-bold-move-plays-out",
-          "cefr_level": "B2",
-          "level_label": "Nuance",
-          "theme": "Bureau",
-          "media_title": "Glass Floor (Drame corporate)",
-          "media_type": "Série",
-          "character": "Claire, directrice",
-          "grammar_notion": "« Bold move » + « play out » (menace froide)",
-          "highlighted_phrase": "plays out",
-          "context": "Claire apprend qu'un membre de son équipe l'a court-circuitée pour parler directement au PDG. Elle passe la tête dans son bureau, tout sourire.",
-          "quote": "Bold move going straight to the top. Let's see how that plays out for you.",
-          "literal_meaning": "Coup audacieux d'aller directement au sommet. Voyons comment ça se déroule pour toi.",
-          "real_subtext": "Tu viens de te faire une ennemie et je vais regarder ta chute aux premières loges.",
-          "rule_explanation": "« Play out » veut dire se dérouler jusqu'au dénouement. Suivi de « for you » avec un calme glacé, « Let's see how that plays out » est une menace voilée : la note va arriver.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Elle lâche « Bold move » avec un sourire calme. Comment dois-tu lire la scène ?",
-              "options": [
-                "Elle respecte ton audace même si la méthode la surprend",
-                "Elle vient de te mettre dans son viseur et attend ton premier faux pas",
-                "Elle te prévient gentiment que le PDG déteste être dérangé"
+                "Un aveu, puisqu'il se sent déjà coincé",
+                "L'idée que le savoir ne compte pas tant qu'on ne peut pas le prouver",
+                "Une proposition de partager les preuves avec lui"
               ],
               "answer_index": 1,
-              "explanation": "Dans un contexte hiérarchique tendu, qualifier un contournement de « bold move » signifie que l'affront a bien été noté."
+              "explanation": "Alonzo déplace le débat : voir n'est pas tenir. Sans preuve, l'accusation reste du vent."
             },
             {
-              "prompt": "Que laisse vraiment entendre « Let's see how that plays out for you » ?",
+              "prompt": "Quel rapport de force installe « what you can prove » ?",
               "options": [
-                "Une curiosité neutre sur le résultat du projet",
-                "La promesse froide que ton initiative va se retourner contre toi",
-                "L'idée qu'elle va soutenir ta démarche devant la direction"
+                "Celui qui a vu la scène a automatiquement raison",
+                "Celui qui contrôle les preuves contrôle la vérité utilisable",
+                "Alonzo propose d'aller tout raconter à l'inspection"
               ],
               "answer_index": 1,
-              "explanation": "Le « for you » à la fin cible personnellement l'interlocuteur : ce n'est pas le projet qu'elle observe, c'est sa future sanction."
+              "explanation": "« Can prove » mesure un pouvoir concret : ce que tu peux faire tenir devant les autres, pas ce que tu crois savoir."
             }
           ],
           "mood": "nocturne"
         },
         {
-          "id": "d2-when-you-come-back",
+          "id": "d2-sicario-keep-an-eye",
           "cefr_level": "B2",
           "level_label": "Nuance",
-          "theme": "Négociation",
-          "media_title": "Term Sheet (Drame corporate)",
-          "media_type": "Série",
-          "character": "Nadia, fondatrice",
-          "grammar_notion": "« When » au lieu de « if » (ascendant psychologique)",
-          "highlighted_phrase": "when you come back",
-          "context": "Un acheteur bluffe en menaçant de quitter la table si le prix ne baisse pas immédiatement. Nadia referme son ordinateur sans un bruit.",
-          "quote": "You're welcome to walk, just don't expect the same price when you come back.",
-          "literal_meaning": "Libre à toi de partir, ne t'attends simplement pas au même prix quand tu reviendras.",
-          "real_subtext": "Je sais que tu bluffes et que tu n'as aucun plan B : tu reviendras, et ça te coûtera plus cher.",
-          "rule_explanation": "En anglais de négociation, remplacer « if » (hypothèse) par « when » (certitude) enlève tout levier à l'adversaire. « Walk » seul signifie quitter une négociation (« walk away »).",
+          "theme": "Conflit",
+          "media_title": "Sicario",
+          "media_type": "Film",
+          "character": "Alejandro",
+          "grammar_notion": "« Keep an eye on » (surveiller sans tout expliquer)",
+          "highlighted_phrase": "keep an eye on",
+          "context": "Kate exige de comprendre le mécanisme de l'opération, comme on démonterait une montre. Alejandro refuse de lui ouvrir le boîtier.",
+          "quote": "You're asking me how a watch works. For now, we'll just keep an eye on the time.",
+          "literal_meaning": "Tu me demandes comment fonctionne une montre. Pour l'instant, on va juste garder un œil sur l'heure.",
+          "real_subtext": "Tu n'as pas le niveau ni le droit de voir les rouages. Contente-toi de suivre, sans poser les questions du dessus.",
+          "rule_explanation": "« Keep an eye on » veut dire surveiller. Ici, Alejandro l'oppose à « how a watch works » : tu n'as pas à comprendre le mécanisme, seulement à constater l'heure. L'esquive est polie, le recadrage est total.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Quel détail précis dans sa phrase détruit le bluff de l'acheteur ?",
+              "prompt": "Que refuse Alejandro en parlant de « how a watch works » ?",
               "options": [
-                "« You're welcome to walk », qui montre qu'elle refuse de négocier",
-                "« when you come back » au lieu de « if », qui traite son retour comme une certitude",
-                "« the same price », qui suggère qu'elle prépare déjà une remise"
+                "De donner l'heure exacte du prochain rendez-vous",
+                "D'ouvrir le mécanisme de l'opération à quelqu'un qui n'a pas à le comprendre",
+                "De porter une montre pendant la mission"
               ],
               "answer_index": 1,
-              "explanation": "Dire « when » plutôt que « if » présuppose qu'il va céder : c'est un renversement total du rapport de force."
+              "explanation": "La montre, c'est l'opération : Kate veut le mécanisme, Alejandro lui refuse l'accès."
+            },
+            {
+              "prompt": "Que veut dire ici « keep an eye on the time » ?",
+              "options": [
+                "Surveiller l'heure, sans accéder aux rouages ni au vrai plan",
+                "Réparer la montre de Kate avant de partir en mission",
+                "Accélérer l'opération pour finir plus tôt que prévu"
+              ],
+              "answer_index": 0,
+              "explanation": "« Keep an eye on » réduit Kate au rôle de spectatrice : elle voit l'heure, pas la machine."
             }
           ],
           "mood": "nocturne"
         },
         {
-          "id": "d2-who-buys-it",
+          "id": "d2-no-country-of-what-use",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Conflit",
+          "media_title": "No Country for Old Men",
+          "media_type": "Film",
+          "character": "Anton Chigurh",
+          "grammar_notion": "« Of what use was » (registre formel pour un verdict)",
+          "highlighted_phrase": "of what use was",
+          "context": "Carla Jean s'accroche à une règle morale pour lui demander grâce. Chigurh retourne cette règle contre elle, sans élever la voix.",
+          "quote": "If the rule you followed brought you to this, of what use was the rule?",
+          "literal_meaning": "Si la règle que tu as suivie t'a menée à ça, à quoi servait la règle ?",
+          "real_subtext": "Ta morale ne t'a pas protégée. Elle est donc inutile, et tu n'as plus d'argument à m'opposer.",
+          "rule_explanation": "« Of what use was X? » est plus formel et plus froid que « what was the use of X? ». Le registre soutenu transforme une question en démolition : la règle est jugée à son résultat, pas à son intention.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quel effet produit « of what use was the rule? » par rapport à « what was the use of the rule? » ?",
+              "options": [
+                "C'est plus familier, presque amical",
+                "C'est plus formel, plus froid, comme un verdict déjà rendu",
+                "C'est une vraie demande d'aide morale"
+              ],
+              "answer_index": 1,
+              "explanation": "L'inversion et le « of what use » haussent le registre : Chigurh juge, il ne discute pas."
+            },
+            {
+              "prompt": "Comment Chigurh démolit-il la morale de Carla Jean ?",
+              "options": [
+                "Il juge la règle à son résultat : si elle t'a menée ici, elle ne valait rien",
+                "Il reconnaît que sa règle était plus noble que la sienne",
+                "Il propose de suivre une nouvelle règle ensemble"
+              ],
+              "answer_index": 0,
+              "explanation": "Il ne débat pas du bien : il constate l'échec de la règle, donc son inutilité."
+            }
+          ],
+          "mood": "nocturne"
+        },
+        {
+          "id": "d2-sopranos-give-respect",
           "cefr_level": "C1",
           "level_label": "Réplique",
-          "theme": "Sarcasme",
-          "media_title": "Exit Clause (Thriller)",
-          "media_type": "Film",
-          "character": "Victor",
-          "grammar_notion": "« Buy it » (gober) + « Save the... » (rejet glacial)",
-          "highlighted_phrase": "who buys it",
-          "context": "Après avoir vendu son associé dans son dos, un cofondateur vient s'excuser en privé, la voix tremblante. Victor ne bouge pas d'un millimètre.",
-          "quote": "Save the apology for someone who buys it—you're only sorry you got caught.",
-          "literal_meaning": "Garde tes excuses pour quelqu'un qui les achète — tu es seulement désolé de t'être fait prendre.",
-          "real_subtext": "Arrête ton cinéma : tes remords sont bidon, si personne ne l'avait su tu aurais continué.",
-          "rule_explanation": "À l'oral, « buy something » veut souvent dire croire à un mensonge ou à une mise en scène (« I don't buy it » = je n'y crois pas une seconde). « Save the + nom » coupe court à une attitude jugée fausse.",
+          "theme": "Négociation",
+          "media_title": "The Sopranos",
+          "media_type": "Série",
+          "character": "Tony Soprano",
+          "grammar_notion": "« Those who… » + proverbe comme avertissement",
+          "highlighted_phrase": "give respect",
+          "context": "Un interlocuteur réclame du respect, comme un dû. Tony répond par une maxime, sans hausser le ton, comme s'il récitait une règle ancienne.",
+          "quote": "Those who want respect, give respect.",
+          "literal_meaning": "Ceux qui veulent le respect donnent le respect.",
+          "real_subtext": "Tu n'auras rien si tu n'as rien donné. Continue comme ça, et tu vas apprendre ce que coûte le manque de respect.",
+          "rule_explanation": "« Those who + verbe » pose une loi générale, presque un proverbe. En bouche de Tony, la maxime n'est pas de la sagesse : c'est un avertissement. « Give respect » est la condition non négociable, dite comme une évidence.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Que signifie « someone who buys it » dans cette réplique ?",
+              "prompt": "Tony répond par une maxime. Que fait vraiment « Those who want respect, give respect » ?",
               "options": [
-                "Quelqu'un qui rachètera ses parts dans l'entreprise",
-                "Quelqu'un d'assez naïf pour croire à son cinéma",
-                "Quelqu'un qui acceptera une compensation financière"
+                "Il enseigne une règle de politesse sans enjeu réel",
+                "Il pose une condition : le respect se mérite, et le manque se paie",
+                "Il s'excuse d'avoir lui-même manqué de respect"
               ],
               "answer_index": 1,
-              "explanation": "« To buy it » au sens figuré signifie gober une excuse, une histoire ou une manipulation."
+              "explanation": "La phrase a l'air d'un proverbe, mais elle fixe le prix : pas de respect donné, pas de respect reçu."
             },
             {
-              "prompt": "Quel est le coup de grâce caché dans la seconde moitié de la phrase ?",
+              "prompt": "Pourquoi la forme proverbiale rend-elle l'avertissement plus dur ?",
               "options": [
-                "Il l'accuse de regretter la sanction, pas la trahison elle-même",
-                "Il lui reproche d'avoir avoué trop tard devant les investisseurs",
-                "Il lui fait comprendre qu'il lui pardonnera s'il répare son erreur"
+                "Parce qu'elle transforme une menace personnelle en loi générale, donc indiscutable",
+                "Parce qu'elle montre que Tony plaisante pour détendre la table",
+                "Parce qu'elle invite à un débat ouvert sur le respect"
               ],
               "answer_index": 0,
-              "explanation": "« Only sorry you got caught » distingue le vrai remords de la simple panique d'être démasqué."
+              "explanation": "Un proverbe n'appelle pas de réponse. Tony n'argumente pas : il énonce la règle du milieu."
             }
           ],
           "mood": "nocturne"
@@ -374,187 +404,217 @@
     },
     {
       "day": 3,
-      "title": "Piques, Ego & Vérités qui piquent",
+      "title": "Ego, Argent & Piques sèches",
       "lessons": [
         {
-          "id": "d3-funny-thing-is",
+          "id": "d3-glengarry-closers-only",
           "cefr_level": "A2",
           "level_label": "Signal",
-          "theme": "Conflit",
-          "media_title": "Afterhours (Drame)",
-          "media_type": "Série",
-          "character": "Maya",
-          "grammar_notion": "« Funny thing is » (le piège qui se referme)",
-          "highlighted_phrase": "Funny thing is",
-          "context": "En pleine dispute, son partenaire jure qu'il n'a jamais donné son accord pour ce voyage. Maya sourit froidement et déverrouille son téléphone.",
-          "quote": "Funny thing is, I still have the text where you agreed to it.",
-          "literal_meaning": "Le truc drôle, c'est que j'ai encore le SMS où tu as dit oui.",
-          "real_subtext": "Tu mens droit dans mes yeux et j'ai la preuve qui t'enterre sous le pouce.",
-          "rule_explanation": "En conflit, « Funny thing is... » n'annonce jamais quelque chose de drôle : c'est la formule qui introduit le fait ou la preuve qui va coincer l'autre.",
+          "theme": "Bureau",
+          "media_title": "Glengarry Glen Ross",
+          "media_type": "Film",
+          "character": "Blake",
+          "grammar_notion": "« For … only » (exclusion brutale)",
+          "highlighted_phrase": "for closers only",
+          "context": "Blake débarque dans le bureau, voit un vendeur avec un café, et coupe net la salle avant même de présenter les chiffres.",
+          "quote": "Put that coffee down. Coffee's for closers only.",
+          "literal_meaning": "Pose ce café. Le café, c'est pour les closers seulement.",
+          "real_subtext": "Tu n'as encore rien vendu, donc tu n'as droit à rien — même pas à ta pause. Ici, seul le résultat existe.",
+          "rule_explanation": "« For X only » réserve un droit à un groupe et exclut tous les autres. « Closers » désigne ceux qui concluent les ventes. La phrase transforme un café en privilège de performance.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "En pleine dispute, ton interlocuteur commence par « Funny thing is... ». À quoi dois-tu t'attendre ?",
+              "prompt": "Blake voit un vendeur avec un café. Que fait « Coffee's for closers only » ?",
               "options": [
-                "Une blague pour détendre l'atmosphère",
-                "Un contre-argument sec ou une preuve qui va te coincer",
-                "Une anecdote hors sujet pour changer de conversation"
+                "Il offre une pause à toute l'équipe avant le brief",
+                "Il réserve un droit banal à ceux qui concluent, et humilie les autres",
+                "Il interdit le café pour des raisons de santé au bureau"
               ],
               "answer_index": 1,
-              "explanation": "« Funny thing is » sert à poser calmement une contradiction imparable."
+              "explanation": "Le café devient un badge : si tu ne closes pas, tu n'as même pas droit à ça."
+            },
+            {
+              "prompt": "Que sous-entend « for closers only » dans ce bureau ?",
+              "options": [
+                "Seuls ceux qui vendent vraiment ont le droit d'exister ici",
+                "Les closers doivent préparer le café des autres vendeurs",
+                "Blake va former les débutants juste après la pause"
+              ],
+              "answer_index": 0,
+              "explanation": "« Only » ferme le cercle : hors résultat, tu n'es personne dans cette pièce."
             }
           ],
-          "mood": "sharp"
+          "mood": "steel"
         },
         {
-          "id": "d3-keep-telling-yourself",
+          "id": "d3-wall-street-lack-of-better",
           "cefr_level": "B1",
           "level_label": "Mécanique",
-          "theme": "Sarcasme",
-          "media_title": "Last Call (Comédie dramatique)",
-          "media_type": "Série",
-          "character": "Sam",
-          "grammar_notion": "« Keep + V-ing » + « Sure » sarcastique (déni)",
-          "highlighted_phrase": "keep telling yourself",
-          "context": "Au bar, son ami jure pour la troisième fois qu'il a totalement tourné la page, tout en vérifiant les stories de son ex toutes les deux minutes.",
-          "quote": "Sure, keep telling yourself that if it helps you sleep at night.",
-          "literal_meaning": "Bien sûr, continue de te dire ça si ça t'aide à dormir la nuit.",
-          "real_subtext": "Tu es en plein déni, tu te mens à toi-même et personne ici n'est dupe.",
-          "rule_explanation": "« Keep + V-ing » marque la répétition obstinée. Associé à « telling yourself » et à un « Sure » blasé, il pointe quelqu'un qui essaie de se convaincre d'un mensonge.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Que renvoie vraiment « keep telling yourself that » à la figure de son ami ?",
-              "options": [
-                "Un encouragement pour renforcer sa confiance en lui",
-                "Le constat ironique qu'il est en plein déni et s'auto-persuade",
-                "Un conseil pour arrêter de penser à son ex avant de dormir"
-              ],
-              "answer_index": 1,
-              "explanation": "L'ajout « if it helps you sleep at night » enfonce le clou : tu te racontes une histoire rassurante qui est fausse."
-            }
-          ],
-          "mood": "sharp"
-        },
-        {
-          "id": "d3-read-the-room",
-          "cefr_level": "B2",
-          "level_label": "Nuance",
-          "theme": "Quotidien",
-          "media_title": "Table 9 (Comédie noire)",
+          "theme": "Négociation",
+          "media_title": "Wall Street",
           "media_type": "Film",
-          "character": "Sofia",
-          "grammar_notion": "Idiomes sociaux : « read the room » & « victory lap »",
-          "highlighted_phrase": "Read the room",
-          "context": "À un dîner tendu juste après une annonce de licenciements, Alex continue de se vanter bruyamment de son nouveau bonus. Sofia lui glisse deux mots à voix basse.",
-          "quote": "Read the room, Alex. Nobody here is in the mood for your victory lap.",
-          "literal_meaning": "Lis la pièce, Alex. Personne ici n'est d'humeur pour ton tour d'honneur.",
-          "real_subtext": "Tais-toi, tu es totalement à côté de la plaque et tu mets tout le monde mal à l'aise.",
-          "rule_explanation": "« Read the room » signifie capter l'ambiance et les émotions d'un groupe avant de parler. « Victory lap » (tour d'honneur) désigne ironiquement quelqu'un qui exhibe son succès au mauvais moment.",
+          "character": "Gordon Gekko",
+          "grammar_notion": "« For lack of a better word » (précaution avant un mot brutal)",
+          "highlighted_phrase": "for lack of a better word",
+          "context": "Devant les actionnaires, Gekko sent que le mot « greed » va choquer. Il l'annonce quand même, en faisant semblant de chercher un terme plus élégant.",
+          "quote": "Greed, for lack of a better word, is good.",
+          "literal_meaning": "La cupidité, faute d'un meilleur mot, est bonne.",
+          "real_subtext": "Oui, je parle bien de cupidité. Je sais que ça heurte, et je l'assume : c'est le moteur, pas un défaut.",
+          "rule_explanation": "« For lack of a better word » est une précaution oratoire : on prétend regretter le mot choisi, alors qu'on l'a choisi exprès. Ici, la parenthèse fait passer « greed » sans l'adoucir.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Si on te glisse « Read the room » à voix basse en soirée, quel est le vrai message ?",
+              "prompt": "À quoi sert « for lack of a better word » juste après « Greed » ?",
               "options": [
-                "Regarde qui est dans la pièce, ton patron vient d'arriver",
-                "Capte l'ambiance autour de toi : ton comportement est déplacé en ce moment",
-                "Parle plus fort, personne n'arrive à suivre ton histoire"
+                "À s'excuser sincèrement d'avoir choisi un mot trop fort",
+                "À faire passer un mot brutal en feignant de n'avoir pas trouvé mieux",
+                "À demander à la salle de proposer un synonyme plus poli"
               ],
               "answer_index": 1,
-              "explanation": "« Read the room » est un avertissement social immédiat : tu es en train de faire un gros hors-sujet émotionnel."
+              "explanation": "La formule feint l'hésitation. En réalité, Gekko verrouille « greed » et refuse de le remplacer."
+            },
+            {
+              "prompt": "Que fait Gekko en déclarant que la cupidité « is good » ?",
+              "options": [
+                "Il retourne un défaut moral en moteur légitime, sans vraiment le maquiller",
+                "Il promet de redistribuer les profits aux petits actionnaires",
+                "Il avoue qu'il a honte de ses méthodes devant la salle"
+              ],
+              "answer_index": 0,
+              "explanation": "Le verdict « is good » assume le mot. La précaution n'était qu'un gant pour le faire entrer."
             }
           ],
-          "mood": "sharp"
+          "mood": "steel"
         },
         {
-          "id": "d3-dont-flatter-yourself",
+          "id": "d3-goodfellas-funny-how",
           "cefr_level": "B2",
           "level_label": "Nuance",
           "theme": "Conflit",
-          "media_title": "Corner Office (Drame juridique)",
-          "media_type": "Série",
-          "character": "Hannah, associée",
-          "grammar_notion": "« Don't flatter yourself » + « cross one's mind »",
-          "highlighted_phrase": "Don't flatter yourself",
-          "context": "Un rival accuse Hannah d'avoir orchestré son changement de service par vengeance personnelle. Elle laisse échapper un rire bref.",
-          "quote": "Don't flatter yourself—you didn't even cross my mind when I signed that.",
-          "literal_meaning": "Ne te flatte pas — tu ne m'as même pas traversé l'esprit quand j'ai signé ça.",
-          "real_subtext": "Tu te crois important, mais tu n'existes même pas sur mon radar.",
-          "rule_explanation": "« Don't flatter yourself » frappe directement l'ego (« ne te prends pas pour le centre du monde »). « Didn't even cross my mind » achève la réplique par l'indifférence totale.",
+          "media_title": "Goodfellas",
+          "media_type": "Film",
+          "character": "Tommy DeVito",
+          "grammar_notion": "« Funny how? » (relance qui force l'autre à s'expliquer)",
+          "highlighted_phrase": "Funny how?",
+          "context": "Henry rit et dit que Tommy est drôle. Autour de la table, le rire se fige. Tommy ne sourit plus et demande de préciser.",
+          "quote": "Funny how? I mean funny like I'm a clown, I amuse you?",
+          "literal_meaning": "Drôle comment ? Je veux dire drôle comme un clown, je t'amuse ?",
+          "real_subtext": "Tu viens de me manquer de respect en riant. Explique-toi, maintenant, devant tout le monde.",
+          "rule_explanation": "« Funny how? » reprend un mot anodin et le transforme en interrogatoire. « I mean » relance pour forcer une définition. L'escalade est passive-agressive : le ton reste calme, la menace monte.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "En quoi « Don't flatter yourself » pique-t-il plus fort qu'un simple « It's not about you » ?",
+              "prompt": "Henry dit que Tommy est drôle. Que déclenche « Funny how? » ?",
               "options": [
-                "Il attaque directement l'ego en sous-entendant que l'autre se surestime",
-                "Il avoue à demi-mot qu'elle l'admire en secret",
-                "Il indique qu'elle a signé le document sans le lire"
-              ],
-              "answer_index": 0,
-              "explanation": "L'expression réduit son rival au rang de personne prétentieuse qui s'invente une importance qu'elle n'a pas."
-            },
-            {
-              "prompt": "Que traduit exactement « you didn't even cross my mind » ?",
-              "options": [
-                "Elle a longuement hésité avant d'écarter son nom",
-                "Elle n'a même pas pensé à lui une seule fraction de seconde",
-                "Elle refuse de lui révéler ce qu'elle pense de lui"
+                "Une demande de raconter la blague jusqu'au bout",
+                "Une relance qui transforme un compliment anodin en interrogatoire",
+                "Un fou rire partagé autour de la table"
               ],
               "answer_index": 1,
-              "explanation": "« Cross someone's mind » désigne une pensée même fugitive : avec « didn't even », c'est le néant absolu."
+              "explanation": "Tommy refuse le rire facile. Il exige qu'on définisse le mot, donc qu'on assume l'affront."
+            },
+            {
+              "prompt": "Pourquoi Tommy enchaîne-t-il avec « funny like I'm a clown » ?",
+              "options": [
+                "Pour forcer Henry à dire s'il se moque de lui, devant tout le monde",
+                "Pour proposer de faire un numéro comique après le dîner",
+                "Pour détendre l'atmosphère après un simple malentendu"
+              ],
+              "answer_index": 0,
+              "explanation": "L'image du clown pousse l'autre dans un coin : soit tu retires le mot, soit tu assumes l'insulte."
             }
           ],
-          "mood": "steel"
+          "mood": "nocturne"
         },
         {
-          "id": "d3-far-be-it-from-me",
-          "cefr_level": "C1",
-          "level_label": "Réplique",
-          "theme": "Bureau",
-          "media_title": "Boardroom (Satire corporate)",
+          "id": "d3-downton-middle-class",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Sarcasme",
+          "media_title": "Downton Abbey",
           "media_type": "Série",
-          "character": "Diane, directrice financière",
-          "grammar_notion": "Fausse modestie assassine (« Far be it from me to... »)",
-          "highlighted_phrase": "Far be it from me",
-          "context": "Le nouveau directeur déroule une stratégie coûteuse que toute la salle sait bancale. Diane pose son stylo avec un calme olympien.",
-          "quote": "Far be it from me to question your genius, but who exactly is paying for this?",
-          "literal_meaning": "Loin de moi l'idée de remettre en question ton génie, mais qui exactement paie pour ça ?",
-          "real_subtext": "Ton plan est absurde et tu n'as même pas pensé au budget — je te démonte devant tout le monde avec le sourire.",
-          "rule_explanation": "« Far be it from me to + verbe » est un bouclier sarcastique classique : on prétend s'effacer humblement juste avant de porter un coup chirurgical après le « but ».",
+          "character": "Violet Crawley",
+          "grammar_notion": "« Very middle class » (mépris de classe sous affection)",
+          "highlighted_phrase": "very middle class",
+          "context": "Quelqu'un de la famille baisse les bras trop vite. Violet pose une main verbale, presque tendre, et tranche.",
+          "quote": "Don't be defeatist, dear, it's very middle class.",
+          "literal_meaning": "Ne sois pas défaitiste, ma chère, c'est très classe moyenne.",
+          "real_subtext": "Ton découragement te rabaisse. Chez nous, on ne se permet pas cette faiblesse de petit milieu.",
+          "rule_explanation": "« Dear » feint l'affection. « Very middle class » n'est pas une description sociale neutre : dans la bouche de Violet, c'est un verdict de mauvais goût. La politesse britannique sert de gant au mépris.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Quand un anglophone ouvre sa phrase par « Far be it from me to... », que s'apprête-t-il à faire ?",
+              "prompt": "Violet dit « dear » puis « very middle class ». Comment lire ce mélange ?",
               "options": [
-                "Se retirer humblement du débat par respect pour l'expert",
-                "Faire exactement la critique qu'il prétend vouloir éviter, en mode sarcastique",
-                "Approuver le plan tout en demandant un délai supplémentaire"
+                "Une vraie consolation, suivie d'un conseil pratique",
+                "Une fausse tendresse qui sert de gant à un mépris de classe",
+                "Une invitation à rejoindre fièrement la classe moyenne"
               ],
               "answer_index": 1,
-              "explanation": "C'est une formule de fausse humilité : elle sert presque toujours à annoncer une objection cinglante."
+              "explanation": "« Dear » amortit en surface. Le vrai coup, c'est le classement social qui suit."
             },
             {
-              "prompt": "Quel effet produit « your genius » juste avant la question finale ?",
+              "prompt": "Que vise vraiment « it's very middle class » ?",
               "options": [
-                "L'excès de flatterie met en lumière l'absurdité d'un oubli financier basique",
-                "Il rappelle que le directeur a déjà réussi un projet similaire",
-                "Il cherche à détendre l'atmosphère avant de valider le budget"
+                "Le prix trop élevé d'un objet de la maison",
+                "Le fait de baisser les bras, jugé indigne de leur rang",
+                "Un compliment sur la simplicité et le bon sens"
               ],
-              "answer_index": 0,
-              "explanation": "L'écart entre le compliment hyperbolique (« genius ») et la question terre-à-terre (« who is paying? ») ridiculise le plan sans élever la voix."
+              "answer_index": 1,
+              "explanation": "Chez Violet, « middle class » n'informe pas : ça disqualifie une attitude comme vulgaire."
             }
           ],
-          "mood": "steel"
+          "mood": "throne"
+        },
+        {
+          "id": "d3-mean-girls-make-happen",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Quotidien",
+          "media_title": "Mean Girls",
+          "media_type": "Film",
+          "character": "Regina George",
+          "grammar_notion": "« Make + complément + happen » (causatif du rejet social)",
+          "highlighted_phrase": "make 'fetch' happen",
+          "context": "Gretchen tente encore d'imposer « fetch » comme mot cool du lycée. Regina coupe, devant tout le groupe, sans hausser le ton.",
+          "quote": "Stop trying to make 'fetch' happen. It's not going to happen.",
+          "literal_meaning": "Arrête d'essayer de faire arriver « fetch ». Ça n'arrivera pas.",
+          "real_subtext": "Tu forces un truc que personne ne veut. Lâche l'affaire : tu te ridiculises, et moi je décide de ce qui passe.",
+          "rule_explanation": "« Make something happen » veut dire provoquer un résultat. « Stop trying to make X happen » dit que l'effort est vain et un peu pathétique. La répétition « happen / not going to happen » ferme la porte.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Regina dit « Stop trying to make 'fetch' happen ». Que vise-t-elle ?",
+              "options": [
+                "Encourager Gretchen à continuer jusqu'à ce que le mot prenne",
+                "Couper net un effort social forcé, jugé ridicule",
+                "Proposer un autre mot à la place de fetch"
+              ],
+              "answer_index": 1,
+              "explanation": "Regina ne débat pas du mot : elle humilie l'effort de le rendre cool."
+            },
+            {
+              "prompt": "Que fait la structure « make 'fetch' happen » ?",
+              "options": [
+                "Elle décrit un mot qui s'impose tout seul, sans effort",
+                "Elle montre que quelqu'un essaie de provoquer un succès qui ne vient pas",
+                "Elle signifie que fetch est déjà adopté par tout le lycée"
+              ],
+              "answer_index": 1,
+              "explanation": "Le causatif « make X happen » révèle la fabrication : Gretchen force, le groupe ne suit pas."
+            }
+          ],
+          "mood": "sharp"
         }
       ]
     },

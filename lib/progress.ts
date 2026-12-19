@@ -310,6 +310,24 @@ export function featuredDayNumber(
   return dayNumbers[shotIndexForDate(date, dayNumbers.length)] ?? dayNumbers[0];
 }
 
+/** Keep only history entries whose lesson still exists in the current pack. */
+export function historyForPack(
+  history: Record<string, LessonHistoryEntry>,
+  validLessonIds: ReadonlySet<string>,
+): Record<string, LessonHistoryEntry> {
+  const filtered: Record<string, LessonHistoryEntry> = {};
+  for (const [id, entry] of Object.entries(history)) {
+    if (validLessonIds.has(id)) filtered[id] = entry;
+  }
+  return filtered;
+}
+
+export function packLessonIds(
+  days: { lessons: { id: string }[] }[],
+): Set<string> {
+  return new Set(days.flatMap((day) => day.lessons.map((lesson) => lesson.id)));
+}
+
 export function rankPoints(history: Record<string, LessonHistoryEntry>): number {
   let points = 0;
   for (const entry of Object.values(history)) {

@@ -13,9 +13,11 @@ import {
   emptyProgress,
   featuredDayNumber,
   formatCountdown,
+  historyForPack,
   loadProgress,
   localDateString,
   msUntilLocalMidnight,
+  packLessonIds,
   padShot,
   perfectScore,
   progressSnapshot,
@@ -46,6 +48,9 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
   const mounted = useSyncExternalStore(subscribeProgress, () => true, () => false);
   const progressJson = useSyncExternalStore(subscribeProgress, progressSnapshot, () => "");
   const progress = mounted && progressJson ? loadProgress() : emptyProgress();
+  const validLessonIds = packLessonIds(days);
+  const packHistory = historyForPack(progress.lessonHistory, validLessonIds);
+  const packProgress = { ...progress, lessonHistory: packHistory };
   const today = mounted ? localDateString() : null;
   const [view, setView] = useState<View>("hub");
   const [activeDay, setActiveDay] = useState<number | null>(null);
@@ -62,10 +67,10 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
   const dailyDay = days.find((day) => day.day === featuredDay) ?? days[0];
   const streak = today ? displayedStreak(progress.streak, today) : 0;
   const completedCount = days.filter((day) => progress.days[String(day.day)]).length;
-  const rank = rankInfo(progress.lessonHistory);
-  const keyCount = Object.keys(progress.lessonHistory).length;
+  const rank = rankInfo(packHistory);
+  const keyCount = Object.keys(packHistory).length;
   const totalKeys = days.reduce((sum, day) => sum + day.lessons.length, 0);
-  const theme = mounted ? dominantTheme(progress.lessonHistory) : null;
+  const theme = mounted ? dominantTheme(packHistory) : null;
   const [debriefMeta, setDebriefMeta] = useState({
     rankName: rank.name,
     previousRankName: rank.name,
@@ -95,17 +100,18 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
   ) {
     if (activeDay === null || !today) return;
     const isDaily = dailyDay?.day === activeDay;
-    const beforeRank = rankInfo(progress.lessonHistory);
-    const beforeKeys = Object.keys(progress.lessonHistory).length;
+    const beforeRank = rankInfo(packHistory);
+    const beforeKeys = Object.keys(packHistory).length;
     const next = recordShot(progress, activeDay, results, isDaily, today, lessons);
-    const afterRank = rankInfo(next.lessonHistory);
+    const nextPackHistory = historyForPack(next.lessonHistory, validLessonIds);
+    const afterRank = rankInfo(nextPackHistory);
     saveProgress(next);
     setSessionResults(results);
     setDebriefMeta({
       rankName: afterRank.name,
       previousRankName: beforeRank.name,
       rankUp: afterRank.name !== beforeRank.name,
-      newKeys: Object.keys(next.lessonHistory).length - beforeKeys,
+      newKeys: Object.keys(nextPackHistory).length - beforeKeys,
       nextName: afterRank.nextName,
       progress: rankBarPercent(afterRank.points, afterRank.nextAt),
       previousProgress:
@@ -116,7 +122,7 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
       nextAt: afterRank.nextAt,
       remaining: afterRank.remaining,
       gain: Math.max(0, afterRank.points - beforeRank.points),
-      theme: dominantTheme(next.lessonHistory),
+      theme: dominantTheme(nextPackHistory),
     });
     setView("debrief");
     window.scrollTo({ top: 0, behavior: "auto" });
@@ -136,7 +142,7 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
         <Hub
           days={days}
           mounted={mounted}
-          progress={progress}
+          progress={packProgress}
           today={today}
           dailyDay={dailyDay?.day ?? null}
           streak={streak}
