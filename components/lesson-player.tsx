@@ -180,16 +180,14 @@ function LessonView({
   return (
     <main className="flex flex-1 flex-col">
       <article className="rounded-2xl border border-line bg-paper-raised px-5 py-5 sm:px-6 sm:py-6">
-        <p className="text-sm font-medium tracking-tight text-ink">
-          {lesson.cefr_level} · {lesson.level_label}
-        </p>
-        <p className="mt-2 text-[0.98rem] leading-6 text-ink">{lesson.grammar_notion}</p>
-        <p className="mt-1 text-sm leading-6 text-muted">
-          {lesson.media_title} · {lesson.character}
-        </p>
-        <p className="mt-3 text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
-          {lesson.theme} · {lesson.media_type}
-        </p>
+        <div className="flex items-start justify-between gap-3">
+          <p className="text-sm leading-6 text-muted">
+            {lesson.media_title} · {lesson.character}
+          </p>
+          <span className="shrink-0 rounded-full border border-line px-2 py-0.5 text-[11px] font-medium tracking-[0.08em] text-muted">
+            {lesson.cefr_level}
+          </span>
+        </div>
 
         <p className="mt-5 text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
           La scène
@@ -289,17 +287,10 @@ function LessonView({
 
       {allAnswered ? (
         <div ref={revealRef} className="mt-8">
-          <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
-            La règle
-          </p>
-          <p className="mt-2 text-[1.02rem] leading-7 text-ink">
-            {lesson.rule_explanation}
-          </p>
-
-          <div className="mt-5 grid gap-3">
+          <div className="grid gap-3">
             <div className="border-l-2 border-line py-1 pl-4">
               <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
-                Sens littéral
+                Ce qu&apos;il dit
               </p>
               <p className="mt-1.5 text-[0.98rem] leading-7 text-muted">
                 {lesson.literal_meaning}
@@ -307,12 +298,24 @@ function LessonView({
             </div>
             <div className="rounded-xl bg-subtext-soft px-4 py-3">
               <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-subtext">
-                Vrai sous-entendu
+                Ce qu&apos;il veut vraiment dire
               </p>
               <p className="mt-1.5 text-[1.02rem] font-medium leading-7 text-ink">
                 {lesson.real_subtext}
               </p>
             </div>
+          </div>
+
+          <div className="mt-4 rounded-xl border border-line bg-paper-raised px-4 py-3">
+            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
+              La clé d&apos;anglais
+            </p>
+            <p className="mt-2 text-[1.02rem] font-semibold leading-7 text-ink">
+              {lesson.grammar_notion}
+            </p>
+            <p className="mt-1.5 text-[0.98rem] leading-7 text-ink/90">
+              {lesson.rule_explanation}
+            </p>
           </div>
 
           <button

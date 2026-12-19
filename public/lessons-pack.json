@@ -2,180 +2,180 @@
   "days": [
     {
       "day": 1,
-      "title": "Politesse froide & Bureau",
+      "title": "Pouvoir, Sang-froid & Claque verbale",
       "lessons": [
         {
-          "id": "d1-do-emphasis",
+          "id": "d1-breaking-bad-danger",
           "cefr_level": "A2",
           "level_label": "Signal",
-          "theme": "Bureau",
-          "media_title": "Open Space (satire de bureau)",
+          "theme": "Conflit",
+          "media_title": "Breaking Bad",
           "media_type": "Série",
-          "character": "Sam, chef de projet",
-          "grammar_notion": "Auxiliaire « do » d'emphase au passé",
-          "highlighted_phrase": "did send",
-          "context": "En réunion, Mark accuse Sam devant tout le monde de ne pas lui avoir envoyé la présentation mise à jour.",
-          "quote": "I did send the updated file before lunch, Mark. Check your spam folder.",
-          "literal_meaning": "J'ai bien envoyé le fichier mis à jour avant midi, Mark. Vérifie tes spams.",
-          "real_subtext": "Ne me fais pas passer pour un incompétent devant l'équipe : le problème vient de toi.",
-          "rule_explanation": "En phrase affirmative, insérer « did » devant la base verbale (« did send ») sert à contredire un doute ou un reproche, comme notre « si, je l'ai envoyé » en français.",
+          "character": "Walter White",
+          "grammar_notion": "« I am » sans contraction + « the »",
+          "highlighted_phrase": "I am the danger",
+          "context": "Skyler supplie Walter d'aller voir la police, persuadée que sa vie est menacée. Il la coupe net.",
+          "quote": "I am not in danger, Skyler. I am the danger.",
+          "literal_meaning": "Je ne suis pas en danger, Skyler. Je suis le danger.",
+          "real_subtext": "Arrête de me prendre pour une victime : c'est moi qui fais peur aux autres.",
+          "rule_explanation": "À l'oral, tout le monde dit « I'm ». Quand un anglophone détache « I am », c'est pour taper du poing sur la table. Passer de « in danger » à « the danger » retourne totalement le rapport de force.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Pourquoi Sam dit-il « I did send » au lieu de « I sent » ?",
+              "prompt": "Pourquoi Walter dit-il « I am » au lieu de « I'm » ?",
               "options": [
-                "Pour montrer que l'envoi est encore en cours",
-                "Pour contredire fermement un reproche ou un doute",
-                "Pour s'excuser poliment d'un retard"
+                "Pour parler plus lentement à sa femme",
+                "Pour marteler son autorité et imposer un ton glacial",
+                "Parce que « I'm » ne s'utilise pas devant un nom"
               ],
               "answer_index": 1,
-              "explanation": "L'auxiliaire « did » accentué en phrase affirmative sert à insister face à une contradiction."
+              "explanation": "Ne pas contracter « I am » à l'oral sert à appuyer chaque mot pour montrer qu'on est deadly serious."
             },
             {
-              "prompt": "Que révèle la seconde phrase « Check your spam folder » ?",
+              "prompt": "Que change le passage de « in danger » à « the danger » ?",
               "options": [
-                "Il renvoie discrètement la faute sur Mark",
-                "Il pense que le serveur mail est en panne",
-                "Il propose de renvoyer le fichier après la réunion"
+                "Il passe du statut de victime à celui de menace",
+                "Il explique que le danger est déjà passé",
+                "Il avoue que sa famille risque la prison"
               ],
               "answer_index": 0,
-              "explanation": "Plutôt que de renvoyer le mail, il oblige Mark à admettre devant le groupe qu'il n'a pas cherché."
+              "explanation": "« In danger » = subir la menace ; « the danger » = incarner la menace soi-même."
             }
           ]
         },
         {
-          "id": "d1-always-ing-annoyance",
+          "id": "d1-suits-play-the-man",
           "cefr_level": "B1",
           "level_label": "Mécanique",
-          "theme": "Quotidien",
-          "media_title": "Coloc & Co (sitcom)",
+          "theme": "Négociation",
+          "media_title": "Suits",
           "media_type": "Série",
-          "character": "Maya",
-          "grammar_notion": "Present continuous + « always » (agacement)",
-          "highlighted_phrase": "always leaving",
-          "context": "Son colocataire retourne tout le salon en cherchant ses clés et lui reproche de les avoir déplacées.",
-          "quote": "You're always leaving your keys on the counter and then blaming me when you're late.",
-          "literal_meaning": "Tu es toujours en train de laisser tes clés sur le comptoir et de me blâmer quand tu es en retard.",
-          "real_subtext": "J'en ai assez de ce comportement répétitif, prends tes responsabilités.",
-          "rule_explanation": "En cours, on apprend que « always » va avec le present simple. Avec « be + -ing », la structure exprime l'exaspération face à une habitude jugée pénible.",
+          "character": "Harvey Specter",
+          "grammar_notion": "Double sens du verbe « play »",
+          "highlighted_phrase": "play the man",
+          "context": "Les chiffres d'un procès jouent contre lui. Mike s'inquiète, mais Harvey garde son calme.",
+          "quote": "I don't play the odds, I play the man.",
+          "literal_meaning": "Je ne joue pas les probabilités, je joue l'homme.",
+          "real_subtext": "Je me fiche des statistiques : je lis les failles de mon adversaire pour le faire craquer.",
+          "rule_explanation": "En anglais réel, « play » ne veut pas juste dire jouer. « Play the odds » = miser sur les probabilités ; « play someone » = lire psychologiquement et manipuler la personne en face.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Pourquoi Maya utilise-t-elle « are always leaving » au lieu de « always leave » ?",
+              "prompt": "Que veut dire Harvey par « I play the man » ?",
               "options": [
-                "Parce qu'il est en train de poser ses clés à cet instant précis",
-                "Parce que cette habitude l'agace et qu'elle lui fait un reproche",
-                "Parce que c'est une habitude toute récente de cette semaine"
+                "Il cible la psychologie et les failles de son adversaire",
+                "Il préfère régler l'affaire par un duel loyal",
+                "Il fait semblant d'être l'avocat du camp d'en face"
               ],
-              "answer_index": 1,
-              "explanation": "La combinaison « be + always + V-ing » sert à exprimer l'irritation face à un comportement qui revient trop souvent."
+              "answer_index": 0,
+              "explanation": "« To play someone » en négociation signifie lire son jeu, anticiper ses réactions et l'amener où on veut."
             }
           ]
         },
         {
-          "id": "d1-might-want-to-hedging",
+          "id": "d1-got-true-king",
           "cefr_level": "B2",
           "level_label": "Nuance",
-          "theme": "Bureau",
-          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "theme": "Conflit",
+          "media_title": "Game of Thrones",
           "media_type": "Série",
-          "character": "Claire, associée senior",
-          "grammar_notion": "Hedging avec « might want to » (ordre déguisé)",
-          "highlighted_phrase": "might want to",
-          "context": "Un avocat junior vient de déposer une note juridique qu'il croit terminée. Claire la parcourt en silence pendant cinq secondes.",
-          "quote": "That's a bold first draft. You might want to double-check section four before the client sees it.",
-          "literal_meaning": "C'est un premier jet audacieux. Tu pourrais vouloir revérifier la section quatre avant que le client ne la voie.",
-          "real_subtext": "Il y a une grosse erreur dans la section quatre. Corrige-la immédiatement, ce document ne part pas comme ça.",
-          "rule_explanation": "En milieu pro anglophone, « you might want to » adoucit en surface un ordre ferme (hedging) : plus la hiérarchie est marquée, moins c'est optionnel.",
+          "character": "Tywin Lannister",
+          "grammar_notion": "« Must » + « is no » (verdict glacial)",
+          "highlighted_phrase": "must say",
+          "context": "Le jeune roi Joffrey pique une crise en plein conseil et hurle qu'il est le roi. Son grand-père le glace d'une seule phrase.",
+          "quote": "Any man who must say, 'I am the king,' is no true king.",
+          "literal_meaning": "Tout homme qui doit dire « je suis le roi » n'est pas un vrai roi.",
+          "real_subtext": "Si tu as besoin de crier ton titre pour te faire obéir, c'est que tu n'as aucun pouvoir réel.",
+          "rule_explanation": "Ici, « must say » pointe la faiblesse : être obligé de rappeler son statut. Et « is no true king » claque beaucoup plus sec et définitif qu'un simple « is not a true king ».",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Quel est le vrai niveau d'urgence derrière « You might want to double-check » ?",
+              "prompt": "Quel effet produit « is no true king » par rapport à « is not a true king » ?",
               "options": [
-                "C'est une suggestion facultative si le junior a du temps libre",
-                "C'est un ordre ferme : il y a un défaut à corriger avant l'envoi",
-                "Elle lui demande de supprimer entièrement la section quatre"
+                "C'est plus hésitant et diplomatique",
+                "C'est plus sec, tranchant et sans appel",
+                "Cela signifie qu'il n'y a plus de roi sur le trône"
               ],
               "answer_index": 1,
-              "explanation": "Dans la bouche d'une supérieure, « might want to » n'est pas une option : c'est une directive polie."
+              "explanation": "Mettre « no » directement devant un nom (« no true king ») donne un verdict catégorique."
+            }
+          ]
+        },
+        {
+          "id": "d1-succession-serious",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Conflit",
+          "media_title": "Succession",
+          "media_type": "Série",
+          "character": "Logan Roy",
+          "grammar_notion": "« Serious » au sens pouvoir + le « but » qui efface tout",
+          "highlighted_phrase": "not serious people",
+          "context": "Dans une salle de karaoké, le milliardaire Logan Roy tente une dernière discussion avec ses enfants qui veulent lui arracher son empire.",
+          "quote": "I love you, but you are not serious people.",
+          "literal_meaning": "Je vous aime, mais vous n'êtes pas des gens sérieux.",
+          "real_subtext": "Vous êtes des amateurs : vous n'avez pas le niveau pour diriger quoi que ce soit.",
+          "rule_explanation": "En anglais business ou de pouvoir, « not serious » ne veut pas dire « drôle » : ça veut dire « pas crédible, pas au niveau ». Et tout ce qui précède un « but » est annulé par la claque qui suit.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que signifie vraiment « you are not serious people » ici ?",
+              "options": [
+                "Ils font trop de blagues pendant les réunions",
+                "Ils manquent de crédibilité et ne sont pas à la hauteur des enjeux",
+                "Ils ne s'intéressent pas vraiment à l'entreprise"
+              ],
+              "answer_index": 1,
+              "explanation": "Qualifier quelqu'un de « not serious » dans un rapport de force, c'est lui dire qu'il ne mérite même pas d'être à la table."
             },
             {
-              "prompt": "À quoi sert « That's a bold first draft » au début de la réplique ?",
+              "prompt": "À quoi sert « I love you, but... » au début de la réplique ?",
               "options": [
-                "À féliciter la prise de risque juridique",
-                "À amortir la critique sèche qui arrive juste après",
-                "À valider la version finale du document"
+                "À amortir en surface avant de lâcher un verdict brutal",
+                "À rappeler que la famille passe avant les affaires",
+                "À s'excuser de ne pas leur laisser sa place"
               ],
-              "answer_index": 1,
-              "explanation": "Qualifier le travail de « first draft » (brouillon) alors que le junior le pensait fini recadre d'entrée le niveau d'exigence."
+              "answer_index": 0,
+              "explanation": "Le « but » renverse la phrase : la marque d'affection du début rend la condamnation finale encore plus froide."
             }
           ]
         },
         {
-          "id": "d1-would-shift-blame",
-          "cefr_level": "B2",
-          "level_label": "Nuance",
-          "theme": "Négociation",
-          "media_title": "Le Conseil (drame corporate)",
-          "media_type": "Série",
-          "character": "Victor, directeur financier",
-          "grammar_notion": "Modal « would » pour déléguer un refus à un tiers",
-          "highlighted_phrase": "would see it",
-          "context": "Une directrice marketing défend une hausse de budget ambitieuse. Victor garde le sourire et pose son stylo.",
-          "quote": "I hear what you're saying, I really do. I'm just not sure the board would see it that way.",
-          "literal_meaning": "J'entends ce que tu dis, vraiment. Je ne suis juste pas sûr que le conseil le verrait de cette façon.",
-          "real_subtext": "Je suis contre ton projet, mais je mets le blocage sur le dos du conseil pour éviter un conflit frontal.",
-          "rule_explanation": "« I hear what you're saying » valide l'écoute sans marquer l'accord. Ensuite, le conditionnel « would » projette le refus sur une autorité extérieure (« the board »).",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Que fait Victor en combinant « I hear what you're saying » et « the board would see it » ?",
-              "options": [
-                "Il soutient le projet mais veut préparer un meilleur dossier",
-                "Il enterre l'idée tout en se protégeant derrière le conseil",
-                "Il avoue ne pas avoir encore lu les chiffres"
-              ],
-              "answer_index": 1,
-              "explanation": "C'est un classique du refus diplomatique : empathie de façade, puis transfert de responsabilité vers un tiers."
-            }
-          ]
-        },
-        {
-          "id": "d1-by-all-means-irony",
+          "id": "d1-social-network-invented",
           "cefr_level": "C1",
           "level_label": "Réplique",
           "theme": "Sarcasme",
-          "media_title": "Ligne Rouge (thriller politique)",
+          "media_title": "The Social Network",
           "media_type": "Film",
-          "character": "Hannah, conseillère de crise",
-          "grammar_notion": "Impératif négatif + « by all means » (ironie sèche)",
-          "highlighted_phrase": "By all means",
-          "context": "Un candidat impulsif menace de faire fuiter un dossier sensible aux journalistes malgré l'avis de son équipe.",
-          "quote": "Oh, don't let me stop you. By all means, leak it to the press and watch what happens.",
-          "literal_meaning": "Oh, ne me laisse pas t'arrêter. Je t'en prie, fais-le fuiter à la presse et regarde ce qui arrive.",
-          "real_subtext": "Si tu fais ça, tu te suicides politiquement et je ne viendrai pas te sauver.",
-          "rule_explanation": "Pris à la lettre, « by all means » est une permission chaleureuse (« je t'en prie »). Combiné à « don't let me stop you » et à une conséquence implicite (« watch what happens »), il bascule en avertissement ironique.",
+          "character": "Mark Zuckerberg",
+          "grammar_notion": "Conditionnel mixte (« were » → « would have »)",
+          "highlighted_phrase": "you'd have invented",
+          "context": "En plein interrogatoire d'avocats, les frères Winklevoss accusent Mark de leur avoir volé l'idée de Facebook.",
+          "quote": "If you guys were the inventors of Facebook, you'd have invented Facebook.",
+          "literal_meaning": "Si vous étiez les inventeurs de Facebook, vous auriez inventé Facebook.",
+          "real_subtext": "Vous aviez juste une idée floue : si vous aviez vraiment le talent pour la bâtir, le site existerait grâce à vous.",
+          "rule_explanation": "C'est un conditionnel mixte redoutable : « If you were » (qui vous prétendez être) entraîne « you'd have invented » (ce que vous auriez fait dans le passé). La répétition sèche de « Facebook » clôt le débat.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Quelle est la vraie intention de Hannah ici ?",
+              "prompt": "Pourquoi Mark mélange-t-il « were » et « you'd have invented » ?",
               "options": [
-                "Elle donne son feu vert pour contacter les journalistes",
-                "Elle se retire du dossier par indifférence",
-                "Elle lance un avertissement ironique contre une décision suicidaire"
+                "Pour opposer ce qu'ils prétendent être à ce qu'ils ont été incapables de faire",
+                "Parce qu'il hésite sur la date exacte de création du site",
+                "Pour dire qu'ils vont bientôt créer un réseau concurrent"
               ],
-              "answer_index": 2,
-              "explanation": "Le contraste entre la permission polie (« By all means ») et la menace voilée (« watch what happens ») crée une ironie sèche."
+              "answer_index": 0,
+              "explanation": "Le conditionnel mixte relie une identité prétendue dans le présent à une absence de résultat concret dans le passé."
             }
           ]
         }
