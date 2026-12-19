@@ -15,6 +15,14 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   title: "Sous-entendu",
   description: "Cinq scènes pour entendre ce que l'anglais dit vraiment.",
+  appleWebApp: {
+    capable: true,
+    title: "Sous-entendu",
+    statusBarStyle: "default",
+  },
+  icons: {
+    apple: "/icon-192.png",
+  },
 };
 
 export const viewport: Viewport = {

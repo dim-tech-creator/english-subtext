@@ -6,20 +6,24 @@ import {
   completedToday,
   displayedStreak,
   emptyProgress,
+  featuredDayNumber,
   formatCountdown,
   loadProgress,
   localDateString,
   msUntilLocalMidnight,
   padShot,
   perfectScore,
+  precisionRate,
   progressSnapshot,
+  rankInfo,
   recordShot,
   saveProgress,
   sceneStatus,
   shareText,
-  shotIndexForDate,
   statusSquares,
   subscribeProgress,
+  THEME_FILTERS,
+  themeStats,
   type ProgressState,
   type SceneStatus,
 } from "@/lib/progress";
@@ -40,10 +44,26 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
   const [sessionResults, setSessionResults] = useState<SceneStatus[]>([]);
   const [sessionKey, setSessionKey] = useState(0);
 
-  const dailyIndex = today ? shotIndexForDate(new Date(`${today}T12:00:00`), days.length) : 0;
-  const dailyDay = days[dailyIndex] ?? days[0];
+  const featuredDay = today
+    ? featuredDayNumber(
+        days.map((day) => day.day),
+        progress,
+        new Date(`${today}T12:00:00`),
+      )
+    : (days[0]?.day ?? 1);
+  const dailyDay = days.find((day) => day.day === featuredDay) ?? days[0];
   const streak = today ? displayedStreak(progress.streak, today) : 0;
   const completedCount = days.filter((day) => progress.days[String(day.day)]).length;
+  const rank = rankInfo(progress.lessonHistory);
+  const keyCount = Object.keys(progress.lessonHistory).length;
+  const totalKeys = days.reduce((sum, day) => sum + day.lessons.length, 0);
+  const [debriefMeta, setDebriefMeta] = useState({
+    rankName: rank.name,
+    rankUp: false,
+    newKeys: 0,
+    nextName: rank.nextName,
+    progress: rank.progress,
+  });
 
   function startShot(day: number) {
     setActiveDay(day);
@@ -53,12 +73,25 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
-  function finishShot(results: SceneStatus[]) {
+  function finishShot(
+    results: SceneStatus[],
+    lessons: { id: string; theme: string; status: SceneStatus }[],
+  ) {
     if (activeDay === null || !today) return;
     const isDaily = dailyDay?.day === activeDay;
-    const next = recordShot(progress, activeDay, results, isDaily, today);
+    const beforeRank = rankInfo(progress.lessonHistory).name;
+    const beforeKeys = Object.keys(progress.lessonHistory).length;
+    const next = recordShot(progress, activeDay, results, isDaily, today, lessons);
+    const afterRank = rankInfo(next.lessonHistory);
     saveProgress(next);
     setSessionResults(results);
+    setDebriefMeta({
+      rankName: afterRank.name,
+      rankUp: afterRank.name !== beforeRank,
+      newKeys: Object.keys(next.lessonHistory).length - beforeKeys,
+      nextName: afterRank.nextName,
+      progress: afterRank.progress,
+    });
     setView("debrief");
     window.scrollTo({ top: 0, behavior: "auto" });
   }
@@ -82,6 +115,9 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
           dailyDay={dailyDay?.day ?? null}
           streak={streak}
           completedCount={completedCount}
+          rankName={rank.name}
+          keyCount={keyCount}
+          totalKeys={totalKeys}
           onStart={startShot}
         />
       ) : view === "play" ? (
@@ -97,6 +133,11 @@ export function LessonPlayer({ days }: LessonPlayerProps) {
           results={sessionResults}
           isDaily={dailyDay?.day === playing.day}
           streak={streak}
+          rankName={debriefMeta.rankName}
+          rankUp={debriefMeta.rankUp}
+          newKeys={debriefMeta.newKeys}
+          nextName={debriefMeta.nextName}
+          rankProgress={debriefMeta.progress}
           onReplay={() => startShot(playing.day)}
           onHub={backToHub}
         />
@@ -113,6 +154,9 @@ function Hub({
   dailyDay,
   streak,
   completedCount,
+  rankName,
+  keyCount,
+  totalKeys,
   onStart,
 }: {
   days: DayPack[];
@@ -122,11 +166,27 @@ function Hub({
   dailyDay: number | null;
   streak: number;
   completedCount: number;
+  rankName: string;
+  keyCount: number;
+  totalKeys: number;
   onStart: (day: number) => void;
 }) {
+  const [tab, setTab] = useState<"shots" | "profil" | "cles">("shots");
+  const [themeFilter, setThemeFilter] = useState<string>("Tous");
   const daily = days.find((day) => day.day === dailyDay) ?? days[0];
   const dailyProgress = daily ? progress.days[String(daily.day)] : undefined;
   const dailyDone = Boolean(today && completedToday(dailyProgress, today));
+  const stats = themeStats(progress.lessonHistory);
+  const playedThemes = stats.filter((stat) => stat.played > 0);
+  const strongest = [...playedThemes].sort((a, b) => b.rate - a.rate)[0];
+  const weakest = [...playedThemes].sort((a, b) => a.rate - b.rate)[0];
+  const rank = rankInfo(progress.lessonHistory);
+  const keys = days.flatMap((day) =>
+    day.lessons.map((lesson) => ({ day: day.day, lesson })),
+  );
+  const visibleKeys = keys.filter(
+    ({ lesson }) => themeFilter === "Tous" || lesson.theme === themeFilter,
+  );
 
   return (
     <>
@@ -147,7 +207,33 @@ function Hub({
         </div>
       </header>
 
-      {daily ? (
+      <nav aria-label="Hub" className="mt-5 flex gap-4 border-b border-line pb-2 text-sm">
+        {(
+          [
+            ["shots", "Shots"],
+            ["profil", "Profil"],
+            ["cles", "Mes Clés"],
+          ] as const
+        ).map(([id, label]) => (
+          <button
+            key={id}
+            type="button"
+            onClick={() => setTab(id)}
+            aria-current={tab === id ? "page" : undefined}
+            className={tab === id ? "text-ink" : "text-muted hover:text-ink"}
+          >
+            {label}
+          </button>
+        ))}
+      </nav>
+
+      {tab === "shots" ? (
+        <p className="mt-4 text-sm text-muted">
+          Rang : {mounted ? rankName : "Touriste"} · {mounted ? keyCount : 0}/{totalKeys} clés
+        </p>
+      ) : null}
+
+      {tab === "shots" && daily ? (
         <section className="mt-6 rounded-2xl border border-line bg-paper-raised px-4 py-4">
           <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
             Shot du jour · #{padShot(daily.day)}
@@ -186,6 +272,7 @@ function Hub({
         </section>
       ) : null}
 
+      {tab === "shots" ? (
       <section className="mt-8">
         <h2 className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
           La saison
@@ -236,6 +323,130 @@ function Hub({
           })}
         </div>
       </section>
+      ) : null}
+
+      {tab === "profil" ? (
+        <section className="mt-6">
+          <div className="rounded-2xl border border-line bg-paper-raised px-4 py-4">
+            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+              Rang
+            </p>
+            <p className="mt-2 font-serif text-3xl tracking-tight text-ink">
+              {mounted ? rank.name : "Touriste"}
+            </p>
+            <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-line">
+              <div
+                className="h-full rounded-full bg-ink"
+                style={{ width: `${mounted ? rank.progress : 0}%` }}
+              />
+            </div>
+            <p className="mt-2 text-sm text-muted">
+              {rank.nextName
+                ? `${rank.progress}% vers ${rank.nextName}`
+                : "Rang maximum atteint"}
+            </p>
+            <dl className="mt-4 grid grid-cols-3 gap-2 text-center text-sm">
+              <div>
+                <dt className="text-xs text-muted">Shots</dt>
+                <dd className="mt-1 font-medium text-ink">{mounted ? completedCount : 0}</dd>
+              </div>
+              <div>
+                <dt className="text-xs text-muted">Streak</dt>
+                <dd className="mt-1 font-medium text-ink">{mounted ? streak : 0} j</dd>
+              </div>
+              <div>
+                <dt className="text-xs text-muted">Précision</dt>
+                <dd className="mt-1 font-medium text-ink">
+                  {mounted ? precisionRate(progress.lessonHistory) : 0}%
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <div className="mt-5 grid gap-3">
+            {stats.map((stat) => (
+              <div key={stat.theme}>
+                <div className="flex items-baseline justify-between gap-3 text-sm">
+                  <p className="text-ink">{stat.theme}</p>
+                  <p className="text-muted">
+                    {stat.played === 0 ? "—" : `${stat.rate}% · ${stat.played}`}
+                  </p>
+                </div>
+                <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-line">
+                  <div
+                    className="h-full rounded-full bg-subtext"
+                    style={{ width: `${stat.played === 0 ? 0 : stat.rate}%` }}
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {playedThemes.length >= 2 && strongest && weakest ? (
+            <div className="mt-5 grid gap-2.5">
+              <p className="rounded-2xl border border-line bg-paper-raised px-4 py-3 text-sm leading-6 text-ink">
+                Point fort · {strongest.theme}
+              </p>
+              <p className="rounded-2xl border border-line bg-paper-raised px-4 py-3 text-sm leading-6 text-ink">
+                Angle mort · {weakest.theme}
+              </p>
+            </div>
+          ) : null}
+        </section>
+      ) : null}
+
+      {tab === "cles" ? (
+        <section className="mt-6">
+          <p className="text-sm text-muted">
+            {mounted ? keyCount : 0} / {totalKeys} clés débloquées
+          </p>
+          <div className="mt-3 flex gap-3 overflow-x-auto whitespace-nowrap pb-1 text-sm">
+            {["Tous", ...THEME_FILTERS].map((theme) => (
+              <button
+                key={theme}
+                type="button"
+                onClick={() => setThemeFilter(theme)}
+                className={`shrink-0 ${themeFilter === theme ? "text-ink" : "text-muted"}`}
+              >
+                {theme}
+              </button>
+            ))}
+          </div>
+          <div className="mt-4 grid gap-2.5">
+            {visibleKeys.map(({ day, lesson }) => {
+              const unlocked = mounted && progress.lessonHistory[lesson.id];
+              if (!unlocked) {
+                return (
+                  <div
+                    key={lesson.id}
+                    className="rounded-2xl border border-line px-4 py-3 text-sm text-muted"
+                  >
+                    🔒 Shot #{padShot(day)}
+                  </div>
+                );
+              }
+
+              return (
+                <article
+                  key={lesson.id}
+                  className="rounded-2xl border border-line bg-paper-raised px-4 py-3"
+                >
+                  <p className="font-serif text-xl leading-snug text-ink">
+                    {lesson.highlighted_phrase}
+                  </p>
+                  <p className="mt-1 text-xs text-muted">
+                    {lesson.theme} · {lesson.media_title}
+                  </p>
+                  <p className="mt-2 truncate text-sm leading-6 text-ink/90">
+                    {lesson.real_subtext}
+                  </p>
+                  <p className="mt-1 text-xs text-muted">{lesson.grammar_notion}</p>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      ) : null}
     </>
   );
 }
@@ -247,8 +458,14 @@ function ShotPlayer({
 }: {
   day: DayPack;
   onBack: () => void;
-  onFinish: (results: SceneStatus[]) => void;
+  onFinish: (
+    results: SceneStatus[],
+    lessons: { id: string; theme: string; status: SceneStatus }[],
+  ) => void;
 }) {
+  const [lessonResults, setLessonResults] = useState<
+    { id: string; theme: string; status: SceneStatus }[]
+  >([]);
   const lessons = day.lessons;
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, number>>({});
@@ -280,15 +497,18 @@ function ShotPlayer({
     const correctCount = lesson.questions.filter(
       (question, questionIndex) => answers[questionIndex] === question.answer_index,
     ).length;
-    const nextResults = [
-      ...results,
-      sceneStatus(correctCount, lesson.questions.length),
+    const status = sceneStatus(correctCount, lesson.questions.length);
+    const nextResults = [...results, status];
+    const nextLessons = [
+      ...lessonResults,
+      { id: lesson.id, theme: lesson.theme, status },
     ];
     if (index === total - 1) {
-      onFinish(nextResults);
+      onFinish(nextResults, nextLessons);
       return;
     }
     setResults(nextResults);
+    setLessonResults(nextLessons);
     setAnswers({});
     setIndex((current) => current + 1);
     window.scrollTo({ top: 0, behavior: "auto" });
@@ -343,6 +563,11 @@ function Debrief({
   results,
   isDaily,
   streak,
+  rankName,
+  rankUp,
+  newKeys,
+  nextName,
+  rankProgress,
   onReplay,
   onHub,
 }: {
@@ -350,6 +575,11 @@ function Debrief({
   results: SceneStatus[];
   isDaily: boolean;
   streak: number;
+  rankName: string;
+  rankUp: boolean;
+  newKeys: number;
+  nextName: string | null;
+  rankProgress: number;
   onReplay: () => void;
   onHub: () => void;
 }) {
@@ -357,7 +587,7 @@ function Debrief({
   const score = perfectScore(results);
 
   async function copyResult() {
-    const text = shareText(day.day, results, streak);
+    const text = shareText(day.day, results, streak, rankName);
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);
@@ -384,6 +614,22 @@ function Debrief({
         <span className="text-3xl text-muted">/5</span>
       </p>
       <p className="mt-4 max-w-sm text-lg leading-8 text-ink/90">{verdictFor(score)}</p>
+
+      <div className="mt-5 rounded-2xl border border-line bg-paper-raised px-4 py-3">
+        <p className="text-sm text-ink">
+          Rang : {rankName}
+          {rankUp ? " · Nouveau rang" : ""}
+        </p>
+        <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-line">
+          <div className="h-full rounded-full bg-ink" style={{ width: `${rankProgress}%` }} />
+        </div>
+        <p className="mt-2 text-sm text-muted">
+          {nextName ? `${rankProgress}% vers ${nextName}` : "Rang maximum atteint"}
+        </p>
+        <p className="mt-2 text-sm text-ink">
+          {newKeys} nouvelle{newKeys > 1 ? "s" : ""} clé{newKeys > 1 ? "s" : ""} dans le coffre
+        </p>
+      </div>
 
       {isDaily ? (
         <div className="mt-5 rounded-2xl border border-line bg-paper-raised px-4 py-3">

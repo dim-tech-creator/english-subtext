@@ -2,7 +2,7 @@
 
 export const PROGRESS_KEY = "subtext_progress_v1";
 export const PROGRESS_EVENT = "subtext-progress";
-export const SHOT_EPOCH = "2026-12-01";
+export const SHOT_EPOCH = "2026-12-19";
 
 export type SceneStatus = "perfect" | "partial" | "miss";
 
@@ -18,10 +18,45 @@ export type StreakState = {
   lastDailyDate: string | null;
 };
 
+export type LessonHistoryEntry = {
+  status: SceneStatus;
+  theme: string;
+  unlockedAt: string;
+};
+
 export type ProgressState = {
   days: Record<string, DayProgress>;
   streak: StreakState;
+  lessonHistory: Record<string, LessonHistoryEntry>;
 };
+
+export type LessonResult = {
+  id: string;
+  theme: string;
+  status: SceneStatus;
+};
+
+export type RankInfo = {
+  name: string;
+  nextName: string | null;
+  points: number;
+  nextAt: number | null;
+  progress: number;
+};
+
+const STATUS_RANK: Record<SceneStatus, number> = {
+  miss: 0,
+  partial: 1,
+  perfect: 2,
+};
+
+const RANK_STEPS = [
+  { name: "Touriste", min: 0 },
+  { name: "Observateur", min: 5 },
+  { name: "Décodeur", min: 15 },
+  { name: "Stratège", min: 30 },
+  { name: "Intouchable", min: 45 },
+] as const;
 
 const STATUSES: SceneStatus[] = ["perfect", "partial", "miss"];
 
@@ -29,6 +64,7 @@ export function emptyProgress(): ProgressState {
   return {
     days: {},
     streak: { count: 0, lastDailyDate: null },
+    lessonHistory: {},
   };
 }
 
@@ -59,7 +95,7 @@ export function shiftDate(ymd: string, deltaDays: number): string {
 
 /**
  * Same shot for everyone on a given local date.
- * 2026-12-01 maps to the first day of the pack, then the stock loops.
+ * 2026-12-19 maps to the first day of the pack, then the stock loops.
  */
 export function shotIndexForDate(date: Date, dayCount: number): number {
   if (dayCount <= 0) return 0;
@@ -93,6 +129,30 @@ export function completedToday(progress: DayProgress | undefined, today: string)
 
 function isStatus(value: unknown): value is SceneStatus {
   return typeof value === "string" && STATUSES.includes(value as SceneStatus);
+}
+
+function readLessonHistory(value: unknown): Record<string, LessonHistoryEntry> {
+  if (typeof value !== "object" || value === null) return {};
+  const history: Record<string, LessonHistoryEntry> = {};
+
+  for (const [id, entry] of Object.entries(value)) {
+    if (typeof entry !== "object" || entry === null) continue;
+    const record = entry as Record<string, unknown>;
+    if (
+      !isStatus(record.status) ||
+      typeof record.theme !== "string" ||
+      typeof record.unlockedAt !== "string"
+    ) {
+      continue;
+    }
+    history[id] = {
+      status: record.status,
+      theme: record.theme,
+      unlockedAt: record.unlockedAt,
+    };
+  }
+
+  return history;
 }
 
 function readDayProgress(value: unknown): DayProgress | null {
@@ -145,7 +205,11 @@ export function loadProgress(): ProgressState {
         ? streakRecord.lastDailyDate
         : null;
 
-    return { days, streak: { count, lastDailyDate } };
+    return {
+      days,
+      streak: { count, lastDailyDate },
+      lessonHistory: readLessonHistory(record.lessonHistory),
+    };
   } catch {
     return emptyProgress();
   }
@@ -169,12 +233,63 @@ export function progressSnapshot(): string {
   return window.localStorage.getItem(PROGRESS_KEY) ?? "";
 }
 
+export function betterStatus(current: SceneStatus | undefined, next: SceneStatus): SceneStatus {
+  if (!current) return next;
+  return STATUS_RANK[next] > STATUS_RANK[current] ? next : current;
+}
+
+export function completedShotCount(state: ProgressState): number {
+  return Object.keys(state.days).length;
+}
+
+/** First visit highlights Shot #01. After one completed shot, follow the calendar. */
+export function featuredDayNumber(
+  dayNumbers: number[],
+  state: ProgressState,
+  date: Date,
+): number {
+  if (dayNumbers.length === 0) return 1;
+  if (completedShotCount(state) === 0) return dayNumbers[0];
+  return dayNumbers[shotIndexForDate(date, dayNumbers.length)] ?? dayNumbers[0];
+}
+
+export function rankPoints(history: Record<string, LessonHistoryEntry>): number {
+  let points = 0;
+  for (const entry of Object.values(history)) {
+    if (entry.status === "perfect") points += 1;
+    else if (entry.status === "partial") points += 0.5;
+  }
+  return Math.round(points);
+}
+
+export function rankInfo(history: Record<string, LessonHistoryEntry>): RankInfo {
+  const points = rankPoints(history);
+  let index = 0;
+  for (let step = 0; step < RANK_STEPS.length; step += 1) {
+    if (points >= RANK_STEPS[step].min) index = step;
+  }
+
+  const current = RANK_STEPS[index];
+  const next = RANK_STEPS[index + 1] ?? null;
+  const span = next ? next.min - current.min : 1;
+  const gained = next ? points - current.min : span;
+
+  return {
+    name: current.name,
+    nextName: next?.name ?? null,
+    points,
+    nextAt: next?.min ?? null,
+    progress: next ? Math.min(100, Math.round((gained / span) * 100)) : 100,
+  };
+}
+
 export function recordShot(
   state: ProgressState,
   day: number,
   results: SceneStatus[],
   isDaily: boolean,
   today: string,
+  lessons: LessonResult[] = [],
 ): ProgressState {
   const score = perfectScore(results);
   const previous = state.days[String(day)];
@@ -197,7 +312,18 @@ export function recordShot(
     };
   }
 
-  return { days, streak };
+  const lessonHistory = { ...state.lessonHistory };
+  const unlockedAt = new Date().toISOString();
+  for (const lesson of lessons) {
+    const previous = lessonHistory[lesson.id];
+    lessonHistory[lesson.id] = {
+      status: betterStatus(previous?.status, lesson.status),
+      theme: lesson.theme,
+      unlockedAt: previous?.unlockedAt ?? unlockedAt,
+    };
+  }
+
+  return { days, streak, lessonHistory };
 }
 
 export function msUntilLocalMidnight(now = new Date()): number {
@@ -229,11 +355,56 @@ export function shareText(
   day: number,
   results: SceneStatus[],
   streak: number,
+  rankName: string,
 ): string {
   const score = perfectScore(results);
   return [
     `Sous-entendu · Shot #${padShot(day)}`,
     `${statusSquares(results)} (${score}/5) · 🔥 ${streak} j`,
+    `Rang : ${rankName}`,
     "english-subtext.vercel.app",
   ].join("\n");
+}
+
+export const THEME_FILTERS = [
+  "Conflit",
+  "Négociation",
+  "Bureau",
+  "Sarcasme",
+  "Quotidien",
+] as const;
+
+export type ThemeStat = {
+  theme: string;
+  played: number;
+  rate: number;
+};
+
+export function themeStats(
+  history: Record<string, LessonHistoryEntry>,
+): ThemeStat[] {
+  return THEME_FILTERS.map((theme) => {
+    const entries = Object.values(history).filter((entry) => entry.theme === theme);
+    const points = entries.reduce((sum, entry) => {
+      if (entry.status === "perfect") return sum + 1;
+      if (entry.status === "partial") return sum + 0.5;
+      return sum;
+    }, 0);
+    return {
+      theme,
+      played: entries.length,
+      rate: entries.length === 0 ? 0 : Math.round((points / entries.length) * 100),
+    };
+  });
+}
+
+export function precisionRate(history: Record<string, LessonHistoryEntry>): number {
+  const entries = Object.values(history);
+  if (entries.length === 0) return 0;
+  const points = entries.reduce((sum, entry) => {
+    if (entry.status === "perfect") return sum + 1;
+    if (entry.status === "partial") return sum + 0.5;
+    return sum;
+  }, 0);
+  return Math.round((points / entries.length) * 100);
 }
