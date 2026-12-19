@@ -2092,174 +2092,214 @@
     },
     {
       "day": 11,
-      "title": "Litotes, Ellipses & Sous-entendus fins",
+      "title": "Litotes & adjectifs d'esquive",
       "lessons": [
         {
-          "id": "d7-not-bad-understatement",
+          "id": "d11-knives-out-convenient",
           "cefr_level": "A2",
           "level_label": "Signal",
-          "theme": "Quotidien",
-          "media_title": "Plateau 4 (drame cinéma)",
-          "media_type": "Série",
-          "character": "Alex, producteur",
-          "grammar_notion": "Litote positive (« Not bad at all » = très bon)",
-          "highlighted_phrase": "Not bad at all",
-          "context": "Un scénariste stressé attend le verdict d'Alex après avoir présenté son projet en dix minutes. Alex sourit enfin.",
-          "quote": "Not bad at all—honestly, that's the best pitch I've heard all year.",
-          "literal_meaning": "Pas mal du tout — honnêtement, c'est le meilleur pitch que j'aie entendu de toute l'année.",
-          "real_subtext": "C'est excellent, tu m'as vraiment impressionné.",
-          "rule_explanation": "En anglais (surtout britannique), la négation d'un adjectif négatif (« not bad at all ») sert souvent à exprimer un vrai compliment sans surjouer l'enthousiasme.",
+          "theme": "Sarcasme",
+          "media_title": "Knives Out",
+          "media_type": "Film",
+          "character": "Ransom Drysdale",
+          "grammar_notion": "« Convenient » (opportun) pour pointer un hasard trop arrangeant",
+          "highlighted_phrase": "convenient",
+          "context": "Dans le salon, la famille rejoue la nuit de la mort d'Harlan. Ransom écoute Marta raconter la tournée des médicaments, puis sourit comme quelqu'un qui a déjà choisi le coupable.",
+          "quote": "How convenient that the will vanished the same night you were alone with him.",
+          "literal_meaning": "Comme c'est opportun que le testament ait disparu la même nuit où tu étais seule avec lui.",
+          "real_subtext": "Je n'appelle pas ça un hasard. Ce timing t'arrange trop bien, et je le dis devant tout le monde.",
+          "rule_explanation": "« Convenient » veut dire pratique, opportun. Dans une bouche ironique, le mot ne loue pas la chance : il accuse un hasard trop bien tombé pour être innocent. Ransom transforme une coïncidence en soupçon.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Comment interpréter « Not bad at all » suivi de la seconde partie de la phrase ?",
+              "prompt": "Que vise Ransom avec « How convenient » ?",
               "options": [
-                "Un compliment mitigé qui cache une déception",
-                "Un vrai enthousiasme exprimé avec une retenue typiquement anglophone",
-                "Une politesse avant de refuser le projet"
+                "Un compliment sincère sur l'organisation de Marta",
+                "Un hasard trop bien tombé pour être innocent",
+                "Une demande pour relire le testament à voix haute"
               ],
               "answer_index": 1,
-              "explanation": "« Not bad at all » fonctionne ici comme une litote : dire moins pour signifier beaucoup plus."
+              "explanation": "« Convenient » ironique pointe un timing qui arrange trop bien quelqu'un."
+            },
+            {
+              "prompt": "Pourquoi lier « the will vanished » et « you were alone with him » ?",
+              "options": [
+                "Pour coller la disparition du testament à la présence de Marta",
+                "Pour prouver que Ransom était lui-même dans la chambre",
+                "Pour demander où se trouve le coffre de la maison"
+              ],
+              "answer_index": 0,
+              "explanation": "Le soupçon tient au rapprochement : même nuit, même personne, trop d'avantages d'un coup."
             }
           ],
           "mood": "sharp"
         },
         {
-          "id": "d7-no-wonder-clarity",
+          "id": "d11-mindhunter-telling",
           "cefr_level": "B1",
           "level_label": "Mécanique",
-          "theme": "Bureau",
-          "media_title": "Open Space (satire de bureau)",
+          "theme": "Conflit",
+          "media_title": "Mindhunter",
           "media_type": "Série",
-          "character": "Nadia",
-          "grammar_notion": "« No wonder » (évidence rétrospective)",
-          "highlighted_phrase": "No wonder",
-          "context": "Tout le monde se demandait pourquoi le directeur technique s'était emporté contre un client ce matin. Nadia apprend qu'il sortait d'un vol de nuit.",
-          "quote": "He only slept three hours before the flight? No wonder he snapped at the client.",
-          "literal_meaning": "Il n'a dormi que trois heures avant le vol ? Pas étonnant qu'il ait perdu son calme avec le client.",
-          "real_subtext": "Tout s'explique maintenant : vu son état de fatigue, sa réaction était prévisible.",
-          "rule_explanation": "« No wonder (+ sujet + verbe) » correspond exactement à « pas étonnant que / tu m'étonnes ». Le verbe « snap at someone » signifie répondre sèchement sous la pression.",
+          "character": "Holden Ford",
+          "grammar_notion": "« Telling » (révélateur) pour lire un détail ou un silence",
+          "highlighted_phrase": "telling",
+          "context": "Face au détenu, Holden a tout obtenu sauf un nom. L'homme parle encore, trop vite, et se tait dès que ce nom approche.",
+          "quote": "You answered every question. Your silence on that name is telling.",
+          "literal_meaning": "Tu as répondu à chaque question. Ton silence sur ce nom est révélateur.",
+          "real_subtext": "Tu crois m'avoir tout donné. Le trou dans ton récit en dit plus long que tes phrases.",
+          "rule_explanation": "« Telling » veut dire révélateur, parlant. Holden ne décrit pas un silence vide : il le lit comme un aveu involontaire. Ce qui n'est pas dit devient la pièce la plus utile.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Que signifie « No wonder » dans cette réplique ?",
+              "prompt": "Que fait Holden en disant que le silence « is telling » ?",
               "options": [
-                "Ce n'est pas grave, le client n'a rien remarqué",
-                "Ce n'est pas surprenant vu ce qu'on vient d'apprendre",
-                "Je me demande encore pourquoi il a réagi comme ça"
+                "Il remercie le détenu d'avoir tout avoué clairement",
+                "Il lit le silence comme un détail plus parlant que les réponses",
+                "Il demande une pause avant de reprendre l'entretien"
               ],
               "answer_index": 1,
-              "explanation": "« No wonder » sert à relier immédiatement une cause qu'on vient de découvrir à un comportement qui semblait bizarre."
+              "explanation": "« Telling » = révélateur. Le silence devient une information, pas un trou sans intérêt."
+            },
+            {
+              "prompt": "Pourquoi opposer « every question » et « silence on that name » ?",
+              "options": [
+                "Pour montrer que le détenu a refusé tout l'entretien",
+                "Pour isoler le seul endroit où le récit se ferme",
+                "Pour prouver que Holden n'a posé qu'une seule question"
+              ],
+              "answer_index": 1,
+              "explanation": "Tout le reste a été dit. Le nom tu, lui, trahit ce que le détenu protège."
             }
           ],
-          "mood": "steel"
+          "mood": "nocturne"
         },
         {
-          "id": "d7-wouldnt-exactly-call",
+          "id": "d11-the-menu-modest",
           "cefr_level": "B2",
           "level_label": "Nuance",
           "theme": "Sarcasme",
-          "media_title": "Le Conseil (drame corporate)",
-          "media_type": "Série",
-          "character": "Marc, journaliste éco",
-          "grammar_notion": "Atténuation ironique (« wouldn't exactly call »)",
-          "highlighted_phrase": "wouldn't exactly call",
-          "context": "En interview télévisée, une dirigeante tente de qualifier un plan social massif de « léger réajustement organisationnel ».",
-          "quote": "I wouldn't exactly call losing half the team a minor restructuring.",
-          "literal_meaning": "Je n'appellerais pas exactement perdre la moitié de l'équipe une restructuration mineure.",
-          "real_subtext": "Arrêtez la langue de bois : c'est une coupe franche et tout le monde le voit.",
-          "rule_explanation": "« I wouldn't exactly call X Y » est une manière très britannique et journalistique de démonter un euphémisme sans élever la voix : l'adverbe « exactly » rend la contradiction encore plus mordante.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Que fait Marc avec « I wouldn't exactly call... » ?",
-              "options": [
-                "Il nuance légèrement le terme tout en étant globalement d'accord",
-                "Il démonte ironiquement la langue de bois de la dirigeante",
-                "Il demande une définition juridique du mot « restructuring »"
-              ],
-              "answer_index": 1,
-              "explanation": "Le conditionnel « wouldn't » + « exactly » atténue la forme pour mieux exposer l'absurdité de l'euphémisme."
-            }
-          ],
-          "mood": "sharp"
-        },
-        {
-          "id": "d7-so-much-for-irony",
-          "cefr_level": "B2",
-          "level_label": "Nuance",
-          "theme": "Conflit",
-          "media_title": "Ligne Rouge (thriller politique)",
+          "media_title": "The Menu",
           "media_type": "Film",
-          "character": "Marcus",
-          "grammar_notion": "Ellipse « So much for + V-ing » (constat ironique d'un échec)",
-          "highlighted_phrase": "So much for",
-          "context": "Le comité avait juré le secret absolu sur une fusion en cours. Le lendemain matin, Marcus jette le journal sur la table.",
-          "quote": "So much for keeping this merger quiet—it's already on the front page.",
-          "literal_meaning": "Voilà pour garder cette fusion secrète — c'est déjà en une du journal.",
-          "real_subtext": "Beau résultat : quelqu'un ici a parlé et votre promesse de confidentialité ne vaut rien.",
-          "rule_explanation": "« So much for + nom / V-ing » sert à enterrer ironiquement un plan, une promesse ou un espoir qui vient de tomber à l'eau (« adieu / autant pour... »).",
+          "character": "Chef Slowik",
+          "grammar_notion": "« Modest » (modeste) comme fausse retenue avant un verdict",
+          "highlighted_phrase": "modest",
+          "context": "Un client trop sûr de lui salue le premier plat comme s'il notait déjà le chef. Slowik incline à peine la tête, voix douce, et le compliment se retourne.",
+          "quote": "A modest first course. I wouldn't want you full before the real meal.",
+          "literal_meaning": "Une première assiette modeste. Je ne voudrais pas que vous soyez rassasiés avant le vrai repas.",
+          "real_subtext": "Garde ton appétit et ton arrogance. Ce que tu viens de goûter n'était qu'une mise en bouche avant le jugement.",
+          "rule_explanation": "« Modest » veut dire modeste, sans prétention. Chez Slowik, la modestie est un masque : il minimise le plat pour mieux annoncer que le vrai service, et le vrai verdict, n'ont pas encore commencé.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Quand utilise-t-on « So much for... » en anglais réel ?",
+              "prompt": "Que cache « A modest first course » dans la bouche de Slowik ?",
               "options": [
-                "Pour remercier chaleureusement une équipe de sa discrétion",
-                "Pour constater avec ironie qu'un plan ou une promesse vient d'échouer",
-                "Pour annoncer qu'il reste encore beaucoup de travail à faire"
+                "Une vraie humilité : le plat serait trop simple pour ses standards",
+                "Une fausse retenue qui prépare un verdict plus dur",
+                "Une invitation à quitter la table avant le dessert"
               ],
               "answer_index": 1,
-              "explanation": "« So much for X » marque toujours la déception ironique face à un objectif raté."
+              "explanation": "La modestie est jouée. Slowik rabaisse le premier plat pour garder la main sur la suite."
+            },
+            {
+              "prompt": "Que prépare « before the real meal » ?",
+              "options": [
+                "L'idée que le client n'a encore rien vu du vrai service",
+                "La promesse d'un repas plus léger et plus rapide",
+                "L'aveu que le chef a oublié le plat principal"
+              ],
+              "answer_index": 0,
+              "explanation": "Le « vrai repas » n'est pas seulement culinaire : c'est le moment où Slowik jugera vraiment ses invités."
             }
           ],
           "mood": "chemistry"
         },
         {
-          "id": "d7-with-all-due-respect",
-          "cefr_level": "C1",
-          "level_label": "Réplique",
+          "id": "d11-billions-selective",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
           "theme": "Négociation",
-          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "media_title": "Billions",
           "media_type": "Série",
-          "character": "Claire, associée",
-          "grammar_notion": "Formule bouclier « With all due respect » (annonce d'une attaque frontale)",
-          "highlighted_phrase": "With all due respect",
-          "context": "Un investisseur senior pousse le conseil à valider un rachat risqué sans attendre l'audit financier. Claire l'interrompt calmement.",
-          "quote": "With all due respect, you're asking us to sign a blank check based on a hunch.",
-          "literal_meaning": "Avec tout le respect qui vous est dû, vous nous demandez de signer un chèque en blanc sur une simple intuition.",
-          "real_subtext": "Votre proposition est irresponsable et je vais la démonter devant tout le monde, peu importe votre statut.",
-          "rule_explanation": "Dans les séries juridiques et les salles de conseil, « With all due respect » annonce presque toujours l'inverse du respect : c'est un bouclier protocolaire qui permet de contredire frontalement un supérieur.",
+          "character": "Bobby Axelrod",
+          "grammar_notion": "« Selective » (sélectif) pour dénoncer une morale à géométrie variable",
+          "highlighted_phrase": "selective",
+          "context": "Un régulateur lui fait la leçon sur l'éthique, après avoir décroché pour un donateur. Axe ne hausse pas la voix : il rend la leçon à l'envoyeur.",
+          "quote": "Your ethics are selective. They show up when they cost me, never when they cost you.",
+          "literal_meaning": "Ton éthique est sélective. Elle apparaît quand elle me coûte, jamais quand elle te coûte.",
+          "real_subtext": "Tu n'as pas de principes. Tu as un outil, et tu ne le sors que contre moi.",
+          "rule_explanation": "« Selective » veut dire sélectif, qui choisit ce qui l'arrange. Axe ne nie pas l'existence d'une règle : il dénonce une morale qui s'allume et s'éteint selon le camp. La mémoire et l'éthique deviennent à géométrie variable.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Qu'annonce généralement « With all due respect » en début de phrase ?",
+              "prompt": "Que dénonce Axe avec « Your ethics are selective » ?",
               "options": [
-                "Un ralliement complet à l'avis du supérieur",
-                "Une objection franche ou une critique directe qui suit immédiatement",
-                "Une demande de suspension de séance"
-              ],
-              "answer_index": 1,
-              "explanation": "La formule protège la forme hiérarchique juste avant de porter un coup direct sur le fond."
-            },
-            {
-              "prompt": "Pourquoi Claire oppose-t-elle « a blank check » à « a hunch » ?",
-              "options": [
-                "Pour montrer le déséquilibre entre un risque financier illimité et une simple intuition",
-                "Pour suggérer de payer l'audit par chèque plutôt que par virement",
-                "Pour féliciter l'instinct commercial de l'investisseur"
+                "Une morale qui ne s'applique que lorsque l'autre en paie le prix",
+                "Un manque total de règles dans tout le secteur financier",
+                "Une invitation à négocier un compromis plus souple"
               ],
               "answer_index": 0,
-              "explanation": "Le contraste lexical décrédibilise immédiatement la proposition en la réduisant à un pari aveugle."
+              "explanation": "« Selective » accuse un tri : les principes apparaissent seulement quand ils frappent Axe."
+            },
+            {
+              "prompt": "Que verrouille « never when they cost you » ?",
+              "options": [
+                "L'idée que le régulateur applique la même règle à lui-même",
+                "Le double standard : la règle existe, sauf pour celui qui la brandit",
+                "La promesse qu'Axe acceptera l'amende sans discuter"
+              ],
+              "answer_index": 1,
+              "explanation": "Axe retourne l'éthique contre celui qui la prêche : elle disparaît dès qu'elle le gênerait."
+            }
+          ],
+          "mood": "steel"
+        },
+        {
+          "id": "d11-favourite-unfortunate",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Sarcasme",
+          "media_title": "The Favourite",
+          "media_type": "Film",
+          "character": "Lady Sarah",
+          "grammar_notion": "« Unfortunate » (fâcheux) comme euphémisme de disgrâce provoquée",
+          "highlighted_phrase": "unfortunate",
+          "context": "À la cour, une rivale vient de perdre l'oreille de la reine après un mot de trop. Lady Sarah lève son verre, polie, presque compatissante.",
+          "quote": "How unfortunate. One word too many, and you are no longer received.",
+          "literal_meaning": "Comme c'est fâcheux. Un mot de trop, et vous n'êtes plus reçue.",
+          "real_subtext": "Je n'ai pas besoin de crier victoire. Ta chute a l'air d'un accident de cour, et tout le monde sait qui a tenu la porte.",
+          "rule_explanation": "« Unfortunate » veut dire malheureux, fâcheux. À la cour, l'adjectif adoucit une disgrâce pour la rendre présentable. Lady Sarah plaint la chute qu'elle a elle-même rendue possible : l'euphémisme est l'arme.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que fait Lady Sarah avec « How unfortunate » ?",
+              "options": [
+                "Elle console sincèrement une amie tombée en disgrâce",
+                "Elle habille une chute provoquée en simple malchance de cour",
+                "Elle demande à la reine de pardonner la rivale dès ce soir"
+              ],
+              "answer_index": 1,
+              "explanation": "L'euphémisme rend la disgrâce « fâcheuse », comme si personne ne l'avait poussée."
+            },
+            {
+              "prompt": "Pourquoi « no longer received » sonne-t-il plus cruel qu'un renvoi clair ?",
+              "options": [
+                "Parce que la cour efface la personne sans même nommer la sanction",
+                "Parce que la rivale a simplement changé d'appartement",
+                "Parce que Lady Sarah propose de la recevoir en privé"
+              ],
+              "answer_index": 0,
+              "explanation": "Ne plus être « received », c'est disparaître du cercle. La politesse cache l'exclusion."
             }
           ],
           "mood": "throne"
@@ -2268,549 +2308,649 @@
     },
     {
       "day": 12,
-      "title": "Politesse froide & Bureau",
+      "title": "Verbes de cadrage & recul tactique",
       "lessons": [
         {
-          "id": "d8-do-emphasis",
+          "id": "d12-thank-you-smoking-frame",
           "cefr_level": "A2",
           "level_label": "Signal",
-          "theme": "Bureau",
-          "media_title": "Open Space (satire de bureau)",
-          "media_type": "Série",
-          "character": "Sam, chef de projet",
-          "grammar_notion": "Auxiliaire « do » d'emphase au passé",
-          "highlighted_phrase": "did send",
-          "context": "En réunion, Mark accuse Sam devant tout le monde de ne pas lui avoir envoyé la présentation mise à jour.",
-          "quote": "I did send the updated file before lunch, Mark. Check your spam folder.",
-          "literal_meaning": "J'ai bien envoyé le fichier mis à jour avant midi, Mark. Vérifie tes spams.",
-          "real_subtext": "Ne me fais pas passer pour un incompétent devant l'équipe : le problème vient de toi.",
-          "rule_explanation": "En phrase affirmative, insérer « did » devant la base verbale (« did send ») sert à contredire un doute ou un reproche, comme notre « si, je l'ai envoyé » en français.",
+          "theme": "Négociation",
+          "media_title": "Thank You for Smoking",
+          "media_type": "Film",
+          "character": "Nick Naylor",
+          "grammar_notion": "« Frame » (cadrer) pour imposer l'angle du débat",
+          "highlighted_phrase": "frame",
+          "context": "Sur le plateau, l'animateur veut parler cancer et morts. Nick refuse le terrain adverse et déplace la caméra vers un autre mot.",
+          "quote": "You're asking about death. I'd rather frame this as a question of choice.",
+          "literal_meaning": "Vous parlez de mort. Je préfère cadrer ça comme une question de choix.",
+          "real_subtext": "Si on débat de tes morts, j'ai déjà perdu. Je change le cadre, et soudain c'est toi qui sembles attaquer la liberté.",
+          "rule_explanation": "« Frame » comme verbe veut dire cadrer, présenter sous un certain angle. Nick ne répond pas à l'accusation : il change la question. Celui qui cadre le débat choisit déjà ce qui pourra être dit.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Pourquoi Sam dit-il « I did send » au lieu de « I sent » ?",
+              "prompt": "Que fait Nick avec « frame this as a question of choice » ?",
               "options": [
-                "Pour montrer que l'envoi est encore en cours",
-                "Pour contredire fermement un reproche ou un doute",
-                "Pour s'excuser poliment d'un retard"
+                "Il accepte de parler uniquement des victimes du tabac",
+                "Il recadre le débat pour imposer son propre angle",
+                "Il demande à l'animateur de reformuler plus poliment"
               ],
               "answer_index": 1,
-              "explanation": "L'auxiliaire « did » accentué en phrase affirmative sert à insister face à une contradiction."
+              "explanation": "« Frame » change le cadre. Nick quitte le terrain de la mort pour celui du choix."
             },
             {
-              "prompt": "Que révèle la seconde phrase « Check your spam folder » ?",
+              "prompt": "Pourquoi opposer « death » et « choice » ?",
               "options": [
-                "Il renvoie discrètement la faute sur Mark",
-                "Il pense que le serveur mail est en panne",
-                "Il propose de renvoyer le fichier après la réunion"
+                "Pour remplacer un sujet perdant par un sujet qui le met en position de force",
+                "Pour prouver que le tabac n'a aucun lien avec la santé",
+                "Pour clore l'émission avant la pause publicitaire"
               ],
               "answer_index": 0,
-              "explanation": "Plutôt que de renvoyer le mail, il oblige Mark à admettre devant le groupe qu'il n'a pas cherché."
-            }
-          ],
-          "mood": "steel"
-        },
-        {
-          "id": "d8-always-ing-annoyance",
-          "cefr_level": "B1",
-          "level_label": "Mécanique",
-          "theme": "Quotidien",
-          "media_title": "Coloc & Co (sitcom)",
-          "media_type": "Série",
-          "character": "Maya",
-          "grammar_notion": "Present continuous + « always » (agacement)",
-          "highlighted_phrase": "always leaving",
-          "context": "Son colocataire retourne tout le salon en cherchant ses clés et lui reproche de les avoir déplacées.",
-          "quote": "You're always leaving your keys on the counter and then blaming me when you're late.",
-          "literal_meaning": "Tu es toujours en train de laisser tes clés sur le comptoir et de me blâmer quand tu es en retard.",
-          "real_subtext": "J'en ai assez de ce comportement répétitif, prends tes responsabilités.",
-          "rule_explanation": "En cours, on apprend que « always » va avec le present simple. Avec « be + -ing », la structure exprime l'exaspération face à une habitude jugée pénible.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Pourquoi Maya utilise-t-elle « are always leaving » au lieu de « always leave » ?",
-              "options": [
-                "Parce qu'il est en train de poser ses clés à cet instant précis",
-                "Parce que cette habitude l'agace et qu'elle lui fait un reproche",
-                "Parce que c'est une habitude toute récente de cette semaine"
-              ],
-              "answer_index": 1,
-              "explanation": "La combinaison « be + always + V-ing » sert à exprimer l'irritation face à un comportement qui revient trop souvent."
+              "explanation": "Le recadrage n'est pas une nuance : c'est un changement de champ de bataille."
             }
           ],
           "mood": "sharp"
         },
         {
-          "id": "d8-might-want-to-hedging",
+          "id": "d12-veep-walk-back",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Bureau",
+          "media_title": "Veep",
+          "media_type": "Série",
+          "character": "Selina Meyer",
+          "grammar_notion": "« Walk back » (rétropédaler) sans jamais avouer le tort",
+          "highlighted_phrase": "walk back",
+          "context": "Un extrait de Selina insultant un sénateur tourne partout. L'équipe parle d'excuses. Elle parle de réécriture.",
+          "quote": "We don't apologize on camera. We walk back the sentence until it never happened.",
+          "literal_meaning": "On ne s'excuse pas à l'antenne. On rétropédale sur la phrase jusqu'à ce qu'elle n'ait jamais existé.",
+          "real_subtext": "Je ne reconnaîtrai pas la gaffe. Je vais la diluer, la reformuler, et faire comme si le clip avait mal entendu.",
+          "rule_explanation": "« Walk back » veut dire revenir sur des propos, rétropédaler. En politique, ce n'est pas un aveu : c'est un recul tactique. Selina retire la phrase sans retirer son orgueil, et sans dire « j'avais tort ».",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que refuse Selina en opposant « apologize » et « walk back » ?",
+              "options": [
+                "De parler à nouveau du sénateur en public",
+                "D'avouer son tort, tout en retirant la phrase gênante",
+                "De laisser son équipe gérer la crise sans elle"
+              ],
+              "answer_index": 1,
+              "explanation": "« Walk back » recule sans capituler. L'excuse claire, elle, reconnaîtrait la faute."
+            },
+            {
+              "prompt": "Que vise « until it never happened » ?",
+              "options": [
+                "Effacer la gaffe du récit public, comme si le clip mentait",
+                "Publier l'extrait complet pour clarifier le contexte",
+                "Demander au sénateur de répéter l'insulte à son tour"
+              ],
+              "answer_index": 0,
+              "explanation": "Le but n'est pas la vérité : c'est de faire disparaître l'événement de la version officielle."
+            }
+          ],
+          "mood": "sharp"
+        },
+        {
+          "id": "d12-newsroom-qualify",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Conflit",
+          "media_title": "The Newsroom",
+          "media_type": "Série",
+          "character": "Will McAvoy",
+          "grammar_notion": "« Qualify » (nuancer) une affirmation trop absolue",
+          "highlighted_phrase": "qualify",
+          "context": "En direct, un invité pousse Will à traiter le candidat de menteur. Will refuse le mot trop large et reprend la phrase au scalpel.",
+          "quote": "That's too absolute. Let me qualify it: the claim was false, not the man.",
+          "literal_meaning": "C'est trop absolu. Laisse-moi nuancer : l'affirmation était fausse, pas l'homme.",
+          "real_subtext": "Tu veux un titre facile. Moi je refuse de coller une étiquette totale à quelqu'un pour une phrase fausse.",
+          "rule_explanation": "« Qualify » veut dire nuancer, préciser la portée d'une affirmation. Will ne retire pas le fait : il refuse l'absolu. Qualifier, ici, c'est reprendre le cadre sous le feu des questions sans céder au slogan.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Pourquoi Will dit-il « Let me qualify it » ?",
+              "options": [
+                "Pour retirer entièrement l'accusation et protéger le candidat",
+                "Pour nuancer une formule trop absolue sans lâcher le fait",
+                "Pour demander une pause avant de changer de sujet"
+              ],
+              "answer_index": 1,
+              "explanation": "« Qualify » réduit la portée. Will garde le mensonge de la phrase, pas l'étiquette totale."
+            },
+            {
+              "prompt": "Que sépare « the claim was false, not the man » ?",
+              "options": [
+                "Le fait vérifiable, et le jugement global sur la personne",
+                "Deux candidats différents dans la même élection",
+                "Une erreur technique du prompteur en direct"
+              ],
+              "answer_index": 0,
+              "explanation": "La nuance tient la ligne journalistique : on corrige une affirmation, on n'exécute pas un homme d'un mot."
+            }
+          ],
+          "mood": "steel"
+        },
+        {
+          "id": "d12-ted-lasso-deflect",
           "cefr_level": "B2",
           "level_label": "Nuance",
           "theme": "Bureau",
-          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "media_title": "Ted Lasso",
           "media_type": "Série",
-          "character": "Claire, associée senior",
-          "grammar_notion": "Hedging avec « might want to » (ordre déguisé)",
-          "highlighted_phrase": "might want to",
-          "context": "Un avocat junior vient de déposer une note juridique qu'il croit terminée. Claire la parcourt en silence pendant cinq secondes.",
-          "quote": "That's a bold first draft. You might want to double-check section four before the client sees it.",
-          "literal_meaning": "C'est un premier jet audacieux. Tu pourrais vouloir revérifier la section quatre avant que le client ne la voie.",
-          "real_subtext": "Il y a une grosse erreur dans la section quatre. Corrige-la immédiatement, ce document ne part pas comme ça.",
-          "rule_explanation": "En milieu pro anglophone, « you might want to » adoucit en surface un ordre ferme (hedging) : plus la hiérarchie est marquée, moins c'est optionnel.",
+          "character": "Rebecca Welton",
+          "grammar_notion": "« Deflect » (détourner) une question trop personnelle",
+          "highlighted_phrase": "deflect",
+          "context": "En conférence de presse, un journaliste quitte le club pour viser son divorce. Rebecca garde le sourire public et fait glisser la question hors champ.",
+          "quote": "That's personal, and I deflect personal questions. Ask me about the club.",
+          "literal_meaning": "C'est personnel, et je détourne les questions personnelles. Parlez-moi du club.",
+          "real_subtext": "Tu n'auras pas mon mariage en une. Je reste maîtresse du micro, et je te ramène au seul sujet que je contrôle.",
+          "rule_explanation": "« Deflect » veut dire détourner, dévier. Rebecca ne nie pas la question et ne s'effondre pas : elle la fait glisser. La maîtrise sociale consiste à changer de cible sans perdre la face.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Quel est le vrai niveau d'urgence derrière « You might want to double-check » ?",
+              "prompt": "Que fait Rebecca avec « I deflect personal questions » ?",
               "options": [
-                "C'est une suggestion facultative si le junior a du temps libre",
-                "C'est un ordre ferme : il y a un défaut à corriger avant l'envoi",
-                "Elle lui demande de supprimer entièrement la section quatre"
+                "Elle accepte de raconter son divorce en détail",
+                "Elle détourne la question trop intime et reprend le cadre",
+                "Elle quitte la conférence sans répondre à personne"
               ],
               "answer_index": 1,
-              "explanation": "Dans la bouche d'une supérieure, « might want to » n'est pas une option : c'est une directive polie."
+              "explanation": "« Deflect » écarte le sujet personnel sans transformer la scène en confession."
             },
             {
-              "prompt": "À quoi sert « That's a bold first draft » au début de la réplique ?",
+              "prompt": "Pourquoi enchaîner tout de suite avec « Ask me about the club » ?",
               "options": [
-                "À féliciter la prise de risque juridique",
-                "À amortir la critique sèche qui arrive juste après",
-                "À valider la version finale du document"
+                "Pour imposer le seul terrain où elle accepte d'être interrogée",
+                "Pour annoncer la vente immédiate de l'équipe",
+                "Pour inviter le journaliste à poser une question encore plus privée"
               ],
-              "answer_index": 1,
-              "explanation": "Qualifier le travail de « first draft » (brouillon) alors que le junior le pensait fini recadre d'entrée le niveau d'exigence."
-            }
-          ],
-          "mood": "steel"
-        },
-        {
-          "id": "d8-would-shift-blame",
-          "cefr_level": "B2",
-          "level_label": "Nuance",
-          "theme": "Négociation",
-          "media_title": "Le Conseil (drame corporate)",
-          "media_type": "Série",
-          "character": "Victor, directeur financier",
-          "grammar_notion": "Modal « would » pour déléguer un refus à un tiers",
-          "highlighted_phrase": "would see it",
-          "context": "Une directrice marketing défend une hausse de budget ambitieuse. Victor garde le sourire et pose son stylo.",
-          "quote": "I hear what you're saying, I really do. I'm just not sure the board would see it that way.",
-          "literal_meaning": "J'entends ce que tu dis, vraiment. Je ne suis juste pas sûr que le conseil le verrait de cette façon.",
-          "real_subtext": "Je suis contre ton projet, mais je mets le blocage sur le dos du conseil pour éviter un conflit frontal.",
-          "rule_explanation": "« I hear what you're saying » valide l'écoute sans marquer l'accord. Ensuite, le conditionnel « would » projette le refus sur une autorité extérieure (« the board »).",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Que fait Victor en combinant « I hear what you're saying » et « the board would see it » ?",
-              "options": [
-                "Il soutient le projet mais veut préparer un meilleur dossier",
-                "Il enterre l'idée tout en se protégeant derrière le conseil",
-                "Il avoue ne pas avoir encore lu les chiffres"
-              ],
-              "answer_index": 1,
-              "explanation": "C'est un classique du refus diplomatique : empathie de façade, puis transfert de responsabilité vers un tiers."
-            }
-          ],
-          "mood": "throne"
-        },
-        {
-          "id": "d8-by-all-means-irony",
-          "cefr_level": "C1",
-          "level_label": "Réplique",
-          "theme": "Sarcasme",
-          "media_title": "Ligne Rouge (thriller politique)",
-          "media_type": "Film",
-          "character": "Hannah, conseillère de crise",
-          "grammar_notion": "Impératif négatif + « by all means » (ironie sèche)",
-          "highlighted_phrase": "By all means",
-          "context": "Un candidat impulsif menace de faire fuiter un dossier sensible aux journalistes malgré l'avis de son équipe.",
-          "quote": "Oh, don't let me stop you. By all means, leak it to the press and watch what happens.",
-          "literal_meaning": "Oh, ne me laisse pas t'arrêter. Je t'en prie, fais-le fuiter à la presse et regarde ce qui arrive.",
-          "real_subtext": "Si tu fais ça, tu te suicides politiquement et je ne viendrai pas te sauver.",
-          "rule_explanation": "Pris à la lettre, « by all means » est une permission chaleureuse (« je t'en prie »). Combiné à « don't let me stop you » et à une conséquence implicite (« watch what happens »), il bascule en avertissement ironique.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Quelle est la vraie intention de Hannah ici ?",
-              "options": [
-                "Elle donne son feu vert pour contacter les journalistes",
-                "Elle se retire du dossier par indifférence",
-                "Elle lance un avertissement ironique contre une décision suicidaire"
-              ],
-              "answer_index": 2,
-              "explanation": "Le contraste entre la permission polie (« By all means ») et la menace voilée (« watch what happens ») crée une ironie sèche."
+              "answer_index": 0,
+              "explanation": "Après le détour, elle recadre : le micro revient au club, pas à sa vie privée."
             }
           ],
           "mood": "sharp"
+        },
+        {
+          "id": "d12-spotlight-pin-down",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Conflit",
+          "media_title": "Spotlight",
+          "media_type": "Film",
+          "character": "Walter Robinson",
+          "grammar_notion": "« Pin down » (coincer) une source sur un fait précis",
+          "highlighted_phrase": "pin down",
+          "context": "La source parle d'ambiance, de rumeurs, de « tout le monde savait ». Robby refuse le brouillard : il lui faut un nom et une date.",
+          "quote": "Don't give me atmosphere. I need to pin down who knew, and when.",
+          "literal_meaning": "Ne me donne pas d'atmosphère. J'ai besoin de coincer qui savait, et quand.",
+          "real_subtext": "Tes impressions ne tiendront pas au journal. Soit tu nommes le fait, soit tu n'as rien dit d'utilisable.",
+          "rule_explanation": "« Pin down » veut dire coincer, fixer précisément. Robby refuse le flou : une source doit être clouée sur un fait impossible à esquiver. Sans nom ni date, l'enquête n'a pas encore de prise.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que refuse Robby en rejetant « atmosphere » ?",
+              "options": [
+                "Un récit vague, sans fait assez précis pour être publié",
+                "Une description trop détaillée des bureaux de l'Église",
+                "Une demande d'anonymat déjà acceptée par la rédaction"
+              ],
+              "answer_index": 0,
+              "explanation": "L'atmosphère n'est pas une preuve. Robby veut un fait qu'on puisse tenir."
+            },
+            {
+              "prompt": "Que force « pin down who knew, and when » ?",
+              "options": [
+                "La source à rester dans l'impression générale",
+                "La source à se fixer sur une personne et un moment précis",
+                "La rédaction à abandonner l'enquête faute de temps"
+              ],
+              "answer_index": 1,
+              "explanation": "« Pin down » cloue la source : qui, et quand. Plus de porte de sortie dans le flou."
+            }
+          ],
+          "mood": "nocturne"
         }
       ]
     },
     {
       "day": 13,
-      "title": "Conflit, Reproches & Limites",
+      "title": "Pivots de concession & derniers mots",
       "lessons": [
         {
-          "id": "d9-tag-question-disbelief",
+          "id": "d13-twelve-angry-men-granted",
           "cefr_level": "A2",
           "level_label": "Signal",
-          "theme": "Quotidien",
-          "media_title": "Coloc & Co (sitcom)",
-          "media_type": "Série",
-          "character": "Léo",
-          "grammar_notion": "Tag question (« are you? ») pour marquer l'incrédulité",
-          "highlighted_phrase": "are you?",
-          "context": "Son ami sort de sa chambre en vieux sweat à capuche dix minutes avant de partir au mariage de sa sœur.",
-          "quote": "Wait, you're not actually going to wear that to your sister's wedding, are you?",
-          "literal_meaning": "Attends, tu ne vas quand même pas porter ça au mariage de ta sœur, si ?",
-          "real_subtext": "Dis-moi que c'est une blague et va te changer tout de suite.",
-          "rule_explanation": "Après une phrase négative (« you're not... »), la tag question positive (« are you? ») avec « actually » ne demande pas une vraie info : elle pousse l'autre à reculer devant un choix absurde.",
+          "theme": "Négociation",
+          "media_title": "12 Angry Men",
+          "media_type": "Film",
+          "character": "Juror #8",
+          "grammar_notion": "« Granted » (certes) pour concéder un fait et fissurer le reste",
+          "highlighted_phrase": "Granted",
+          "context": "Autour de la table, un juré brandit le couteau comme une preuve close. Le juré n°8 ne nie pas l'objet : il lâche ce point pour attaquer le raisonnement.",
+          "quote": "Granted, the boy had a knife. That still doesn't make him the killer.",
+          "literal_meaning": "Certes, le garçon avait un couteau. Ça n'en fait toujours pas le tueur.",
+          "real_subtext": "Je te donne le fait facile. Maintenant regarde : ton dossier tenait à un objet, pas à une preuve.",
+          "rule_explanation": "« Granted » concède un point admis : certes, d'accord sur ce fait. Ce n'est pas une reddition. Le juré n°8 lâche le couteau pour mieux montrer que le reste du raisonnement ne tient plus.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "À quoi sert « are you? » à la fin de la réplique ?",
+              "prompt": "À quoi sert « Granted » au début de la réplique ?",
               "options": [
-                "À vérifier une information pratique sur le code vestimentaire",
-                "À pousser l'autre à reconnaître que sa tenue est inappropriée",
-                "À demander si le mariage a bien lieu aujourd'hui"
-              ],
-              "answer_index": 1,
-              "explanation": "La tag question combinée à « actually » exprime la stupéfaction et attend un démenti."
-            }
-          ],
-          "mood": "sharp"
-        },
-        {
-          "id": "d9-should-have-blame",
-          "cefr_level": "B1",
-          "level_label": "Mécanique",
-          "theme": "Conflit",
-          "media_title": "Urgences Nord (drame médical)",
-          "media_type": "Série",
-          "character": "Dr Patel",
-          "grammar_notion": "« Should have + participe passé » (reproche rétrospectif)",
-          "highlighted_phrase": "should have called",
-          "context": "L'état d'un patient se dégrade soudainement. Le Dr Patel découvre que les analyses étaient prêtes depuis deux heures.",
-          "quote": "You should have called me the second the lab results came back.",
-          "literal_meaning": "Tu aurais dû m'appeler à la seconde où les résultats du labo sont arrivés.",
-          "real_subtext": "Tu as attendu trop longtemps et tu viens de commettre une faute grave.",
-          "rule_explanation": "« Should have + participe passé » exprime ce qui aurait dû être fait dans le passé et ne l'a pas été. En contexte tendu, c'est un reproche direct sur un manquement.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Que sous-entend « You should have called me » ?",
-              "options": [
-                "L'interne a appelé le médecin, mais la ligne était occupée",
-                "L'interne n'a pas appelé au bon moment et c'est une erreur",
-                "Le Dr Patel rappelle une consigne pour la garde de demain"
-              ],
-              "answer_index": 1,
-              "explanation": "La forme passée « should have + V-ed » implique toujours que l'action attendue n'a pas eu lieu."
-            }
-          ],
-          "mood": "chemistry"
-        },
-        {
-          "id": "d9-passive-evasion",
-          "cefr_level": "B2",
-          "level_label": "Nuance",
-          "theme": "Bureau",
-          "media_title": "Le Conseil (drame corporate)",
-          "media_type": "Série",
-          "character": "Claire, VP Opérations",
-          "grammar_notion": "Voix passive sans agent pour effacer sa responsabilité",
-          "highlighted_phrase": "Mistakes were made",
-          "context": "Après un lancement produit raté qui a déclenché la colère des clients, Claire prend la parole devant les actionnaires.",
-          "quote": "Mistakes were made during the rollout, and some numbers were shared prematurely.",
-          "literal_meaning": "Des erreurs ont été commises pendant le déploiement, et certains chiffres ont été partagés prématurément.",
-          "real_subtext": "On a raté le lancement, mais je refuse de dire « j'ai fait une erreur » ni de donner un nom.",
-          "rule_explanation": "Supprimer l'agent (« by us / by me ») dans une phrase au passif permet de reconnaître un incident comme un phénomène naturel sans désigner de responsable.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Pourquoi Claire choisit-elle la voix passive (« were made », « were shared ») ?",
-              "options": [
-                "Parce qu'elle ignore vraiment quelle équipe gérait le lancement",
-                "Pour admettre un raté sans désigner de coupable",
-                "Parce que l'anglais corporate interdit d'utiliser « we »"
-              ],
-              "answer_index": 1,
-              "explanation": "La voix passive sans complément d'agent sert classiquement en communication de crise à diluer la responsabilité."
-            },
-            {
-              "prompt": "Quelle reformulation à la voix active changerait complètement l'impact politique ?",
-              "options": [
-                "« We made mistakes and shared the wrong numbers. »",
-                "« Mistakes have been happening all week. »",
-                "« Numbers are usually shared after the rollout. »"
+                "À reconnaître un fait admis avant de fissurer la suite",
+                "À avouer que le garçon est forcément coupable",
+                "À demander un nouveau vote tout de suite"
               ],
               "answer_index": 0,
-              "explanation": "Réintroduire le sujet « we » force à assumer directement la faute."
+              "explanation": "« Granted » = certes. La concession ouvre la porte, elle ne clôt pas le débat."
+            },
+            {
+              "prompt": "Que casse « That still doesn't make him the killer » ?",
+              "options": [
+                "L'idée que posséder un couteau suffit à prouver le meurtre",
+                "L'existence même du couteau dans le dossier",
+                "Le droit des autres jurés de reprendre la parole"
+              ],
+              "answer_index": 0,
+              "explanation": "Le fait concédé reste vrai. La conclusion qu'on en tirait, elle, tombe."
             }
           ],
           "mood": "steel"
         },
         {
-          "id": "d9-would-you-mind-cold",
-          "cefr_level": "B2",
-          "level_label": "Nuance",
-          "theme": "Conflit",
-          "media_title": "Cabinet & Pouvoir (drame juridique)",
-          "media_type": "Série",
-          "character": "Julian, associé fondateur",
-          "grammar_notion": "« Would you mind + -ing » en registre glacé",
-          "highlighted_phrase": "Would you mind stepping out",
-          "context": "En pleine réunion tendue, un collaborateur coupe la parole à son patron. Julian se tourne lentement vers lui.",
-          "quote": "Would you mind stepping out for a minute? I need a word with Daniel alone.",
-          "literal_meaning": "Cela te dérangerait-il de sortir une minute ? J'ai besoin de parler seul à Daniel.",
-          "real_subtext": "Sors de cette pièce tout de suite, tu n'as plus ta place dans cette discussion.",
-          "rule_explanation": "« Would you mind + V-ing » est grammaticalement une question ultra-polie. Mais dans un rapport de force tendu, l'excès de politesse rend l'exclusion encore plus froide et définitive.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Malgré la formule très polie, quel est le vrai rapport de force ici ?",
-              "options": [
-                "Julian demande une faveur que le collaborateur peut refuser",
-                "C'est un congédiement poli mais non négociable",
-                "Julian veut simplement prendre un café avec Daniel"
-              ],
-              "answer_index": 1,
-              "explanation": "En anglais, plus la formule de politesse est élaborée en contexte tendu, plus la distance et l'autorité sont marquées."
-            }
-          ],
-          "mood": "nocturne"
-        },
-        {
-          "id": "d9-if-you-say-so",
-          "cefr_level": "C1",
-          "level_label": "Réplique",
-          "theme": "Sarcasme",
-          "media_title": "Nuit Blanche (polar)",
+          "id": "d13-good-will-hunting-fair-enough",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Quotidien",
+          "media_title": "Good Will Hunting",
           "media_type": "Film",
-          "character": "Inspectrice Vance",
-          "grammar_notion": "Ellipse sceptique (« If you say so ») + « happen to » ironique",
-          "highlighted_phrase": "If you say so",
-          "context": "En salle d'interrogatoire, le suspect jure qu'il n'est jamais passé devant l'entrepôt cette nuit-là.",
-          "quote": "If you say so. Funny how the security camera happened to fail at the exact same minute.",
-          "literal_meaning": "Si tu le dis. C'est drôle comme la caméra de sécurité s'est trouvée tomber en panne à la même minute.",
-          "real_subtext": "Je ne crois pas un mot de ton alibi et je sais que tu es impliqué dans la panne.",
-          "rule_explanation": "« If you say so » clôt un désaccord en signalant qu'on ne croit pas l'autre. Ensuite, « happen to + verbe » feint le hasard pour pointer une coïncidence impossible.",
+          "character": "Sean Maguire",
+          "grammar_notion": "« Fair enough » (d'accord sur ce point) sans céder sur le fond",
+          "highlighted_phrase": "Fair enough",
+          "context": "Will balance son enfance comme un bouclier, sûr que la douleur clôt la discussion. Sean hoche la tête, puis refuse de le laisser s'en servir pour tout abandonner.",
+          "quote": "Fair enough. You had a hard life. That still doesn't give you the right to waste it.",
+          "literal_meaning": "D'accord. Tu as eu une vie dure. Ça ne te donne toujours pas le droit de la gâcher.",
+          "real_subtext": "Je vois ta blessure, je ne la nie pas. Mais je ne te laisserai pas en faire une excuse pour disparaître.",
+          "rule_explanation": "« Fair enough » valide le point de vue de l'autre : d'accord, c'est juste. Sean reconnaît la douleur sans céder sur le fond. La formule ouvre l'écoute, puis la phrase suivante reprend la ligne.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Que signifie réellement « If you say so » dans la bouche de l'inspectrice ?",
+              "prompt": "Que fait Sean avec « Fair enough » ?",
               "options": [
-                "Elle valide l'alibi du suspect faute de preuves",
-                "Elle n'y croit pas une seconde et rejette ironiquement sa version",
-                "Elle lui demande de répéter sa déposition pour le procès-verbal"
+                "Il donne raison à Will sur toute la suite de sa vie",
+                "Il valide le point de vue de Will sans lâcher le fond",
+                "Il refuse d'entendre quoi que ce soit sur l'enfance de Will"
               ],
               "answer_index": 1,
-              "explanation": "« If you say so » n'est presque jamais un vrai accord : il marque le scepticisme ou le refus de débattre."
+              "explanation": "« Fair enough » reconnaît un point. Ce n'est pas un blanc-seing pour abandonner."
             },
             {
-              "prompt": "Quel rôle joue « happened to fail » dans la deuxième phrase ?",
+              "prompt": "Que reprend « That still doesn't give you the right » ?",
               "options": [
-                "Il souligne avec sarcasme une coïncidence beaucoup trop commode",
-                "Il confirme que la panne est purement accidentelle",
-                "Il indique que la caméra tombe en panne chaque soir"
+                "La limite : la souffrance n'autorise pas à gâcher le talent",
+                "L'idée que Will n'a jamais vraiment souffert",
+                "La promesse de laisser Will partir sans autre séance"
               ],
               "answer_index": 0,
-              "explanation": "« Happen to » exprime normalement le hasard ; utilisé après « Funny how », il accuse de préméditation."
+              "explanation": "Sean concède la vie dure, puis refuse que cette concession devienne une démission."
+            }
+          ],
+          "mood": "chemistry"
+        },
+        {
+          "id": "d13-the-office-to-be-fair",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Quotidien",
+          "media_title": "The Office",
+          "media_type": "Série",
+          "character": "Jim Halpert",
+          "grammar_notion": "« To be fair » (pour être juste) comme nuance pince-sans-rire",
+          "highlighted_phrase": "To be fair",
+          "context": "La caméra du documentaire cadre Jim après une énième plainte de Dwight sur l'agrafeuse. Jim prend un air raisonnable, trop raisonnable.",
+          "quote": "To be fair, Dwight did label the stapler. He also put it in Jell-O.",
+          "literal_meaning": "Pour être juste, Dwight a bien étiqueté l'agrafeuse. Il l'a aussi mise dans de la gelée.",
+          "real_subtext": "Je joue l'arbitre impartial une seconde, juste assez pour que la chute soit plus sèche.",
+          "rule_explanation": "« To be fair » introduit une nuance : pour être juste, soyons honnêtes. Au bureau, Jim s'en sert comme d'un masque d'équité. Il donne un petit point à Dwight, puis la seconde phrase rend le ridicule encore plus net.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que prépare « To be fair » dans la bouche de Jim ?",
+              "options": [
+                "Une défense complète de Dwight contre toute moquerie",
+                "Une fausse impartialité avant une chute pince-sans-rire",
+                "Une demande officielle pour changer d'agrafeuse"
+              ],
+              "answer_index": 1,
+              "explanation": "Jim joue l'équité une seconde. La nuance sert la blague, pas la réhabilitation."
+            },
+            {
+              "prompt": "Pourquoi ajouter « He also put it in Jell-O » ?",
+              "options": [
+                "Pour montrer que l'étiquette n'excuse pas le geste absurde",
+                "Pour féliciter Dwight d'avoir rangé le bureau",
+                "Pour prouver que Jim a lui-même caché l'agrafeuse"
+              ],
+              "answer_index": 0,
+              "explanation": "Le petit point concédé rend la suite plus drôle : Dwight a rangé, puis saboté."
             }
           ],
           "mood": "sharp"
+        },
+        {
+          "id": "d13-dune-so-be-it",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Conflit",
+          "media_title": "Dune",
+          "media_type": "Film",
+          "character": "Paul Atreides",
+          "grammar_notion": "« So be it » (ainsi soit-il) pour clore une décision irréversible",
+          "highlighted_phrase": "so be it",
+          "context": "Les grandes maisons refusent de plier, et un envoyé parle encore de paix comme d'une porte ouverte. Paul coupe court : le choix est déjà fait.",
+          "quote": "If the houses will not kneel, so be it. I will not beg for a peace they already broke.",
+          "literal_meaning": "Si les maisons ne veulent pas plier, ainsi soit-il. Je ne mendierai pas une paix qu'elles ont déjà brisée.",
+          "real_subtext": "La négociation est morte. J'accepte la guerre comme un fait, et je ne reviendrai pas en arrière.",
+          "rule_explanation": "« So be it » clôt : ainsi soit-il, qu'il en soit ainsi. Paul ne discute plus les conditions. La formule accepte l'irréversible et retire à l'autre le droit de rouvrir le marchandage.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que ferme « so be it » dans la bouche de Paul ?",
+              "options": [
+                "Une hésitation : il attend encore une meilleure offre",
+                "Une décision irréversible, dite sans marchander",
+                "Une invitation à reprendre les pourparlers dès l'aube"
+              ],
+              "answer_index": 1,
+              "explanation": "« So be it » accepte la suite comme close. Ce n'est plus une discussion."
+            },
+            {
+              "prompt": "Que refuse « I will not beg for a peace they already broke » ?",
+              "options": [
+                "De supplier pour un accord que l'autre camp a déjà détruit",
+                "De combattre, même si les maisons refusent de plier",
+                "De reconnaître que les Atréides ont commencé la guerre"
+              ],
+              "answer_index": 0,
+              "explanation": "Paul refuse la posture du demandeur. La paix a déjà été brisée, donc il ne mendie plus."
+            }
+          ],
+          "mood": "throne"
+        },
+        {
+          "id": "d13-the-bear-either-way",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Bureau",
+          "media_title": "The Bear",
+          "media_type": "Série",
+          "character": "Sydney Adamu",
+          "grammar_notion": "« Either way » (dans tous les cas) pour ramener au résultat attendu",
+          "highlighted_phrase": "Either way",
+          "context": "En plein service, un cuisinier empile les excuses : le four, le ticket, le retard du fournisseur. Sydney coupe le récit et ramène tout à l'assiette.",
+          "quote": "You can explain the delay all night. Either way, the plates leave hot.",
+          "literal_meaning": "Tu peux expliquer le retard toute la nuit. Dans tous les cas, les assiettes partent chaudes.",
+          "real_subtext": "Tes raisons ne m'intéressent plus. Le service n'attend pas ton récit : il attend le résultat.",
+          "rule_explanation": "« Either way » veut dire dans un cas comme dans l'autre, de toute façon. Sydney coupe les excuses : quelle que soit la cause, le résultat exigé ne bouge pas. La formule ferme le débat et rouvre le travail.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que fait Sydney avec « Either way » ?",
+              "options": [
+                "Elle accepte le retard si l'explication est assez longue",
+                "Elle coupe les excuses et ramène tout au résultat attendu",
+                "Elle propose de reporter le service au lendemain"
+              ],
+              "answer_index": 1,
+              "explanation": "« Either way » annule le débat sur les causes. Seul le résultat compte encore."
+            },
+            {
+              "prompt": "Pourquoi « the plates leave hot » clôt-il la scène ?",
+              "options": [
+                "Parce que la seule mesure qui reste est l'assiette envoyée à temps",
+                "Parce que Sydney décide de servir tous les plats froids",
+                "Parce que le cuisinier a déjà fini son explication"
+              ],
+              "answer_index": 0,
+              "explanation": "Le standard de cuisine remplace le récit : chaud, maintenant, sans négociation."
+            }
+          ],
+          "mood": "chemistry"
         }
       ]
     },
     {
       "day": 14,
-      "title": "Négociation, Pouvoir & Sous-entendus",
+      "title": "Lexique de pression & négociation",
       "lessons": [
         {
-          "id": "d10-present-perfect-yet",
+          "id": "d14-michael-clayton-leverage",
           "cefr_level": "A2",
           "level_label": "Signal",
-          "theme": "Bureau",
-          "media_title": "Open Space (satire de bureau)",
-          "media_type": "Série",
-          "character": "Nadia, directrice commerciale",
-          "grammar_notion": "Present perfect + « yet » (pression douce sur un retard)",
-          "highlighted_phrase": "Have you had a chance",
-          "context": "Vendredi après-midi, Nadia croise un collègue à la machine à café au sujet d'un contrat bloqué depuis trois jours.",
-          "quote": "Have you had a chance to look at the contract yet? Legal has been waiting since Tuesday.",
-          "literal_meaning": "As-tu déjà eu l'occasion de regarder le contrat ? Le juridique attend depuis mardi.",
-          "real_subtext": "Tu es en retard et tu bloques tout le monde : occupe-toi de ce contrat aujourd'hui.",
-          "rule_explanation": "Le present perfect avec « yet » relie une action non faite au présent. La formule « Have you had a chance to... » offre une porte de sortie polie tout en rappelant l'urgence.",
+          "theme": "Négociation",
+          "media_title": "Michael Clayton",
+          "media_type": "Film",
+          "character": "Michael Clayton",
+          "grammar_notion": "« Leverage » (levier) : la pression cachée derrière le ton poli",
+          "highlighted_phrase": "leverage",
+          "context": "Dans un bureau trop calme, on lui parle de compromis et de bonne foi. Clayton entend autre chose : ce que l'autre camp peut encore lui faire perdre.",
+          "quote": "This meeting is polite. The leverage is what I already have on you.",
+          "literal_meaning": "Cette réunion est polie. Le levier, c'est ce que j'ai déjà contre toi.",
+          "real_subtext": "Les sourires ne négocient rien. Ce qui décide, c'est la prise que je tiens déjà, et tu le sais.",
+          "rule_explanation": "« Leverage » veut dire levier, moyen de pression. Clayton sépare la forme et le fond : la conversation est courtoise, le vrai rapport de force est l'information ou la menace déjà en main.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Pourquoi Nadia utilise-t-elle « Have you had a chance... yet? » ?",
+              "prompt": "Que révèle Clayton avec « The leverage is what I already have on you » ?",
               "options": [
-                "Pour relancer poliment un retard qui bloque le travail en cours",
-                "Pour savoir si le contrat avait été signé l'année précédente",
-                "Pour proposer de confier le dossier à quelqu'un d'autre"
+                "Que la politesse de la réunion suffit à tout régler",
+                "Que le vrai pouvoir est la prise déjà tenue, pas le ton",
+                "Qu'il n'a encore aucun moyen de pression"
+              ],
+              "answer_index": 1,
+              "explanation": "« Leverage » nomme le levier caché. La courtoisie n'est que l'emballage."
+            },
+            {
+              "prompt": "Pourquoi opposer « polite » et « leverage » ?",
+              "options": [
+                "Pour montrer que le calme de surface cache le rapport de force",
+                "Pour demander à l'autre camp de parler plus fort",
+                "Pour annoncer que la réunion est purement amicale"
               ],
               "answer_index": 0,
-              "explanation": "C'est la formule standard de relance pro : polie sur la forme, ferme sur le rappel du délai (« since Tuesday »)."
+              "explanation": "Clayton lit la scène en deux couches : les manières, puis la pression réelle."
             }
           ],
-          "mood": "steel"
+          "mood": "nocturne"
         },
         {
-          "id": "d10-used-to-contrast",
+          "id": "d14-erin-brockovich-liability",
           "cefr_level": "B1",
           "level_label": "Mécanique",
           "theme": "Conflit",
-          "media_title": "Ligne Rouge (thriller politique)",
+          "media_title": "Erin Brockovich",
           "media_type": "Film",
-          "character": "Marcus",
-          "grammar_notion": "« Used to » pour marquer une rupture de confiance",
-          "highlighted_phrase": "used to tell",
-          "context": "Marcus confronte son ancien associé qui lui répond désormais par des phrases vagues et préparées.",
-          "quote": "You used to tell me the truth before the lawyers got involved.",
-          "literal_meaning": "Tu avais l'habitude de me dire la vérité avant que les avocats ne s'en mêlent.",
-          "real_subtext": "Aujourd'hui tu me mens, et notre relation de confiance est cassée.",
-          "rule_explanation": "« Used to + base verbale » décrit un état ou une habitude passée qui n'existe plus aujourd'hui. Son poids émotionnel vient de ce contraste implicite avec le présent.",
+          "character": "Erin Brockovich",
+          "grammar_notion": "« Liability » (responsabilité / poids mort) qui menace l'organisation",
+          "highlighted_phrase": "liability",
+          "context": "Face aux avocats de la compagnie, on parle d'image et de malentendu. Erin refuse le vocabulaire propre : elle nomme le risque que le logo essaie de couvrir.",
+          "quote": "You're not protecting the town. You're protecting a liability with a logo on it.",
+          "literal_meaning": "Vous ne protégez pas la ville. Vous protégez une responsabilité juridique avec un logo dessus.",
+          "real_subtext": "Arrêtez de parler comme des voisins. Vous défendez une bombe légale, et les habitants en paient déjà le prix.",
+          "rule_explanation": "« Liability » veut dire responsabilité, souvent juridique, ou poids mort qui menace une organisation. Erin arrache le masque corporate : derrière le logo, il y a un risque qui peut faire tomber toute la compagnie.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Qu'est-ce que « used to tell » implique obligatoirement sur le présent ?",
+              "prompt": "Que dénonce Erin avec « a liability with a logo on it » ?",
               "options": [
-                "Qu'il lui dit encore la vérité la plupart du temps",
-                "Que c'est terminé : il ne lui dit plus la vérité aujourd'hui",
-                "Qu'il ne parlait autrefois qu'en présence de ses avocats"
+                "Une entreprise qui cache un risque juridique derrière son image",
+                "Une ville qui refuse d'afficher le nom de la compagnie",
+                "Un simple problème de communication sans enjeu légal"
               ],
-              "answer_index": 1,
-              "explanation": "« Used to » marque toujours une rupture nette entre un avant et un maintenant."
+              "answer_index": 0,
+              "explanation": "« Liability » nomme le risque. Le logo n'est que la façade."
+            },
+            {
+              "prompt": "Pourquoi opposer « the town » et « a liability » ?",
+              "options": [
+                "Pour montrer que la compagnie protège son risque, pas les habitants",
+                "Pour proposer de déménager toute la ville",
+                "Pour féliciter les avocats de leur transparence"
+              ],
+              "answer_index": 0,
+              "explanation": "Erin inverse le récit : le vrai objet de protection n'est pas la population."
             }
           ],
           "mood": "chemistry"
         },
         {
-          "id": "d10-second-conditional-warning",
+          "id": "d14-lincoln-lawyer-precedent",
           "cefr_level": "B2",
           "level_label": "Nuance",
           "theme": "Négociation",
-          "media_title": "Quartier Nord (drame policier)",
-          "media_type": "Série",
-          "character": "Arthur",
-          "grammar_notion": "Conditionnel 2 (« If I were you, I wouldn't ») en mise en garde",
-          "highlighted_phrase": "If I were you, I wouldn't",
-          "context": "Avant une négociation délicate, Arthur retient son collègue par le bras dans le couloir en baissant la voix.",
-          "quote": "If I were you, I wouldn't walk into that meeting without a backup plan.",
-          "literal_meaning": "Si j'étais toi, je n'entrerais pas dans cette réunion sans plan de secours.",
-          "real_subtext": "On est en train de te tendre un piège : prépare une sortie avant d'ouvrir cette porte.",
-          "rule_explanation": "Le conditionnel 2 avec « were » (plus formel et appuyé que « was ») suivi de « wouldn't » dépasse souvent le simple conseil amical pour devenir un avertissement pressant.",
+          "media_title": "The Lincoln Lawyer",
+          "media_type": "Film",
+          "character": "Mickey Haller",
+          "grammar_notion": "« Precedent » (précédent) : l'argument qui bloque toute concession future",
+          "highlighted_phrase": "precedent",
+          "context": "Le procureur propose un petit geste, « juste pour ce dossier ». Mickey refuse le cadeau empoisonné : une exception aujourd'hui devient la règle de demain.",
+          "quote": "Give them this inch, and it becomes precedent. Next time they won't even ask.",
+          "literal_meaning": "Cède-leur ce pouce, et ça devient un précédent. La prochaine fois, ils ne demanderont même plus.",
+          "real_subtext": "Ce n'est pas ce dossier qui compte. Si tu plies une fois, tu as déjà perdu tous les suivants.",
+          "rule_explanation": "« Precedent » veut dire précédent : une décision qui servira de modèle plus tard. Mickey refuse la petite concession parce qu'elle dépasse le cas présent. En négociation, le précédent est l'arme qui bloque toute générosité future.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Quelle est la nuance exacte de cette phrase dans ce contexte ?",
+              "prompt": "Pourquoi Mickey refuse-t-il « this inch » ?",
               "options": [
-                "Une réflexion purement théorique sans enjeu immédiat",
-                "Une mise en garde sérieuse face à un risque imminent en réunion",
-                "Un regret sur une négociation déjà perdue"
+                "Parce qu'une petite concession peut devenir la règle des dossiers suivants",
+                "Parce qu'il veut allonger le procès pour gagner plus d'honoraires",
+                "Parce que le procureur n'a encore rien proposé du tout"
               ],
-              "answer_index": 1,
-              "explanation": "Prononcé à voix basse juste avant d'entrer, « If I were you, I wouldn't » signale un danger concret."
+              "answer_index": 0,
+              "explanation": "Le pouce d'aujourd'hui devient « precedent ». Mickey négocie déjà le prochain dossier."
+            },
+            {
+              "prompt": "Que prédit « Next time they won't even ask » ?",
+              "options": [
+                "Que l'autre camp prendra l'habitude d'exiger sans discuter",
+                "Que le procureur abandonnera toutes les poursuites",
+                "Que Mickey acceptera enfin le compromis plus tard"
+              ],
+              "answer_index": 0,
+              "explanation": "Le précédent déplace le pouvoir : ce qui était une demande devient un dû."
             }
           ],
           "mood": "steel"
         },
         {
-          "id": "d10-litotes-not-ideal",
+          "id": "d14-the-founder-exposure",
           "cefr_level": "B2",
           "level_label": "Nuance",
-          "theme": "Bureau",
-          "media_title": "Le Conseil (drame corporate)",
-          "media_type": "Série",
-          "character": "Eleanor, PDG",
-          "grammar_notion": "Litote corporate (« not exactly ideal »)",
-          "highlighted_phrase": "not exactly ideal",
-          "context": "On vient d'annoncer à la PDG la perte du plus gros client de l'entreprise juste avant le passage des auditeurs.",
-          "quote": "Losing our largest account two weeks before the audit is not exactly ideal.",
-          "literal_meaning": "Perdre notre plus gros compte deux semaines avant l'audit n'est pas exactement idéal.",
-          "real_subtext": "C'est une catastrophe absolue et quelqu'un va devoir rendre des comptes.",
-          "rule_explanation": "L'understatement (litote) consiste à dire beaucoup moins que la réalité (« not exactly ideal » pour un désastre). En anglais britannique ou corporate, ce calme glacial amplifie la gravité.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Comment un anglophone comprend-il « not exactly ideal » prononcé froidement par une PDG ?",
-              "options": [
-                "C'est un petit contretemps facile à compenser",
-                "C'est une crise majeure, formulée avec une froideur glaçante",
-                "Elle préfère attendre la fin de l'audit avant de juger"
-              ],
-              "answer_index": 1,
-              "explanation": "L'adverbe « exactly » renforce l'ironie froide de la litote : plus le ton est calme, plus la situation est grave."
-            }
-          ],
-          "mood": "throne"
-        },
-        {
-          "id": "d10-inversion-had-i-known",
-          "cefr_level": "C1",
-          "level_label": "Réplique",
           "theme": "Négociation",
-          "media_title": "Cabinet & Pouvoir (drame juridique)",
-          "media_type": "Série",
-          "character": "Elena, associée",
-          "grammar_notion": "Inversion conditionnelle formelle (« Had I known »)",
-          "highlighted_phrase": "Had I known",
-          "context": "Elena découvre que son partenaire a discuté en secret d'une fusion avec un cabinet concurrent.",
-          "quote": "Had I known you were negotiating behind my back, we wouldn't be having this conversation.",
-          "literal_meaning": "Si j'avais su que tu négociais dans mon dos, nous ne serions pas en train d'avoir cette conversation.",
-          "real_subtext": "Si je l'avais appris plus tôt, je t'aurais déjà viré sans même te laisser t'expliquer.",
-          "rule_explanation": "Supprimer « if » et inverser l'auxiliaire (« Had I known » au lieu de « If I had known ») élève immédiatement le registre. C'est une tournure de pouvoir, froide et tranchante.",
+          "media_title": "The Founder",
+          "media_type": "Film",
+          "character": "Ray Kroc",
+          "grammar_notion": "« Exposure » (exposition au risque) qui rend un partenaire vulnérable",
+          "highlighted_phrase": "exposure",
+          "context": "Les frères McDonald rappellent qu'ils ont créé le restaurant. Kroc sourit, puis déplace le pouvoir vers le risque que leur nom ne peut plus absorber seul.",
+          "quote": "You built the restaurant. I own the exposure. One lawsuit, and your name pays for it.",
+          "literal_meaning": "Vous avez construit le restaurant. Moi, je tiens l'exposition au risque. Un procès, et c'est votre nom qui paie.",
+          "real_subtext": "Votre talent ne vous protège plus. Le vrai pouvoir, c'est le risque juridique et financier que je peux faire retomber sur vous.",
+          "rule_explanation": "« Exposure » veut dire exposition : le degré auquel on est vulnérable à un risque, souvent financier ou juridique. Kroc reconnaît le travail des frères, puis montre que celui qui porte le risque tient le partenaire.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Quel effet produit « Had I known » par rapport à « If I had known » ?",
+              "prompt": "Que revendique Kroc avec « I own the exposure » ?",
               "options": [
-                "Il rend la remarque plus hésitante et conciliante",
-                "Il élève le registre pour rendre l'ultimatum plus solennel et tranchant",
-                "Il transforme la phrase en question ouverte"
-              ],
-              "answer_index": 1,
-              "explanation": "L'inversion conditionnelle (conditionnel mixte 3 → 2 ici) donne un poids dramatique et autoritaire à la réplique."
-            },
-            {
-              "prompt": "Que sous-entend « we wouldn't be having this conversation » ?",
-              "options": [
-                "Je t'aurais déjà écarté sans même t'accorder le droit de te défendre",
-                "Nous aurions déjà signé la fusion ensemble",
-                "Je préfère reporter ce sujet à la semaine prochaine"
+                "La maîtrise du risque qui rend les frères vulnérables",
+                "La paternité exclusive de la recette des burgers",
+                "Le droit de fermer le restaurant dès le lendemain matin"
               ],
               "answer_index": 0,
-              "explanation": "La menace implicite est que la simple existence de cette discussion est déjà une faveur accordée."
+              "explanation": "« Exposure » = exposition au risque. Kroc dit qu'il tient ce levier-là."
+            },
+            {
+              "prompt": "Que montre « One lawsuit, and your name pays for it » ?",
+              "options": [
+                "Que le risque juridique peut retomber sur le nom des fondateurs",
+                "Que Kroc accepte de payer lui-même tous les procès",
+                "Que les frères sont déjà à l'abri de toute poursuite"
+              ],
+              "answer_index": 0,
+              "explanation": "L'exposition n'est pas abstraite : un procès, et c'est leur nom qui encaisse."
             }
           ],
-          "mood": "throne"
+          "mood": "sharp"
+        },
+        {
+          "id": "d14-casino-margin",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Bureau",
+          "media_title": "Casino",
+          "media_type": "Film",
+          "character": "Ace Rothstein",
+          "grammar_notion": "« Margin » (marge) de manœuvre ou d'erreur réduite à zéro",
+          "highlighted_phrase": "margin",
+          "context": "Dans le bureau du Tangiers, un employé parle d'une petite erreur de caisse, presque rien. Ace referme le registre : ici, le presque rien n'existe pas.",
+          "quote": "In this room there is no margin. One wrong count, and you're gone.",
+          "literal_meaning": "Dans cette pièce, il n'y a aucune marge. Un mauvais compte, et tu es dehors.",
+          "real_subtext": "Ne me parle pas d'erreur humaine. Ici, la moindre faille te coûte ta place, et je ne négocie pas ce zéro.",
+          "rule_explanation": "« Margin » veut dire marge : marge de manœuvre, marge d'erreur, écart toléré. Ace réduit cette marge à néant. Dans son casino, l'absence de marge est une règle de pouvoir : un écart, et la sanction tombe.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que pose Ace avec « there is no margin » ?",
+              "options": [
+                "Une tolérance large pour les petites erreurs de caisse",
+                "Une marge d'erreur réduite à zéro, sans discussion",
+                "Une invitation à recompter plus tard, après le service"
+              ],
+              "answer_index": 1,
+              "explanation": "« No margin » = aucune marge. L'écart, même petit, n'est pas absorbé."
+            },
+            {
+              "prompt": "Que verrouille « One wrong count, and you're gone » ?",
+              "options": [
+                "La sanction immédiate dès le premier écart",
+                "La promesse d'un second essai après formation",
+                "L'idée que le compte faux sera simplement corrigé en silence"
+              ],
+              "answer_index": 0,
+              "explanation": "Sans marge, un seul faux compte suffit à sortir l'employé du jeu."
+            }
+          ],
+          "mood": "nocturne"
         }
       ]
     }
