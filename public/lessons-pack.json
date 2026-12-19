@@ -1,0 +1,1221 @@
+{
+  "days": [
+    {
+      "day": 1,
+      "title": "Politesse froide & Bureau",
+      "lessons": [
+        {
+          "id": "d1-do-emphasis",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Bureau",
+          "media_title": "Open Space (satire de bureau)",
+          "media_type": "Série",
+          "character": "Sam, chef de projet",
+          "grammar_notion": "Auxiliaire « do » d'emphase au passé",
+          "highlighted_phrase": "did send",
+          "context": "En réunion, Mark accuse Sam devant tout le monde de ne pas lui avoir envoyé la présentation mise à jour.",
+          "quote": "I did send the updated file before lunch, Mark. Check your spam folder.",
+          "literal_meaning": "J'ai bien envoyé le fichier mis à jour avant midi, Mark. Vérifie tes spams.",
+          "real_subtext": "Ne me fais pas passer pour un incompétent devant l'équipe : le problème vient de toi.",
+          "rule_explanation": "En phrase affirmative, insérer « did » devant la base verbale (« did send ») sert à contredire un doute ou un reproche, comme notre « si, je l'ai envoyé » en français.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Pourquoi Sam dit-il « I did send » au lieu de « I sent » ?",
+              "options": [
+                "Pour montrer que l'envoi est encore en cours",
+                "Pour contredire fermement un reproche ou un doute",
+                "Pour s'excuser poliment d'un retard"
+              ],
+              "answer_index": 1,
+              "explanation": "L'auxiliaire « did » accentué en phrase affirmative sert à insister face à une contradiction."
+            },
+            {
+              "prompt": "Que révèle la seconde phrase « Check your spam folder » ?",
+              "options": [
+                "Il renvoie discrètement la faute sur Mark",
+                "Il pense que le serveur mail est en panne",
+                "Il propose de renvoyer le fichier après la réunion"
+              ],
+              "answer_index": 0,
+              "explanation": "Plutôt que de renvoyer le mail, il oblige Mark à admettre devant le groupe qu'il n'a pas cherché."
+            }
+          ]
+        },
+        {
+          "id": "d1-always-ing-annoyance",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Quotidien",
+          "media_title": "Coloc & Co (sitcom)",
+          "media_type": "Série",
+          "character": "Maya",
+          "grammar_notion": "Present continuous + « always » (agacement)",
+          "highlighted_phrase": "always leaving",
+          "context": "Son colocataire retourne tout le salon en cherchant ses clés et lui reproche de les avoir déplacées.",
+          "quote": "You're always leaving your keys on the counter and then blaming me when you're late.",
+          "literal_meaning": "Tu es toujours en train de laisser tes clés sur le comptoir et de me blâmer quand tu es en retard.",
+          "real_subtext": "J'en ai assez de ce comportement répétitif, prends tes responsabilités.",
+          "rule_explanation": "En cours, on apprend que « always » va avec le present simple. Avec « be + -ing », la structure exprime l'exaspération face à une habitude jugée pénible.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Pourquoi Maya utilise-t-elle « are always leaving » au lieu de « always leave » ?",
+              "options": [
+                "Parce qu'il est en train de poser ses clés à cet instant précis",
+                "Parce que cette habitude l'agace et qu'elle lui fait un reproche",
+                "Parce que c'est une habitude toute récente de cette semaine"
+              ],
+              "answer_index": 1,
+              "explanation": "La combinaison « be + always + V-ing » sert à exprimer l'irritation face à un comportement qui revient trop souvent."
+            }
+          ]
+        },
+        {
+          "id": "d1-might-want-to-hedging",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Bureau",
+          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "media_type": "Série",
+          "character": "Claire, associée senior",
+          "grammar_notion": "Hedging avec « might want to » (ordre déguisé)",
+          "highlighted_phrase": "might want to",
+          "context": "Un avocat junior vient de déposer une note juridique qu'il croit terminée. Claire la parcourt en silence pendant cinq secondes.",
+          "quote": "That's a bold first draft. You might want to double-check section four before the client sees it.",
+          "literal_meaning": "C'est un premier jet audacieux. Tu pourrais vouloir revérifier la section quatre avant que le client ne la voie.",
+          "real_subtext": "Il y a une grosse erreur dans la section quatre. Corrige-la immédiatement, ce document ne part pas comme ça.",
+          "rule_explanation": "En milieu pro anglophone, « you might want to » adoucit en surface un ordre ferme (hedging) : plus la hiérarchie est marquée, moins c'est optionnel.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quel est le vrai niveau d'urgence derrière « You might want to double-check » ?",
+              "options": [
+                "C'est une suggestion facultative si le junior a du temps libre",
+                "C'est un ordre ferme : il y a un défaut à corriger avant l'envoi",
+                "Elle lui demande de supprimer entièrement la section quatre"
+              ],
+              "answer_index": 1,
+              "explanation": "Dans la bouche d'une supérieure, « might want to » n'est pas une option : c'est une directive polie."
+            },
+            {
+              "prompt": "À quoi sert « That's a bold first draft » au début de la réplique ?",
+              "options": [
+                "À féliciter la prise de risque juridique",
+                "À amortir la critique sèche qui arrive juste après",
+                "À valider la version finale du document"
+              ],
+              "answer_index": 1,
+              "explanation": "Qualifier le travail de « first draft » (brouillon) alors que le junior le pensait fini recadre d'entrée le niveau d'exigence."
+            }
+          ]
+        },
+        {
+          "id": "d1-would-shift-blame",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Négociation",
+          "media_title": "Le Conseil (drame corporate)",
+          "media_type": "Série",
+          "character": "Victor, directeur financier",
+          "grammar_notion": "Modal « would » pour déléguer un refus à un tiers",
+          "highlighted_phrase": "would see it",
+          "context": "Une directrice marketing défend une hausse de budget ambitieuse. Victor garde le sourire et pose son stylo.",
+          "quote": "I hear what you're saying, I really do. I'm just not sure the board would see it that way.",
+          "literal_meaning": "J'entends ce que tu dis, vraiment. Je ne suis juste pas sûr que le conseil le verrait de cette façon.",
+          "real_subtext": "Je suis contre ton projet, mais je mets le blocage sur le dos du conseil pour éviter un conflit frontal.",
+          "rule_explanation": "« I hear what you're saying » valide l'écoute sans marquer l'accord. Ensuite, le conditionnel « would » projette le refus sur une autorité extérieure (« the board »).",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que fait Victor en combinant « I hear what you're saying » et « the board would see it » ?",
+              "options": [
+                "Il soutient le projet mais veut préparer un meilleur dossier",
+                "Il enterre l'idée tout en se protégeant derrière le conseil",
+                "Il avoue ne pas avoir encore lu les chiffres"
+              ],
+              "answer_index": 1,
+              "explanation": "C'est un classique du refus diplomatique : empathie de façade, puis transfert de responsabilité vers un tiers."
+            }
+          ]
+        },
+        {
+          "id": "d1-by-all-means-irony",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Sarcasme",
+          "media_title": "Ligne Rouge (thriller politique)",
+          "media_type": "Film",
+          "character": "Hannah, conseillère de crise",
+          "grammar_notion": "Impératif négatif + « by all means » (ironie sèche)",
+          "highlighted_phrase": "By all means",
+          "context": "Un candidat impulsif menace de faire fuiter un dossier sensible aux journalistes malgré l'avis de son équipe.",
+          "quote": "Oh, don't let me stop you. By all means, leak it to the press and watch what happens.",
+          "literal_meaning": "Oh, ne me laisse pas t'arrêter. Je t'en prie, fais-le fuiter à la presse et regarde ce qui arrive.",
+          "real_subtext": "Si tu fais ça, tu te suicides politiquement et je ne viendrai pas te sauver.",
+          "rule_explanation": "Pris à la lettre, « by all means » est une permission chaleureuse (« je t'en prie »). Combiné à « don't let me stop you » et à une conséquence implicite (« watch what happens »), il bascule en avertissement ironique.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quelle est la vraie intention de Hannah ici ?",
+              "options": [
+                "Elle donne son feu vert pour contacter les journalistes",
+                "Elle se retire du dossier par indifférence",
+                "Elle lance un avertissement ironique contre une décision suicidaire"
+              ],
+              "answer_index": 2,
+              "explanation": "Le contraste entre la permission polie (« By all means ») et la menace voilée (« watch what happens ») crée une ironie sèche."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Conflit, Reproches & Limites",
+      "lessons": [
+        {
+          "id": "d2-tag-question-disbelief",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Quotidien",
+          "media_title": "Coloc & Co (sitcom)",
+          "media_type": "Série",
+          "character": "Léo",
+          "grammar_notion": "Tag question (« are you? ») pour marquer l'incrédulité",
+          "highlighted_phrase": "are you?",
+          "context": "Son ami sort de sa chambre en vieux sweat à capuche dix minutes avant de partir au mariage de sa sœur.",
+          "quote": "Wait, you're not actually going to wear that to your sister's wedding, are you?",
+          "literal_meaning": "Attends, tu ne vas quand même pas porter ça au mariage de ta sœur, si ?",
+          "real_subtext": "Dis-moi que c'est une blague et va te changer tout de suite.",
+          "rule_explanation": "Après une phrase négative (« you're not... »), la tag question positive (« are you? ») avec « actually » ne demande pas une vraie info : elle pousse l'autre à reculer devant un choix absurde.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "À quoi sert « are you? » à la fin de la réplique ?",
+              "options": [
+                "À vérifier une information pratique sur le code vestimentaire",
+                "À pousser l'autre à reconnaître que sa tenue est inappropriée",
+                "À demander si le mariage a bien lieu aujourd'hui"
+              ],
+              "answer_index": 1,
+              "explanation": "La tag question combinée à « actually » exprime la stupéfaction et attend un démenti."
+            }
+          ]
+        },
+        {
+          "id": "d2-should-have-blame",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Conflit",
+          "media_title": "Urgences Nord (drame médical)",
+          "media_type": "Série",
+          "character": "Dr Patel",
+          "grammar_notion": "« Should have + participe passé » (reproche rétrospectif)",
+          "highlighted_phrase": "should have called",
+          "context": "L'état d'un patient se dégrade soudainement. Le Dr Patel découvre que les analyses étaient prêtes depuis deux heures.",
+          "quote": "You should have called me the second the lab results came back.",
+          "literal_meaning": "Tu aurais dû m'appeler à la seconde où les résultats du labo sont arrivés.",
+          "real_subtext": "Tu as attendu trop longtemps et tu viens de commettre une faute grave.",
+          "rule_explanation": "« Should have + participe passé » exprime ce qui aurait dû être fait dans le passé et ne l'a pas été. En contexte tendu, c'est un reproche direct sur un manquement.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que sous-entend « You should have called me » ?",
+              "options": [
+                "L'interne a appelé le médecin, mais la ligne était occupée",
+                "L'interne n'a pas appelé au bon moment et c'est une erreur",
+                "Le Dr Patel rappelle une consigne pour la garde de demain"
+              ],
+              "answer_index": 1,
+              "explanation": "La forme passée « should have + V-ed » implique toujours que l'action attendue n'a pas eu lieu."
+            }
+          ]
+        },
+        {
+          "id": "d2-passive-evasion",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Bureau",
+          "media_title": "Le Conseil (drame corporate)",
+          "media_type": "Série",
+          "character": "Claire, VP Opérations",
+          "grammar_notion": "Voix passive sans agent pour effacer sa responsabilité",
+          "highlighted_phrase": "Mistakes were made",
+          "context": "Après un lancement produit raté qui a déclenché la colère des clients, Claire prend la parole devant les actionnaires.",
+          "quote": "Mistakes were made during the rollout, and some numbers were shared prematurely.",
+          "literal_meaning": "Des erreurs ont été commises pendant le déploiement, et certains chiffres ont été partagés prématurément.",
+          "real_subtext": "On a raté le lancement, mais je refuse de dire « j'ai fait une erreur » ni de donner un nom.",
+          "rule_explanation": "Supprimer l'agent (« by us / by me ») dans une phrase au passif permet de reconnaître un incident comme un phénomène naturel sans désigner de responsable.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Pourquoi Claire choisit-elle la voix passive (« were made », « were shared ») ?",
+              "options": [
+                "Parce qu'elle ignore vraiment quelle équipe gérait le lancement",
+                "Pour admettre un raté sans désigner de coupable",
+                "Parce que l'anglais corporate interdit d'utiliser « we »"
+              ],
+              "answer_index": 1,
+              "explanation": "La voix passive sans complément d'agent sert classiquement en communication de crise à diluer la responsabilité."
+            },
+            {
+              "prompt": "Quelle reformulation à la voix active changerait complètement l'impact politique ?",
+              "options": [
+                "« We made mistakes and shared the wrong numbers. »",
+                "« Mistakes have been happening all week. »",
+                "« Numbers are usually shared after the rollout. »"
+              ],
+              "answer_index": 0,
+              "explanation": "Réintroduire le sujet « we » force à assumer directement la faute."
+            }
+          ]
+        },
+        {
+          "id": "d2-would-you-mind-cold",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Conflit",
+          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "media_type": "Série",
+          "character": "Julian, associé fondateur",
+          "grammar_notion": "« Would you mind + -ing » en registre glacé",
+          "highlighted_phrase": "Would you mind stepping out",
+          "context": "En pleine réunion tendue, un collaborateur coupe la parole à son patron. Julian se tourne lentement vers lui.",
+          "quote": "Would you mind stepping out for a minute? I need a word with Daniel alone.",
+          "literal_meaning": "Cela te dérangerait-il de sortir une minute ? J'ai besoin de parler seul à Daniel.",
+          "real_subtext": "Sors de cette pièce tout de suite, tu n'as plus ta place dans cette discussion.",
+          "rule_explanation": "« Would you mind + V-ing » est grammaticalement une question ultra-polie. Mais dans un rapport de force tendu, l'excès de politesse rend l'exclusion encore plus froide et définitive.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Malgré la formule très polie, quel est le vrai rapport de force ici ?",
+              "options": [
+                "Julian demande une faveur que le collaborateur peut refuser",
+                "C'est un congédiement poli mais non négociable",
+                "Julian veut simplement prendre un café avec Daniel"
+              ],
+              "answer_index": 1,
+              "explanation": "En anglais, plus la formule de politesse est élaborée en contexte tendu, plus la distance et l'autorité sont marquées."
+            }
+          ]
+        },
+        {
+          "id": "d2-if-you-say-so",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Sarcasme",
+          "media_title": "Nuit Blanche (polar)",
+          "media_type": "Film",
+          "character": "Inspectrice Vance",
+          "grammar_notion": "Ellipse sceptique (« If you say so ») + « happen to » ironique",
+          "highlighted_phrase": "If you say so",
+          "context": "En salle d'interrogatoire, le suspect jure qu'il n'est jamais passé devant l'entrepôt cette nuit-là.",
+          "quote": "If you say so. Funny how the security camera happened to fail at the exact same minute.",
+          "literal_meaning": "Si tu le dis. C'est drôle comme la caméra de sécurité s'est trouvée tomber en panne à la même minute.",
+          "real_subtext": "Je ne crois pas un mot de ton alibi et je sais que tu es impliqué dans la panne.",
+          "rule_explanation": "« If you say so » clôt un désaccord en signalant qu'on ne croit pas l'autre. Ensuite, « happen to + verbe » feint le hasard pour pointer une coïncidence impossible.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que signifie réellement « If you say so » dans la bouche de l'inspectrice ?",
+              "options": [
+                "Elle valide l'alibi du suspect faute de preuves",
+                "Elle n'y croit pas une seconde et rejette ironiquement sa version",
+                "Elle lui demande de répéter sa déposition pour le procès-verbal"
+              ],
+              "answer_index": 1,
+              "explanation": "« If you say so » n'est presque jamais un vrai accord : il marque le scepticisme ou le refus de débattre."
+            },
+            {
+              "prompt": "Quel rôle joue « happened to fail » dans la deuxième phrase ?",
+              "options": [
+                "Il souligne avec sarcasme une coïncidence beaucoup trop commode",
+                "Il confirme que la panne est purement accidentelle",
+                "Il indique que la caméra tombe en panne chaque soir"
+              ],
+              "answer_index": 0,
+              "explanation": "« Happen to » exprime normalement le hasard ; utilisé après « Funny how », il accuse de préméditation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Négociation, Pouvoir & Sous-entendus",
+      "lessons": [
+        {
+          "id": "d3-present-perfect-yet",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Bureau",
+          "media_title": "Open Space (satire de bureau)",
+          "media_type": "Série",
+          "character": "Nadia, directrice commerciale",
+          "grammar_notion": "Present perfect + « yet » (pression douce sur un retard)",
+          "highlighted_phrase": "Have you had a chance",
+          "context": "Vendredi après-midi, Nadia croise un collègue à la machine à café au sujet d'un contrat bloqué depuis trois jours.",
+          "quote": "Have you had a chance to look at the contract yet? Legal has been waiting since Tuesday.",
+          "literal_meaning": "As-tu déjà eu l'occasion de regarder le contrat ? Le juridique attend depuis mardi.",
+          "real_subtext": "Tu es en retard et tu bloques tout le monde : occupe-toi de ce contrat aujourd'hui.",
+          "rule_explanation": "Le present perfect avec « yet » relie une action non faite au présent. La formule « Have you had a chance to... » offre une porte de sortie polie tout en rappelant l'urgence.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Pourquoi Nadia utilise-t-elle « Have you had a chance... yet? » ?",
+              "options": [
+                "Pour relancer poliment un retard qui bloque le travail en cours",
+                "Pour savoir si le contrat avait été signé l'année précédente",
+                "Pour proposer de confier le dossier à quelqu'un d'autre"
+              ],
+              "answer_index": 0,
+              "explanation": "C'est la formule standard de relance pro : polie sur la forme, ferme sur le rappel du délai (« since Tuesday »)."
+            }
+          ]
+        },
+        {
+          "id": "d3-used-to-contrast",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Conflit",
+          "media_title": "Ligne Rouge (thriller politique)",
+          "media_type": "Film",
+          "character": "Marcus",
+          "grammar_notion": "« Used to » pour marquer une rupture de confiance",
+          "highlighted_phrase": "used to tell",
+          "context": "Marcus confronte son ancien associé qui lui répond désormais par des phrases vagues et préparées.",
+          "quote": "You used to tell me the truth before the lawyers got involved.",
+          "literal_meaning": "Tu avais l'habitude de me dire la vérité avant que les avocats ne s'en mêlent.",
+          "real_subtext": "Aujourd'hui tu me mens, et notre relation de confiance est cassée.",
+          "rule_explanation": "« Used to + base verbale » décrit un état ou une habitude passée qui n'existe plus aujourd'hui. Son poids émotionnel vient de ce contraste implicite avec le présent.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Qu'est-ce que « used to tell » implique obligatoirement sur le présent ?",
+              "options": [
+                "Qu'il lui dit encore la vérité la plupart du temps",
+                "Que c'est terminé : il ne lui dit plus la vérité aujourd'hui",
+                "Qu'il ne parlait autrefois qu'en présence de ses avocats"
+              ],
+              "answer_index": 1,
+              "explanation": "« Used to » marque toujours une rupture nette entre un avant et un maintenant."
+            }
+          ]
+        },
+        {
+          "id": "d3-second-conditional-warning",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Négociation",
+          "media_title": "Quartier Nord (drame policier)",
+          "media_type": "Série",
+          "character": "Arthur",
+          "grammar_notion": "Conditionnel 2 (« If I were you, I wouldn't ») en mise en garde",
+          "highlighted_phrase": "If I were you, I wouldn't",
+          "context": "Avant une négociation délicate, Arthur retient son collègue par le bras dans le couloir en baissant la voix.",
+          "quote": "If I were you, I wouldn't walk into that meeting without a backup plan.",
+          "literal_meaning": "Si j'étais toi, je n'entrerais pas dans cette réunion sans plan de secours.",
+          "real_subtext": "On est en train de te tendre un piège : prépare une sortie avant d'ouvrir cette porte.",
+          "rule_explanation": "Le conditionnel 2 avec « were » (plus formel et appuyé que « was ») suivi de « wouldn't » dépasse souvent le simple conseil amical pour devenir un avertissement pressant.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quelle est la nuance exacte de cette phrase dans ce contexte ?",
+              "options": [
+                "Une réflexion purement théorique sans enjeu immédiat",
+                "Une mise en garde sérieuse face à un risque imminent en réunion",
+                "Un regret sur une négociation déjà perdue"
+              ],
+              "answer_index": 1,
+              "explanation": "Prononcé à voix basse juste avant d'entrer, « If I were you, I wouldn't » signale un danger concret."
+            }
+          ]
+        },
+        {
+          "id": "d3-litotes-not-ideal",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Bureau",
+          "media_title": "Le Conseil (drame corporate)",
+          "media_type": "Série",
+          "character": "Eleanor, PDG",
+          "grammar_notion": "Litote corporate (« not exactly ideal »)",
+          "highlighted_phrase": "not exactly ideal",
+          "context": "On vient d'annoncer à la PDG la perte du plus gros client de l'entreprise juste avant le passage des auditeurs.",
+          "quote": "Losing our largest account two weeks before the audit is not exactly ideal.",
+          "literal_meaning": "Perdre notre plus gros compte deux semaines avant l'audit n'est pas exactement idéal.",
+          "real_subtext": "C'est une catastrophe absolue et quelqu'un va devoir rendre des comptes.",
+          "rule_explanation": "L'understatement (litote) consiste à dire beaucoup moins que la réalité (« not exactly ideal » pour un désastre). En anglais britannique ou corporate, ce calme glacial amplifie la gravité.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Comment un anglophone comprend-il « not exactly ideal » prononcé froidement par une PDG ?",
+              "options": [
+                "C'est un petit contretemps facile à compenser",
+                "C'est une crise majeure, formulée avec une froideur glaçante",
+                "Elle préfère attendre la fin de l'audit avant de juger"
+              ],
+              "answer_index": 1,
+              "explanation": "L'adverbe « exactly » renforce l'ironie froide de la litote : plus le ton est calme, plus la situation est grave."
+            }
+          ]
+        },
+        {
+          "id": "d3-inversion-had-i-known",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Négociation",
+          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "media_type": "Série",
+          "character": "Elena, associée",
+          "grammar_notion": "Inversion conditionnelle formelle (« Had I known »)",
+          "highlighted_phrase": "Had I known",
+          "context": "Elena découvre que son partenaire a discuté en secret d'une fusion avec un cabinet concurrent.",
+          "quote": "Had I known you were negotiating behind my back, we wouldn't be having this conversation.",
+          "literal_meaning": "Si j'avais su que tu négociais dans mon dos, nous ne serions pas en train d'avoir cette conversation.",
+          "real_subtext": "Si je l'avais appris plus tôt, je t'aurais déjà viré sans même te laisser t'expliquer.",
+          "rule_explanation": "Supprimer « if » et inverser l'auxiliaire (« Had I known » au lieu de « If I had known ») élève immédiatement le registre. C'est une tournure de pouvoir, froide et tranchante.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quel effet produit « Had I known » par rapport à « If I had known » ?",
+              "options": [
+                "Il rend la remarque plus hésitante et conciliante",
+                "Il élève le registre pour rendre l'ultimatum plus solennel et tranchant",
+                "Il transforme la phrase en question ouverte"
+              ],
+              "answer_index": 1,
+              "explanation": "L'inversion conditionnelle (conditionnel mixte 3 → 2 ici) donne un poids dramatique et autoritaire à la réplique."
+            },
+            {
+              "prompt": "Que sous-entend « we wouldn't be having this conversation » ?",
+              "options": [
+                "Je t'aurais déjà écarté sans même t'accorder le droit de te défendre",
+                "Nous aurions déjà signé la fusion ensemble",
+                "Je préfère reporter ce sujet à la semaine prochaine"
+              ],
+              "answer_index": 0,
+              "explanation": "La menace implicite est que la simple existence de cette discussion est déjà une faveur accordée."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Phrasal verbs piégeux & Quotidien",
+      "lessons": [
+        {
+          "id": "d4-look-forward-to",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Bureau",
+          "media_title": "Open Space (satire de bureau)",
+          "media_type": "Série",
+          "character": "Claire, directrice",
+          "grammar_notion": "« Look forward to + V-ing » en registre ironique",
+          "highlighted_phrase": "looking forward to hearing",
+          "context": "Un commercial vient de perdre un devis majeur après avoir ignoré la procédure interne. Claire le croise dans le couloir.",
+          "quote": "I'm really looking forward to hearing your explanation for this.",
+          "literal_meaning": "J'ai vraiment hâte d'entendre ton explication pour ça.",
+          "real_subtext": "Prépare-toi bien, ton excuse a intérêt à être en béton parce que tu vas te faire recadrer.",
+          "rule_explanation": "Dans « look forward to », le « to » est une préposition, donc on met toujours « V-ing » derrière (« hearing », jamais « hear »). Hors formule de mail polie, elle sert souvent à annoncer une confrontation avec un faux enthousiasme.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Pourquoi Claire dit-elle « looking forward to hearing » alors qu'elle est furieuse ?",
+              "options": [
+                "Pour signifier avec ironie qu'elle attend des comptes sévères",
+                "Parce qu'elle est sincèrement curieuse d'apprendre une nouvelle méthode",
+                "Pour reporter la discussion à la semaine suivante"
+              ],
+              "answer_index": 0,
+              "explanation": "L'enthousiasme de façade (« really looking forward to ») contraste avec le contexte tendu et annonce un recadrage."
+            }
+          ]
+        },
+        {
+          "id": "d4-put-up-with",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Conflit",
+          "media_title": "Coloc & Co (sitcom)",
+          "media_type": "Série",
+          "character": "Maya",
+          "grammar_notion": "Phrasal verb « put up with » + Present perfect",
+          "highlighted_phrase": "put up with",
+          "context": "Pour la cinquième fois, Léo oublie de payer sa part des factures et improvise une excuse bancale.",
+          "quote": "I've put up with your excuses all semester, Leo, and I'm done.",
+          "literal_meaning": "J'ai supporté tes excuses tout le semestre, Léo, et j'en ai fini.",
+          "real_subtext": "Ma patience est épuisée : c'est la dernière fois, tu paies ou tu pars.",
+          "rule_explanation": "« Put up with » signifie tolérer quelque chose de pénible sans rien dire. Combiné au present perfect (« I've put up with... all semester »), il montre une accumulation qui déborde aujourd'hui.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quel est le sens exact de « put up with » dans cette réplique ?",
+              "options": [
+                "Aider quelqu'un à trouver des excuses",
+                "Supporter et endurer quelque chose d'agacant",
+                "Mettre un problème de côté pour plus tard"
+              ],
+              "answer_index": 1,
+              "explanation": "« Put up with » exprime la tolérance contrainte face à un comportement ou une situation pénible."
+            }
+          ]
+        },
+        {
+          "id": "d4-play-it-down",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Quotidien",
+          "media_title": "Le Conseil (drame corporate)",
+          "media_type": "Série",
+          "character": "Thomas, analyste",
+          "grammar_notion": "Phrasal verbs « play down » et « see through »",
+          "highlighted_phrase": "play it down",
+          "context": "À la sortie d'une réunion tendue, Thomas résume à sa collègue la tentative ratée du directeur pour minimiser la chute des ventes.",
+          "quote": "He tried to play it down, but everyone at the table saw right through him.",
+          "literal_meaning": "Il a essayé de minimiser la chose, mais tout le monde à table a vu clair dans son jeu.",
+          "real_subtext": "Il a voulu cacher la gravité du chiffre, mais personne n'a été dupe une seule seconde.",
+          "rule_explanation": "« Play something down » veut dire minimiser volontairement un problème. « See right through someone » signifie percer à jour un mensonge ou une mise en scène.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que faisait le directeur en essayant de « play it down » ?",
+              "options": [
+                "Il cherchait à faire passer un problème sérieux pour un détail",
+                "Il présentait les chiffres de manière trop dramatique",
+                "Il refusait de parler pendant toute la réunion"
+              ],
+              "answer_index": 0,
+              "explanation": "« Play down » décrit une tactique de communication qui consiste à réduire artificiellement l'importance d'un fait."
+            },
+            {
+              "prompt": "Comment la salle a-t-elle réagi (« saw right through him ») ?",
+              "options": [
+                "Elle a été convaincue par sa transparence",
+                "Elle l'a ignoré sans écouter sa présentation",
+                "Elle a immédiatement compris qu'il cachait la réalité"
+              ],
+              "answer_index": 2,
+              "explanation": "« See right through someone » signifie démasquer instantanément une façade ou une manipulation."
+            }
+          ]
+        },
+        {
+          "id": "d4-get-away-with",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Négociation",
+          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "media_type": "Série",
+          "character": "Sofia, consultante",
+          "grammar_notion": "« Get away with + V-ing » (impunité)",
+          "highlighted_phrase": "get away with cutting",
+          "context": "Juste avant la présentation client, Sofia ouvre les slides et découvre que son collègue a retiré son nom de la page de garde.",
+          "quote": "You actually thought you could get away with cutting my name off the pitch deck?",
+          "literal_meaning": "Tu as vraiment cru que tu pourrais t'en tirer en retirant mon nom de la présentation ?",
+          "real_subtext": "Tu as essayé de me voler le crédit de mon travail en pensant que je ne dirais rien — raté.",
+          "rule_explanation": "« Get away with + V-ing » signifie faire quelque chose de répréhensible sans subir de conséquences. L'adverbe « actually » accentue l'incrédulité devant le culot de l'autre.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quelle nuance ajoute « get away with » par rapport à un simple « cut my name off » ?",
+              "options": [
+                "Il insiste sur l'idée de commettre un coup bas en espérant rester impuni",
+                "Il suggère que le collègue a supprimé le nom par erreur technique",
+                "Il indique que le collègue quitte le projet avant la présentation"
+              ],
+              "answer_index": 0,
+              "explanation": "« Get away with » porte toujours l'idée d'une faute volontaire qu'on espérait faire passer sans sanction."
+            }
+          ]
+        },
+        {
+          "id": "d4-take-it-upon-oneself",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Sarcasme",
+          "media_title": "Ligne Rouge (thriller politique)",
+          "media_type": "Film",
+          "character": "Sénateur Blake",
+          "grammar_notion": "« How + adjectif + of you » + « take it upon oneself » (sarcasme poli)",
+          "highlighted_phrase": "take it upon yourself",
+          "context": "Dix minutes avant un discours télévisé, le sénateur découvre que son conseiller a réécrit sa conclusion sans son accord.",
+          "quote": "How thoughtful of you to take it upon yourself to rewrite my speech without asking.",
+          "literal_meaning": "Comme c'est attentionné de ta part d'avoir pris sur toi de réécrire mon discours sans demander.",
+          "real_subtext": "De quel droit touches-tu à mon texte dans mon dos ? Tu viens de franchir une ligne rouge.",
+          "rule_explanation": "« Take it upon oneself to... » désigne une initiative prise sans mandat. Precedée d'un compliment exagéré (« How thoughtful of you »), la tournure devient un reproche glacial sur un abus d'autorité.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quel est le ton réel de « How thoughtful of you to take it upon yourself » ?",
+              "options": [
+                "Une vraie gratitude pour une initiative qui fait gagner du temps",
+                "Un sarcasme glacial qui dénonce un dépassement de périmètre",
+                "Une demande polie pour relire ensemble la nouvelle version"
+              ],
+              "answer_index": 1,
+              "explanation": "Associer un compliment (« thoughtful ») à « without asking » crée un sarcasme net : le sénateur lui reproche son ingérence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "Modaux, Doutes & Pression implicite",
+      "lessons": [
+        {
+          "id": "d5-must-be-deduction",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Quotidien",
+          "media_title": "Urgences Nord (drame médical)",
+          "media_type": "Série",
+          "character": "Samira",
+          "grammar_notion": "Modal « must » de déduction logique (pas d'obligation)",
+          "highlighted_phrase": "must be",
+          "context": "À une heure du matin, le téléphone de son collègue vibre sans arrêt avec le nom de la cheffe de service.",
+          "quote": "Your boss called you three times after midnight? Something must be seriously wrong.",
+          "literal_meaning": "Ta cheffe t'a appelé trois fois après minuit ? Quelque chose doit être gravement anormal.",
+          "real_subtext": "Il y a forcément une grosse crise au travail, ne tarde pas à rappeler.",
+          "rule_explanation": "À l'école, on associe surtout « must » à l'obligation (« il faut »). Devant « be » ou un état, il exprime une quasi-certitude déduite d'indices (« ça doit forcément être... »).",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Qu'exprime « must be » dans cette phrase ?",
+              "options": [
+                "Une obligation morale d'être sérieux",
+                "Une déduction quasi certaine à partir d'un indice concret",
+                "Un conseil pour éviter de répondre après minuit"
+              ],
+              "answer_index": 1,
+              "explanation": "Ici « must » traduit la certitude logique : trois appels à minuit impliquent forcément un problème grave."
+            }
+          ]
+        },
+        {
+          "id": "d5-cant-have-disbelief",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Conflit",
+          "media_title": "Open Space (satire de bureau)",
+          "media_type": "Série",
+          "character": "Lucas",
+          "grammar_notion": "« Can't have + participe passé » (impossibilité / stupeur)",
+          "highlighted_phrase": "can't have forgotten",
+          "context": "En coulisses d'une conférence diffusée en direct, un collègue annonce à Lucas que la directrice vient d'écorcher le nom du client principal.",
+          "quote": "Wait—she can't have forgotten the client's name during the live keynote.",
+          "literal_meaning": "Attends — elle ne peut pas avoir oublié le nom du client pendant la conférence en direct.",
+          "real_subtext": "Dis-moi que ce n'est pas vrai, c'est une gaffe monumentale.",
+          "rule_explanation": "Pour nier une hypothèse passée avec certitude, on n'utilise pas « mustn't have » mais « can't have + participe passé » (« ce n'est pas possible qu'elle ait... »).",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que traduit « she can't have forgotten » ?",
+              "options": [
+                "L'interdiction d'oublier le nom lors de la prochaine répétition",
+                "La stupeur devant un fait passé jugé presque impossible",
+                "La certitude qu'elle a volontairement omis le nom du client"
+              ],
+              "answer_index": 1,
+              "explanation": "« Can't have + V-ed » sert à exprimer l'incrédulité ou l'impossibilité logique face à un événement passé."
+            }
+          ]
+        },
+        {
+          "id": "d5-supposed-to-reproach",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Bureau",
+          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "media_type": "Série",
+          "character": "Julian, associé",
+          "grammar_notion": "Question interro-négative + « be supposed to » (rappel sec)",
+          "highlighted_phrase": "supposed to be",
+          "context": "Mardi matin, un analyste entre dans le bureau de Julian les mains vides. Julian ne lève même pas les yeux de son écran.",
+          "quote": "Wasn't this report supposed to be on my desk yesterday at five?",
+          "literal_meaning": "Ce rapport n'était-il pas censé être sur mon bureau hier à cinq heures ?",
+          "real_subtext": "Tu as raté la deadline d'hier et je sais parfaitement que tu es en retard.",
+          "rule_explanation": "Poser une question interro-négative (« Wasn't... supposed to... ») alors qu'on connaît déjà la réponse sert à mettre l'autre face à son engagement non tenu, sans même avoir à crier.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Pourquoi Julian formule-t-il son reproche sous forme de question (« Wasn't... ») ?",
+              "options": [
+                "Parce qu'il a un vrai trou de mémoire sur la date limite",
+                "Pour forcer l'analyste à reconnaître lui-même son retard",
+                "Pour vérifier si le rapport a été posé sur un autre bureau"
+              ],
+              "answer_index": 1,
+              "explanation": "L'interro-négative avec « supposed to » est une question rhétorique qui met la pression sur la personne en faute."
+            }
+          ]
+        },
+        {
+          "id": "d5-neednt-have-wasted",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Sarcasme",
+          "media_title": "Le Conseil (drame corporate)",
+          "media_type": "Série",
+          "character": "Victor, directeur financier",
+          "grammar_notion": "« Needn't have + participe passé » (effort devenu inutile)",
+          "highlighted_phrase": "needn't have stayed up",
+          "context": "Après une nuit blanche sur un dossier, un chef de produit arrive épuisé avec son classeur. Victor lui jette un coup d'œil distrait.",
+          "quote": "You needn't have stayed up all night—we scrapped that entire campaign an hour ago.",
+          "literal_meaning": "Tu n'aurais pas eu besoin de rester debout toute la nuit — on a annulé toute cette campagne il y a une heure.",
+          "real_subtext": "Tu as travaillé pour rien et personne n'a jugé utile de te prévenir à temps.",
+          "rule_explanation": "« Needn't have + participe passé » indique qu'une action a bien été faite, mais qu'elle s'est révélée inutile (contrairement à « didn't need to », qui ne dit pas si l'action a eu lieu).",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Qu'apprend-on avec certitude grâce à « needn't have stayed up » ?",
+              "options": [
+                "Le chef de produit a bien fait nuit blanche, mais pour rien",
+                "Le chef de produit est rentré dormir tôt hier soir",
+                "Victor lui conseille de dormir avant la prochaine campagne"
+              ],
+              "answer_index": 0,
+              "explanation": "« Needn't have + V-ed » implique toujours que l'effort a réellement eu lieu et qu'il était superflu."
+            }
+          ]
+        },
+        {
+          "id": "d5-might-as-well-resignation",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Négociation",
+          "media_title": "Ligne Rouge (thriller politique)",
+          "media_type": "Film",
+          "character": "Hannah",
+          "grammar_notion": "« Might as well » + exagération résignée",
+          "highlighted_phrase": "might as well",
+          "context": "Face aux concessions excessives que son équipe s'apprête à accepter dans un accord, Hannah referme son dossier d'un coup sec.",
+          "quote": "At this point, we might as well hand them the keys to the building and call it a day.",
+          "literal_meaning": "À ce stade, autant leur remettre les clés de l'immeuble et rentrer chez nous.",
+          "real_subtext": "Vos concessions sont ridicules : si on cède encore là-dessus, on a déjà perdu toute la négociation.",
+          "rule_explanation": "« Might as well » signifie « tant qu'à faire, autant... ». Utilisé avec une proposition absurde (« hand them the keys »), il ne propose rien de réel : il dénonce par l'absurde une capitulation.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que cherche à obtenir Hannah avec cette réplique ?",
+              "options": [
+                "Elle propose de signer rapidement pour finir la journée plus tôt",
+                "Elle choque son équipe pour stopper une série de concessions absurdes",
+                "Elle suggère de céder les locaux en échange d'un meilleur prix"
+              ],
+              "answer_index": 1,
+              "explanation": "L'hyperbole introduite par « might as well » sert à réveiller l'équipe en poussant leur logique jusqu'à l'absurde."
+            },
+            {
+              "prompt": "Que signifie l'expression « call it a day » à la fin de la phrase ?",
+              "options": [
+                "Fixer un nouveau rendez-vous le lendemain",
+                "Arrêter là et clore l'affaire pour de bon",
+                "Appeler la direction pour arbitrer"
+              ],
+              "answer_index": 1,
+              "explanation": "« Call it a day » signifie décider d'arrêter une activité ou une journée de travail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "Hypothèses, Regrets & Rapports de force",
+      "lessons": [
+        {
+          "id": "d6-would-rather-boundary",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Quotidien",
+          "media_title": "Coloc & Co (sitcom)",
+          "media_type": "Série",
+          "character": "Nora",
+          "grammar_notion": "« Would rather + base verbale » (refus net sans s'excuser)",
+          "highlighted_phrase": "I'd rather stay",
+          "context": "Un collègue insiste pour que Nora vienne à un dîner professionnel de plus après une semaine de soixante heures.",
+          "quote": "Thanks, but I'd rather stay in tonight than sit through another two-hour networking dinner.",
+          "literal_meaning": "Merci, mais je préférerais rester chez moi ce soir plutôt que de subir un autre dîner networking de deux heures.",
+          "real_subtext": "C'est non, j'ai besoin de souffler et ce genre de soirée m'ennuie profondément.",
+          "rule_explanation": "« Would rather » est suivi directement de la base verbale sans « to » (« I'd rather stay », pas « to stay »). Combiné à « sit through » (subir jusqu'au bout), il pose une limite claire.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quel indice montre que Nora trouve ces dîners vraiment pénibles ?",
+              "options": [
+                "L'expression « sit through », qui implique d'endurer quelque chose de long",
+                "Le mot « tonight », qui indique qu'elle viendra demain",
+                "Le « Thanks » initial, qui montre qu'elle hésite encore"
+              ],
+              "answer_index": 0,
+              "explanation": "« Sit through » s'emploie pour un film, une réunion ou un dîner qu'on subit par politesse sans plaisir."
+            }
+          ]
+        },
+        {
+          "id": "d6-had-better-warning",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Conflit",
+          "media_title": "Plateau 4 (drame cinéma)",
+          "media_type": "Série",
+          "character": "Réalisateur",
+          "grammar_notion": "« Had better » (avertissement urgent, pas un simple conseil)",
+          "highlighted_phrase": "You'd better have",
+          "context": "Toute l'équipe de tournage attend sous la pluie depuis l'aube. L'acteur principal arrive enfin avec un café à la main.",
+          "quote": "You'd better have a very good reason for showing up two hours into the shoot.",
+          "literal_meaning": "Tu ferais mieux d'avoir une très bonne raison d'arriver deux heures après le début du tournage.",
+          "real_subtext": "Si tu n'as pas une urgence réelle à m'annoncer, ça va très mal se passer.",
+          "rule_explanation": "Beaucoup traduisent « had better » par « tu devrais » (comme « should »). En réalité, « you'd better + base verbale » contient presque toujours une menace implicite si la condition n'est pas remplie.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quelle est la différence entre « You should have a good reason » et « You'd better have a good reason » ?",
+              "options": [
+                "« You'd better » est plus poli et plus détendu",
+                "« You'd better » porte une menace ou une conséquence immédiate",
+                "« You'd better » renvoie à un événement qui s'est passé hier"
+              ],
+              "answer_index": 1,
+              "explanation": "Malgré la forme « had », « had better » concerne le présent/futur et annonce des conséquences négatives en cas d'échec."
+            }
+          ]
+        },
+        {
+          "id": "d6-wish-past-regret",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Bureau",
+          "media_title": "Le Conseil (drame corporate)",
+          "media_type": "Série",
+          "character": "Eleanor, PDG",
+          "grammar_notion": "« Wish + past perfect » (regret accusateur)",
+          "highlighted_phrase": "wish you'd told",
+          "context": "Juste après qu'Eleanor a annoncé une date de livraison ferme au conseil, son adjoint avoue que le fournisseur s'est désisté la veille.",
+          "quote": "I wish you'd told me the vendor pulled out before I promised the date to the CEO.",
+          "literal_meaning": "J'aurais aimé que tu me dises que le fournisseur s'était retiré avant que je promette la date au PDG.",
+          "real_subtext": "Tu m'as laissée aller au casse-pipe devant la direction alors que tu savais tout.",
+          "rule_explanation": "« I wish + past perfect » (« wish you had told ») exprime un regret sur un fait passé irréversible. Adressé à quelqu'un (« you »), ce n'est plus un simple regret : c'est un reproche amer.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "À quoi renvoie « 'd » dans « I wish you'd told me » ?",
+              "options": [
+                "À « would », pour demander une promesse pour l'avenir",
+                "À « had », pour former le past perfect d'un regret passé",
+                "À « did », pour insister sur une action présente"
+              ],
+              "answer_index": 1,
+              "explanation": "Devant un participe passé (« told »), la contraction « 'd » est toujours « had » (past perfect)."
+            }
+          ]
+        },
+        {
+          "id": "d6-about-time-impatience",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Négociation",
+          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "media_type": "Série",
+          "character": "Elena",
+          "grammar_notion": "« It's about time + prétérit » (impatience et rupture)",
+          "highlighted_phrase": "It's about time we stopped",
+          "context": "Après des mois de tensions masquées entre deux associés, Elena décide de mettre fin aux faux-semblants.",
+          "quote": "It's about time we stopped pretending this partnership works for both sides.",
+          "literal_meaning": "Il serait temps qu'on arrête de faire semblant que ce partenariat fonctionne pour les deux camps.",
+          "real_subtext": "Cette situation déséquilibrée a déjà trop duré : on met cartes sur table ou on se sépare.",
+          "rule_explanation": "Après « It's time / It's about time / It's high time », l'anglais utilise le prétérit (« stopped ») pour parler d'une action présente qui aurait déjà dû avoir lieu. « About time » ajoute une forte impatience.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Pourquoi le verbe « stopped » est-il au passé alors qu'Elena parle de maintenant ?",
+              "options": [
+                "Parce qu'ils ont déjà rompu leur partenariat le mois dernier",
+                "Parce que « It's about time » impose le prétérit pour marquer qu'il est déjà trop tard",
+                "Parce qu'elle raconte une ancienne négociation"
+              ],
+              "answer_index": 1,
+              "explanation": "C'est un prétérit modal (irréel du présent) : il signale que le changement aurait dû se faire depuis longtemps."
+            }
+          ]
+        },
+        {
+          "id": "d6-were-it-not-for",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Conflit",
+          "media_title": "Quartier Nord (drame policier)",
+          "media_type": "Série",
+          "character": "Commissaire Grant",
+          "grammar_notion": "Inversion conditionnelle « Were it not for » (rappel brutal de rapport de force)",
+          "highlighted_phrase": "Were it not for",
+          "context": "Un jeune officier protégé par sa famille hausse le ton devant son supérieur. Grant se penche par-dessus son bureau.",
+          "quote": "Were it not for your uncle sitting on the committee, your contract would have ended in June.",
+          "literal_meaning": "N'eût été la présence de ton oncle au comité, ton contrat se serait terminé en juin.",
+          "real_subtext": "Ne fais pas le fier : tu ne dois ta place qu'au piston, pas à tes compétences.",
+          "rule_explanation": "« Were it not for + nom » est l'équivalent formel et tranchant de « If it weren't for ». Associé ici à un conditionnel passé (« would have ended »), il humilie l'interlocuteur avec un calme implacable.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quel est le message principal que Grant envoie au jeune officier ?",
+              "options": [
+                "Son oncle l'a aidé à obtenir une promotion en juin",
+                "Il n'est encore en poste que grâce à l'influence politique de son oncle",
+                "Le comité va renouveler son contrat l'été prochain"
+              ],
+              "answer_index": 1,
+              "explanation": "« Were it not for X » isole l'unique raison qui empêche une conséquence (ici, le renvoi) de se produire."
+            },
+            {
+              "prompt": "Quel effet produit l'inversion « Were it not for » par rapport à « Without » ?",
+              "options": [
+                "Elle rend le ton beaucoup plus sec, solennel et implacable",
+                "Elle adoucit le reproche pour ménager la famille",
+                "Elle introduit un doute sur le rôle réel de l'oncle"
+              ],
+              "answer_index": 0,
+              "explanation": "L'inversion conditionnelle élève le registre et accentue la distance hiérarchique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Litotes, Ellipses & Sous-entendus fins",
+      "lessons": [
+        {
+          "id": "d7-not-bad-understatement",
+          "cefr_level": "A2",
+          "level_label": "Signal",
+          "theme": "Quotidien",
+          "media_title": "Plateau 4 (drame cinéma)",
+          "media_type": "Série",
+          "character": "Alex, producteur",
+          "grammar_notion": "Litote positive (« Not bad at all » = très bon)",
+          "highlighted_phrase": "Not bad at all",
+          "context": "Un scénariste stressé attend le verdict d'Alex après avoir présenté son projet en dix minutes. Alex sourit enfin.",
+          "quote": "Not bad at all—honestly, that's the best pitch I've heard all year.",
+          "literal_meaning": "Pas mal du tout — honnêtement, c'est le meilleur pitch que j'aie entendu de toute l'année.",
+          "real_subtext": "C'est excellent, tu m'as vraiment impressionné.",
+          "rule_explanation": "En anglais (surtout britannique), la négation d'un adjectif négatif (« not bad at all ») sert souvent à exprimer un vrai compliment sans surjouer l'enthousiasme.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Comment interpréter « Not bad at all » suivi de la seconde partie de la phrase ?",
+              "options": [
+                "Un compliment mitigé qui cache une déception",
+                "Un vrai enthousiasme exprimé avec une retenue typiquement anglophone",
+                "Une politesse avant de refuser le projet"
+              ],
+              "answer_index": 1,
+              "explanation": "« Not bad at all » fonctionne ici comme une litote : dire moins pour signifier beaucoup plus."
+            }
+          ]
+        },
+        {
+          "id": "d7-no-wonder-clarity",
+          "cefr_level": "B1",
+          "level_label": "Mécanique",
+          "theme": "Bureau",
+          "media_title": "Open Space (satire de bureau)",
+          "media_type": "Série",
+          "character": "Nadia",
+          "grammar_notion": "« No wonder » (évidence rétrospective)",
+          "highlighted_phrase": "No wonder",
+          "context": "Tout le monde se demandait pourquoi le directeur technique s'était emporté contre un client ce matin. Nadia apprend qu'il sortait d'un vol de nuit.",
+          "quote": "He only slept three hours before the flight? No wonder he snapped at the client.",
+          "literal_meaning": "Il n'a dormi que trois heures avant le vol ? Pas étonnant qu'il ait perdu son calme avec le client.",
+          "real_subtext": "Tout s'explique maintenant : vu son état de fatigue, sa réaction était prévisible.",
+          "rule_explanation": "« No wonder (+ sujet + verbe) » correspond exactement à « pas étonnant que / tu m'étonnes ». Le verbe « snap at someone » signifie répondre sèchement sous la pression.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que signifie « No wonder » dans cette réplique ?",
+              "options": [
+                "Ce n'est pas grave, le client n'a rien remarqué",
+                "Ce n'est pas surprenant vu ce qu'on vient d'apprendre",
+                "Je me demande encore pourquoi il a réagi comme ça"
+              ],
+              "answer_index": 1,
+              "explanation": "« No wonder » sert à relier immédiatement une cause qu'on vient de découvrir à un comportement qui semblait bizarre."
+            }
+          ]
+        },
+        {
+          "id": "d7-wouldnt-exactly-call",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Sarcasme",
+          "media_title": "Le Conseil (drame corporate)",
+          "media_type": "Série",
+          "character": "Marc, journaliste éco",
+          "grammar_notion": "Atténuation ironique (« wouldn't exactly call »)",
+          "highlighted_phrase": "wouldn't exactly call",
+          "context": "En interview télévisée, une dirigeante tente de qualifier un plan social massif de « léger réajustement organisationnel ».",
+          "quote": "I wouldn't exactly call losing half the team a minor restructuring.",
+          "literal_meaning": "Je n'appellerais pas exactement perdre la moitié de l'équipe une restructuration mineure.",
+          "real_subtext": "Arrêtez la langue de bois : c'est une coupe franche et tout le monde le voit.",
+          "rule_explanation": "« I wouldn't exactly call X Y » est une manière très britannique et journalistique de démonter un euphémisme sans élever la voix : l'adverbe « exactly » rend la contradiction encore plus mordante.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que fait Marc avec « I wouldn't exactly call... » ?",
+              "options": [
+                "Il nuance légèrement le terme tout en étant globalement d'accord",
+                "Il démonte ironiquement la langue de bois de la dirigeante",
+                "Il demande une définition juridique du mot « restructuring »"
+              ],
+              "answer_index": 1,
+              "explanation": "Le conditionnel « wouldn't » + « exactly » atténue la forme pour mieux exposer l'absurdité de l'euphémisme."
+            }
+          ]
+        },
+        {
+          "id": "d7-so-much-for-irony",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Conflit",
+          "media_title": "Ligne Rouge (thriller politique)",
+          "media_type": "Film",
+          "character": "Marcus",
+          "grammar_notion": "Ellipse « So much for + V-ing » (constat ironique d'un échec)",
+          "highlighted_phrase": "So much for",
+          "context": "Le comité avait juré le secret absolu sur une fusion en cours. Le lendemain matin, Marcus jette le journal sur la table.",
+          "quote": "So much for keeping this merger quiet—it's already on the front page.",
+          "literal_meaning": "Voilà pour garder cette fusion secrète — c'est déjà en une du journal.",
+          "real_subtext": "Beau résultat : quelqu'un ici a parlé et votre promesse de confidentialité ne vaut rien.",
+          "rule_explanation": "« So much for + nom / V-ing » sert à enterrer ironiquement un plan, une promesse ou un espoir qui vient de tomber à l'eau (« adieu / autant pour... »).",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quand utilise-t-on « So much for... » en anglais réel ?",
+              "options": [
+                "Pour remercier chaleureusement une équipe de sa discrétion",
+                "Pour constater avec ironie qu'un plan ou une promesse vient d'échouer",
+                "Pour annoncer qu'il reste encore beaucoup de travail à faire"
+              ],
+              "answer_index": 1,
+              "explanation": "« So much for X » marque toujours la déception ironique face à un objectif raté."
+            }
+          ]
+        },
+        {
+          "id": "d7-with-all-due-respect",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Négociation",
+          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "media_type": "Série",
+          "character": "Claire, associée",
+          "grammar_notion": "Formule bouclier « With all due respect » (annonce d'une attaque frontale)",
+          "highlighted_phrase": "With all due respect",
+          "context": "Un investisseur senior pousse le conseil à valider un rachat risqué sans attendre l'audit financier. Claire l'interrompt calmement.",
+          "quote": "With all due respect, you're asking us to sign a blank check based on a hunch.",
+          "literal_meaning": "Avec tout le respect qui vous est dû, vous nous demandez de signer un chèque en blanc sur une simple intuition.",
+          "real_subtext": "Votre proposition est irresponsable et je vais la démonter devant tout le monde, peu importe votre statut.",
+          "rule_explanation": "Dans les séries juridiques et les salles de conseil, « With all due respect » annonce presque toujours l'inverse du respect : c'est un bouclier protocolaire qui permet de contredire frontalement un supérieur.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Qu'annonce généralement « With all due respect » en début de phrase ?",
+              "options": [
+                "Un ralliement complet à l'avis du supérieur",
+                "Une objection franche ou une critique directe qui suit immédiatement",
+                "Une demande de suspension de séance"
+              ],
+              "answer_index": 1,
+              "explanation": "La formule protège la forme hiérarchique juste avant de porter un coup direct sur le fond."
+            },
+            {
+              "prompt": "Pourquoi Claire oppose-t-elle « a blank check » à « a hunch » ?",
+              "options": [
+                "Pour montrer le déséquilibre entre un risque financier illimité et une simple intuition",
+                "Pour suggérer de payer l'audit par chèque plutôt que par virement",
+                "Pour féliciter l'instinct commercial de l'investisseur"
+              ],
+              "answer_index": 0,
+              "explanation": "Le contraste lexical décrédibilise immédiatement la proposition en la réduisant à un pari aveugle."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
