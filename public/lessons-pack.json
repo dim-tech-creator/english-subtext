@@ -183,180 +183,180 @@
     },
     {
       "day": 2,
-      "title": "Conflit, Reproches & Limites",
+      "title": "Bluff, Tension & Coups bas",
       "lessons": [
         {
-          "id": "d2-tag-question-disbelief",
+          "id": "d2-cute-dismissal",
           "cefr_level": "A2",
           "level_label": "Signal",
-          "theme": "Quotidien",
-          "media_title": "Coloc & Co (sitcom)",
-          "media_type": "Série",
-          "character": "Léo",
-          "grammar_notion": "Tag question (« are you? ») pour marquer l'incrédulité",
-          "highlighted_phrase": "are you?",
-          "context": "Son ami sort de sa chambre en vieux sweat à capuche dix minutes avant de partir au mariage de sa sœur.",
-          "quote": "Wait, you're not actually going to wear that to your sister's wedding, are you?",
-          "literal_meaning": "Attends, tu ne vas quand même pas porter ça au mariage de ta sœur, si ?",
-          "real_subtext": "Dis-moi que c'est une blague et va te changer tout de suite.",
-          "rule_explanation": "Après une phrase négative (« you're not... »), la tag question positive (« are you? ») avec « actually » ne demande pas une vraie info : elle pousse l'autre à reculer devant un choix absurde.",
+          "theme": "Conflit",
+          "media_title": "Pitch Black (Thriller financier)",
+          "media_type": "Film",
+          "character": "Elena, investisseuse",
+          "grammar_notion": "« Cute » utilisé comme arme de mépris",
+          "highlighted_phrase": "That's cute",
+          "context": "En pleine négociation de rachat, un jeune fondateur pose sa valorisation gonflée sur la table. Elena jette un œil au chiffre et sourit à peine.",
+          "quote": "That's cute. Now show me the real numbers.",
+          "literal_meaning": "C'est mignon. Maintenant montre-moi les vrais chiffres.",
+          "real_subtext": "Ton chiffre est risible, arrête de me prendre pour une débutante.",
+          "rule_explanation": "En dehors d'un compliment sincère, « That's cute » adressé à un adulte en situation sérieuse sert à le rabaisser froidement, comme un « c'est mignon tout plein » bien cinglant.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "À quoi sert « are you? » à la fin de la réplique ?",
+              "prompt": "Elle sourit à peine et lâche « That's cute ». Quel signal vient-elle de t'envoyer ?",
               "options": [
-                "À vérifier une information pratique sur le code vestimentaire",
-                "À pousser l'autre à reconnaître que sa tenue est inappropriée",
-                "À demander si le mariage a bien lieu aujourd'hui"
+                "Elle trouve ton pitch original et veut creuser l'idée",
+                "Elle te ridiculise sèchement et te traite comme un amateur",
+                "Elle apprécie ton optimisme avant de négocier à la baisse"
               ],
               "answer_index": 1,
-              "explanation": "La tag question combinée à « actually » exprime la stupéfaction et attend un démenti."
+              "explanation": "En négociation ou en conflit, « cute » infantilise l'interlocuteur pour balayer son argument d'un revers de main."
             }
           ]
         },
         {
-          "id": "d2-should-have-blame",
+          "id": "d2-not-a-request",
           "cefr_level": "B1",
           "level_label": "Mécanique",
-          "theme": "Conflit",
-          "media_title": "Urgences Nord (drame médical)",
+          "theme": "Négociation",
+          "media_title": "Parking B2 (Polar)",
           "media_type": "Série",
-          "character": "Dr Patel",
-          "grammar_notion": "« Should have + participe passé » (reproche rétrospectif)",
-          "highlighted_phrase": "should have called",
-          "context": "L'état d'un patient se dégrade soudainement. Le Dr Patel découvre que les analyses étaient prêtes depuis deux heures.",
-          "quote": "You should have called me the second the lab results came back.",
-          "literal_meaning": "Tu aurais dû m'appeler à la seconde où les résultats du labo sont arrivés.",
-          "real_subtext": "Tu as attendu trop longtemps et tu viens de commettre une faute grave.",
-          "rule_explanation": "« Should have + participe passé » exprime ce qui aurait dû être fait dans le passé et ne l'a pas été. En contexte tendu, c'est un reproche direct sur un manquement.",
+          "character": "Marcus",
+          "grammar_notion": "Contraste « didn't ask » vs « I'm telling you »",
+          "highlighted_phrase": "didn't ask",
+          "context": "À 23 h dans un parking souterrain, Marcus pose la main sur la portière avant que son associé ne démarre.",
+          "quote": "I didn't ask if you were free tomorrow. I'm telling you to be there.",
+          "literal_meaning": "Je ne t'ai pas demandé si tu étais libre demain. Je te dis d'être là.",
+          "real_subtext": "Tu n'as aucun choix : annule tout le reste et pointe-toi.",
+          "rule_explanation": "Opposer « ask » (demander) à « tell » au présent continu (« I'm telling you ») recadre instantanément le rapport de force : la discussion est close, c'est un ordre.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Que sous-entend « You should have called me » ?",
+              "prompt": "Tu viens de répondre « Je vais regarder mon agenda ». Que coupe net cette réplique ?",
               "options": [
-                "L'interne a appelé le médecin, mais la ligne était occupée",
-                "L'interne n'a pas appelé au bon moment et c'est une erreur",
-                "Le Dr Patel rappelle une consigne pour la garde de demain"
+                "L'illusion que tu avais ton mot à dire sur ce rendez-vous",
+                "Un malentendu sur l'heure exacte de la réunion de demain",
+                "Son envie de te laisser préparer le dossier seul"
               ],
-              "answer_index": 1,
-              "explanation": "La forme passée « should have + V-ed » implique toujours que l'action attendue n'a pas eu lieu."
+              "answer_index": 0,
+              "explanation": "La bascule de « ask » à « telling you » supprime toute marge de négociation."
             }
           ]
         },
         {
-          "id": "d2-passive-evasion",
+          "id": "d2-bold-move-plays-out",
           "cefr_level": "B2",
           "level_label": "Nuance",
           "theme": "Bureau",
-          "media_title": "Le Conseil (drame corporate)",
+          "media_title": "Glass Floor (Drame corporate)",
           "media_type": "Série",
-          "character": "Claire, VP Opérations",
-          "grammar_notion": "Voix passive sans agent pour effacer sa responsabilité",
-          "highlighted_phrase": "Mistakes were made",
-          "context": "Après un lancement produit raté qui a déclenché la colère des clients, Claire prend la parole devant les actionnaires.",
-          "quote": "Mistakes were made during the rollout, and some numbers were shared prematurely.",
-          "literal_meaning": "Des erreurs ont été commises pendant le déploiement, et certains chiffres ont été partagés prématurément.",
-          "real_subtext": "On a raté le lancement, mais je refuse de dire « j'ai fait une erreur » ni de donner un nom.",
-          "rule_explanation": "Supprimer l'agent (« by us / by me ») dans une phrase au passif permet de reconnaître un incident comme un phénomène naturel sans désigner de responsable.",
+          "character": "Claire, directrice",
+          "grammar_notion": "« Bold move » + « play out » (menace froide)",
+          "highlighted_phrase": "plays out",
+          "context": "Claire apprend qu'un membre de son équipe l'a court-circuitée pour parler directement au PDG. Elle passe la tête dans son bureau, tout sourire.",
+          "quote": "Bold move going straight to the top. Let's see how that plays out for you.",
+          "literal_meaning": "Coup audacieux d'aller directement au sommet. Voyons comment ça se déroule pour toi.",
+          "real_subtext": "Tu viens de te faire une ennemie et je vais regarder ta chute aux premières loges.",
+          "rule_explanation": "« Play out » veut dire se dérouler jusqu'au dénouement. Suivi de « for you » avec un calme glacé, « Let's see how that plays out » est une menace voilée : la note va arriver.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Pourquoi Claire choisit-elle la voix passive (« were made », « were shared ») ?",
+              "prompt": "Elle lâche « Bold move » avec un sourire calme. Comment dois-tu lire la scène ?",
               "options": [
-                "Parce qu'elle ignore vraiment quelle équipe gérait le lancement",
-                "Pour admettre un raté sans désigner de coupable",
-                "Parce que l'anglais corporate interdit d'utiliser « we »"
+                "Elle respecte ton audace même si la méthode la surprend",
+                "Elle vient de te mettre dans son viseur et attend ton premier faux pas",
+                "Elle te prévient gentiment que le PDG déteste être dérangé"
               ],
               "answer_index": 1,
-              "explanation": "La voix passive sans complément d'agent sert classiquement en communication de crise à diluer la responsabilité."
+              "explanation": "Dans un contexte hiérarchique tendu, qualifier un contournement de « bold move » signifie que l'affront a bien été noté."
             },
             {
-              "prompt": "Quelle reformulation à la voix active changerait complètement l'impact politique ?",
+              "prompt": "Que laisse vraiment entendre « Let's see how that plays out for you » ?",
               "options": [
-                "« We made mistakes and shared the wrong numbers. »",
-                "« Mistakes have been happening all week. »",
-                "« Numbers are usually shared after the rollout. »"
+                "Une curiosité neutre sur le résultat du projet",
+                "La promesse froide que ton initiative va se retourner contre toi",
+                "L'idée qu'elle va soutenir ta démarche devant la direction"
               ],
-              "answer_index": 0,
-              "explanation": "Réintroduire le sujet « we » force à assumer directement la faute."
+              "answer_index": 1,
+              "explanation": "Le « for you » à la fin cible personnellement l'interlocuteur : ce n'est pas le projet qu'elle observe, c'est sa future sanction."
             }
           ]
         },
         {
-          "id": "d2-would-you-mind-cold",
+          "id": "d2-when-you-come-back",
           "cefr_level": "B2",
           "level_label": "Nuance",
-          "theme": "Conflit",
-          "media_title": "Cabinet & Pouvoir (drame juridique)",
+          "theme": "Négociation",
+          "media_title": "Term Sheet (Drame corporate)",
           "media_type": "Série",
-          "character": "Julian, associé fondateur",
-          "grammar_notion": "« Would you mind + -ing » en registre glacé",
-          "highlighted_phrase": "Would you mind stepping out",
-          "context": "En pleine réunion tendue, un collaborateur coupe la parole à son patron. Julian se tourne lentement vers lui.",
-          "quote": "Would you mind stepping out for a minute? I need a word with Daniel alone.",
-          "literal_meaning": "Cela te dérangerait-il de sortir une minute ? J'ai besoin de parler seul à Daniel.",
-          "real_subtext": "Sors de cette pièce tout de suite, tu n'as plus ta place dans cette discussion.",
-          "rule_explanation": "« Would you mind + V-ing » est grammaticalement une question ultra-polie. Mais dans un rapport de force tendu, l'excès de politesse rend l'exclusion encore plus froide et définitive.",
+          "character": "Nadia, fondatrice",
+          "grammar_notion": "« When » au lieu de « if » (ascendant psychologique)",
+          "highlighted_phrase": "when you come back",
+          "context": "Un acheteur bluffe en menaçant de quitter la table si le prix ne baisse pas immédiatement. Nadia referme son ordinateur sans un bruit.",
+          "quote": "You're welcome to walk, just don't expect the same price when you come back.",
+          "literal_meaning": "Libre à toi de partir, ne t'attends simplement pas au même prix quand tu reviendras.",
+          "real_subtext": "Je sais que tu bluffes et que tu n'as aucun plan B : tu reviendras, et ça te coûtera plus cher.",
+          "rule_explanation": "En anglais de négociation, remplacer « if » (hypothèse) par « when » (certitude) enlève tout levier à l'adversaire. « Walk » seul signifie quitter une négociation (« walk away »).",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Malgré la formule très polie, quel est le vrai rapport de force ici ?",
+              "prompt": "Quel détail précis dans sa phrase détruit le bluff de l'acheteur ?",
               "options": [
-                "Julian demande une faveur que le collaborateur peut refuser",
-                "C'est un congédiement poli mais non négociable",
-                "Julian veut simplement prendre un café avec Daniel"
+                "« You're welcome to walk », qui montre qu'elle refuse de négocier",
+                "« when you come back » au lieu de « if », qui traite son retour comme une certitude",
+                "« the same price », qui suggère qu'elle prépare déjà une remise"
               ],
               "answer_index": 1,
-              "explanation": "En anglais, plus la formule de politesse est élaborée en contexte tendu, plus la distance et l'autorité sont marquées."
+              "explanation": "Dire « when » plutôt que « if » présuppose qu'il va céder : c'est un renversement total du rapport de force."
             }
           ]
         },
         {
-          "id": "d2-if-you-say-so",
+          "id": "d2-who-buys-it",
           "cefr_level": "C1",
           "level_label": "Réplique",
           "theme": "Sarcasme",
-          "media_title": "Nuit Blanche (polar)",
+          "media_title": "Exit Clause (Thriller)",
           "media_type": "Film",
-          "character": "Inspectrice Vance",
-          "grammar_notion": "Ellipse sceptique (« If you say so ») + « happen to » ironique",
-          "highlighted_phrase": "If you say so",
-          "context": "En salle d'interrogatoire, le suspect jure qu'il n'est jamais passé devant l'entrepôt cette nuit-là.",
-          "quote": "If you say so. Funny how the security camera happened to fail at the exact same minute.",
-          "literal_meaning": "Si tu le dis. C'est drôle comme la caméra de sécurité s'est trouvée tomber en panne à la même minute.",
-          "real_subtext": "Je ne crois pas un mot de ton alibi et je sais que tu es impliqué dans la panne.",
-          "rule_explanation": "« If you say so » clôt un désaccord en signalant qu'on ne croit pas l'autre. Ensuite, « happen to + verbe » feint le hasard pour pointer une coïncidence impossible.",
+          "character": "Victor",
+          "grammar_notion": "« Buy it » (gober) + « Save the... » (rejet glacial)",
+          "highlighted_phrase": "who buys it",
+          "context": "Après avoir vendu son associé dans son dos, un cofondateur vient s'excuser en privé, la voix tremblante. Victor ne bouge pas d'un millimètre.",
+          "quote": "Save the apology for someone who buys it—you're only sorry you got caught.",
+          "literal_meaning": "Garde tes excuses pour quelqu'un qui les achète — tu es seulement désolé de t'être fait prendre.",
+          "real_subtext": "Arrête ton cinéma : tes remords sont bidon, si personne ne l'avait su tu aurais continué.",
+          "rule_explanation": "À l'oral, « buy something » veut souvent dire croire à un mensonge ou à une mise en scène (« I don't buy it » = je n'y crois pas une seconde). « Save the + nom » coupe court à une attitude jugée fausse.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Que signifie réellement « If you say so » dans la bouche de l'inspectrice ?",
+              "prompt": "Que signifie « someone who buys it » dans cette réplique ?",
               "options": [
-                "Elle valide l'alibi du suspect faute de preuves",
-                "Elle n'y croit pas une seconde et rejette ironiquement sa version",
-                "Elle lui demande de répéter sa déposition pour le procès-verbal"
+                "Quelqu'un qui rachètera ses parts dans l'entreprise",
+                "Quelqu'un d'assez naïf pour croire à son cinéma",
+                "Quelqu'un qui acceptera une compensation financière"
               ],
               "answer_index": 1,
-              "explanation": "« If you say so » n'est presque jamais un vrai accord : il marque le scepticisme ou le refus de débattre."
+              "explanation": "« To buy it » au sens figuré signifie gober une excuse, une histoire ou une manipulation."
             },
             {
-              "prompt": "Quel rôle joue « happened to fail » dans la deuxième phrase ?",
+              "prompt": "Quel est le coup de grâce caché dans la seconde moitié de la phrase ?",
               "options": [
-                "Il souligne avec sarcasme une coïncidence beaucoup trop commode",
-                "Il confirme que la panne est purement accidentelle",
-                "Il indique que la caméra tombe en panne chaque soir"
+                "Il l'accuse de regretter la sanction, pas la trahison elle-même",
+                "Il lui reproche d'avoir avoué trop tard devant les investisseurs",
+                "Il lui fait comprendre qu'il lui pardonnera s'il répare son erreur"
               ],
               "answer_index": 0,
-              "explanation": "« Happen to » exprime normalement le hasard ; utilisé après « Funny how », il accuse de préméditation."
+              "explanation": "« Only sorry you got caught » distingue le vrai remords de la simple panique d'être démasqué."
             }
           ]
         }
@@ -364,170 +364,180 @@
     },
     {
       "day": 3,
-      "title": "Négociation, Pouvoir & Sous-entendus",
+      "title": "Piques, Ego & Vérités qui piquent",
       "lessons": [
         {
-          "id": "d3-present-perfect-yet",
+          "id": "d3-funny-thing-is",
           "cefr_level": "A2",
           "level_label": "Signal",
-          "theme": "Bureau",
-          "media_title": "Open Space (satire de bureau)",
+          "theme": "Conflit",
+          "media_title": "Afterhours (Drame)",
           "media_type": "Série",
-          "character": "Nadia, directrice commerciale",
-          "grammar_notion": "Present perfect + « yet » (pression douce sur un retard)",
-          "highlighted_phrase": "Have you had a chance",
-          "context": "Vendredi après-midi, Nadia croise un collègue à la machine à café au sujet d'un contrat bloqué depuis trois jours.",
-          "quote": "Have you had a chance to look at the contract yet? Legal has been waiting since Tuesday.",
-          "literal_meaning": "As-tu déjà eu l'occasion de regarder le contrat ? Le juridique attend depuis mardi.",
-          "real_subtext": "Tu es en retard et tu bloques tout le monde : occupe-toi de ce contrat aujourd'hui.",
-          "rule_explanation": "Le present perfect avec « yet » relie une action non faite au présent. La formule « Have you had a chance to... » offre une porte de sortie polie tout en rappelant l'urgence.",
+          "character": "Maya",
+          "grammar_notion": "« Funny thing is » (le piège qui se referme)",
+          "highlighted_phrase": "Funny thing is",
+          "context": "En pleine dispute, son partenaire jure qu'il n'a jamais donné son accord pour ce voyage. Maya sourit froidement et déverrouille son téléphone.",
+          "quote": "Funny thing is, I still have the text where you agreed to it.",
+          "literal_meaning": "Le truc drôle, c'est que j'ai encore le SMS où tu as dit oui.",
+          "real_subtext": "Tu mens droit dans mes yeux et j'ai la preuve qui t'enterre sous le pouce.",
+          "rule_explanation": "En conflit, « Funny thing is... » n'annonce jamais quelque chose de drôle : c'est la formule qui introduit le fait ou la preuve qui va coincer l'autre.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Pourquoi Nadia utilise-t-elle « Have you had a chance... yet? » ?",
+              "prompt": "En pleine dispute, ton interlocuteur commence par « Funny thing is... ». À quoi dois-tu t'attendre ?",
               "options": [
-                "Pour relancer poliment un retard qui bloque le travail en cours",
-                "Pour savoir si le contrat avait été signé l'année précédente",
-                "Pour proposer de confier le dossier à quelqu'un d'autre"
+                "Une blague pour détendre l'atmosphère",
+                "Un contre-argument sec ou une preuve qui va te coincer",
+                "Une anecdote hors sujet pour changer de conversation"
               ],
-              "answer_index": 0,
-              "explanation": "C'est la formule standard de relance pro : polie sur la forme, ferme sur le rappel du délai (« since Tuesday »)."
+              "answer_index": 1,
+              "explanation": "« Funny thing is » sert à poser calmement une contradiction imparable."
             }
           ]
         },
         {
-          "id": "d3-used-to-contrast",
+          "id": "d3-keep-telling-yourself",
           "cefr_level": "B1",
           "level_label": "Mécanique",
-          "theme": "Conflit",
-          "media_title": "Ligne Rouge (thriller politique)",
+          "theme": "Sarcasme",
+          "media_title": "Last Call (Comédie dramatique)",
+          "media_type": "Série",
+          "character": "Sam",
+          "grammar_notion": "« Keep + V-ing » + « Sure » sarcastique (déni)",
+          "highlighted_phrase": "keep telling yourself",
+          "context": "Au bar, son ami jure pour la troisième fois qu'il a totalement tourné la page, tout en vérifiant les stories de son ex toutes les deux minutes.",
+          "quote": "Sure, keep telling yourself that if it helps you sleep at night.",
+          "literal_meaning": "Bien sûr, continue de te dire ça si ça t'aide à dormir la nuit.",
+          "real_subtext": "Tu es en plein déni, tu te mens à toi-même et personne ici n'est dupe.",
+          "rule_explanation": "« Keep + V-ing » marque la répétition obstinée. Associé à « telling yourself » et à un « Sure » blasé, il pointe quelqu'un qui essaie de se convaincre d'un mensonge.",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Que renvoie vraiment « keep telling yourself that » à la figure de son ami ?",
+              "options": [
+                "Un encouragement pour renforcer sa confiance en lui",
+                "Le constat ironique qu'il est en plein déni et s'auto-persuade",
+                "Un conseil pour arrêter de penser à son ex avant de dormir"
+              ],
+              "answer_index": 1,
+              "explanation": "L'ajout « if it helps you sleep at night » enfonce le clou : tu te racontes une histoire rassurante qui est fausse."
+            }
+          ]
+        },
+        {
+          "id": "d3-read-the-room",
+          "cefr_level": "B2",
+          "level_label": "Nuance",
+          "theme": "Quotidien",
+          "media_title": "Table 9 (Comédie noire)",
           "media_type": "Film",
-          "character": "Marcus",
-          "grammar_notion": "« Used to » pour marquer une rupture de confiance",
-          "highlighted_phrase": "used to tell",
-          "context": "Marcus confronte son ancien associé qui lui répond désormais par des phrases vagues et préparées.",
-          "quote": "You used to tell me the truth before the lawyers got involved.",
-          "literal_meaning": "Tu avais l'habitude de me dire la vérité avant que les avocats ne s'en mêlent.",
-          "real_subtext": "Aujourd'hui tu me mens, et notre relation de confiance est cassée.",
-          "rule_explanation": "« Used to + base verbale » décrit un état ou une habitude passée qui n'existe plus aujourd'hui. Son poids émotionnel vient de ce contraste implicite avec le présent.",
+          "character": "Sofia",
+          "grammar_notion": "Idiomes sociaux : « read the room » & « victory lap »",
+          "highlighted_phrase": "Read the room",
+          "context": "À un dîner tendu juste après une annonce de licenciements, Alex continue de se vanter bruyamment de son nouveau bonus. Sofia lui glisse deux mots à voix basse.",
+          "quote": "Read the room, Alex. Nobody here is in the mood for your victory lap.",
+          "literal_meaning": "Lis la pièce, Alex. Personne ici n'est d'humeur pour ton tour d'honneur.",
+          "real_subtext": "Tais-toi, tu es totalement à côté de la plaque et tu mets tout le monde mal à l'aise.",
+          "rule_explanation": "« Read the room » signifie capter l'ambiance et les émotions d'un groupe avant de parler. « Victory lap » (tour d'honneur) désigne ironiquement quelqu'un qui exhibe son succès au mauvais moment.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Qu'est-ce que « used to tell » implique obligatoirement sur le présent ?",
+              "prompt": "Si on te glisse « Read the room » à voix basse en soirée, quel est le vrai message ?",
               "options": [
-                "Qu'il lui dit encore la vérité la plupart du temps",
-                "Que c'est terminé : il ne lui dit plus la vérité aujourd'hui",
-                "Qu'il ne parlait autrefois qu'en présence de ses avocats"
+                "Regarde qui est dans la pièce, ton patron vient d'arriver",
+                "Capte l'ambiance autour de toi : ton comportement est déplacé en ce moment",
+                "Parle plus fort, personne n'arrive à suivre ton histoire"
               ],
               "answer_index": 1,
-              "explanation": "« Used to » marque toujours une rupture nette entre un avant et un maintenant."
+              "explanation": "« Read the room » est un avertissement social immédiat : tu es en train de faire un gros hors-sujet émotionnel."
             }
           ]
         },
         {
-          "id": "d3-second-conditional-warning",
+          "id": "d3-dont-flatter-yourself",
           "cefr_level": "B2",
           "level_label": "Nuance",
-          "theme": "Négociation",
-          "media_title": "Quartier Nord (drame policier)",
+          "theme": "Conflit",
+          "media_title": "Corner Office (Drame juridique)",
           "media_type": "Série",
-          "character": "Arthur",
-          "grammar_notion": "Conditionnel 2 (« If I were you, I wouldn't ») en mise en garde",
-          "highlighted_phrase": "If I were you, I wouldn't",
-          "context": "Avant une négociation délicate, Arthur retient son collègue par le bras dans le couloir en baissant la voix.",
-          "quote": "If I were you, I wouldn't walk into that meeting without a backup plan.",
-          "literal_meaning": "Si j'étais toi, je n'entrerais pas dans cette réunion sans plan de secours.",
-          "real_subtext": "On est en train de te tendre un piège : prépare une sortie avant d'ouvrir cette porte.",
-          "rule_explanation": "Le conditionnel 2 avec « were » (plus formel et appuyé que « was ») suivi de « wouldn't » dépasse souvent le simple conseil amical pour devenir un avertissement pressant.",
+          "character": "Hannah, associée",
+          "grammar_notion": "« Don't flatter yourself » + « cross one's mind »",
+          "highlighted_phrase": "Don't flatter yourself",
+          "context": "Un rival accuse Hannah d'avoir orchestré son changement de service par vengeance personnelle. Elle laisse échapper un rire bref.",
+          "quote": "Don't flatter yourself—you didn't even cross my mind when I signed that.",
+          "literal_meaning": "Ne te flatte pas — tu ne m'as même pas traversé l'esprit quand j'ai signé ça.",
+          "real_subtext": "Tu te crois important, mais tu n'existes même pas sur mon radar.",
+          "rule_explanation": "« Don't flatter yourself » frappe directement l'ego (« ne te prends pas pour le centre du monde »). « Didn't even cross my mind » achève la réplique par l'indifférence totale.",
           "youtube_id": null,
           "start_sec": null,
           "end_sec": null,
           "questions": [
             {
-              "prompt": "Quelle est la nuance exacte de cette phrase dans ce contexte ?",
+              "prompt": "En quoi « Don't flatter yourself » pique-t-il plus fort qu'un simple « It's not about you » ?",
               "options": [
-                "Une réflexion purement théorique sans enjeu immédiat",
-                "Une mise en garde sérieuse face à un risque imminent en réunion",
-                "Un regret sur une négociation déjà perdue"
-              ],
-              "answer_index": 1,
-              "explanation": "Prononcé à voix basse juste avant d'entrer, « If I were you, I wouldn't » signale un danger concret."
-            }
-          ]
-        },
-        {
-          "id": "d3-litotes-not-ideal",
-          "cefr_level": "B2",
-          "level_label": "Nuance",
-          "theme": "Bureau",
-          "media_title": "Le Conseil (drame corporate)",
-          "media_type": "Série",
-          "character": "Eleanor, PDG",
-          "grammar_notion": "Litote corporate (« not exactly ideal »)",
-          "highlighted_phrase": "not exactly ideal",
-          "context": "On vient d'annoncer à la PDG la perte du plus gros client de l'entreprise juste avant le passage des auditeurs.",
-          "quote": "Losing our largest account two weeks before the audit is not exactly ideal.",
-          "literal_meaning": "Perdre notre plus gros compte deux semaines avant l'audit n'est pas exactement idéal.",
-          "real_subtext": "C'est une catastrophe absolue et quelqu'un va devoir rendre des comptes.",
-          "rule_explanation": "L'understatement (litote) consiste à dire beaucoup moins que la réalité (« not exactly ideal » pour un désastre). En anglais britannique ou corporate, ce calme glacial amplifie la gravité.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Comment un anglophone comprend-il « not exactly ideal » prononcé froidement par une PDG ?",
-              "options": [
-                "C'est un petit contretemps facile à compenser",
-                "C'est une crise majeure, formulée avec une froideur glaçante",
-                "Elle préfère attendre la fin de l'audit avant de juger"
-              ],
-              "answer_index": 1,
-              "explanation": "L'adverbe « exactly » renforce l'ironie froide de la litote : plus le ton est calme, plus la situation est grave."
-            }
-          ]
-        },
-        {
-          "id": "d3-inversion-had-i-known",
-          "cefr_level": "C1",
-          "level_label": "Réplique",
-          "theme": "Négociation",
-          "media_title": "Cabinet & Pouvoir (drame juridique)",
-          "media_type": "Série",
-          "character": "Elena, associée",
-          "grammar_notion": "Inversion conditionnelle formelle (« Had I known »)",
-          "highlighted_phrase": "Had I known",
-          "context": "Elena découvre que son partenaire a discuté en secret d'une fusion avec un cabinet concurrent.",
-          "quote": "Had I known you were negotiating behind my back, we wouldn't be having this conversation.",
-          "literal_meaning": "Si j'avais su que tu négociais dans mon dos, nous ne serions pas en train d'avoir cette conversation.",
-          "real_subtext": "Si je l'avais appris plus tôt, je t'aurais déjà viré sans même te laisser t'expliquer.",
-          "rule_explanation": "Supprimer « if » et inverser l'auxiliaire (« Had I known » au lieu de « If I had known ») élève immédiatement le registre. C'est une tournure de pouvoir, froide et tranchante.",
-          "youtube_id": null,
-          "start_sec": null,
-          "end_sec": null,
-          "questions": [
-            {
-              "prompt": "Quel effet produit « Had I known » par rapport à « If I had known » ?",
-              "options": [
-                "Il rend la remarque plus hésitante et conciliante",
-                "Il élève le registre pour rendre l'ultimatum plus solennel et tranchant",
-                "Il transforme la phrase en question ouverte"
-              ],
-              "answer_index": 1,
-              "explanation": "L'inversion conditionnelle (conditionnel mixte 3 → 2 ici) donne un poids dramatique et autoritaire à la réplique."
-            },
-            {
-              "prompt": "Que sous-entend « we wouldn't be having this conversation » ?",
-              "options": [
-                "Je t'aurais déjà écarté sans même t'accorder le droit de te défendre",
-                "Nous aurions déjà signé la fusion ensemble",
-                "Je préfère reporter ce sujet à la semaine prochaine"
+                "Il attaque directement l'ego en sous-entendant que l'autre se surestime",
+                "Il avoue à demi-mot qu'elle l'admire en secret",
+                "Il indique qu'elle a signé le document sans le lire"
               ],
               "answer_index": 0,
-              "explanation": "La menace implicite est que la simple existence de cette discussion est déjà une faveur accordée."
+              "explanation": "L'expression réduit son rival au rang de personne prétentieuse qui s'invente une importance qu'elle n'a pas."
+            },
+            {
+              "prompt": "Que traduit exactement « you didn't even cross my mind » ?",
+              "options": [
+                "Elle a longuement hésité avant d'écarter son nom",
+                "Elle n'a même pas pensé à lui une seule fraction de seconde",
+                "Elle refuse de lui révéler ce qu'elle pense de lui"
+              ],
+              "answer_index": 1,
+              "explanation": "« Cross someone's mind » désigne une pensée même fugitive : avec « didn't even », c'est le néant absolu."
+            }
+          ]
+        },
+        {
+          "id": "d3-far-be-it-from-me",
+          "cefr_level": "C1",
+          "level_label": "Réplique",
+          "theme": "Bureau",
+          "media_title": "Boardroom (Satire corporate)",
+          "media_type": "Série",
+          "character": "Diane, directrice financière",
+          "grammar_notion": "Fausse modestie assassine (« Far be it from me to... »)",
+          "highlighted_phrase": "Far be it from me",
+          "context": "Le nouveau directeur déroule une stratégie coûteuse que toute la salle sait bancale. Diane pose son stylo avec un calme olympien.",
+          "quote": "Far be it from me to question your genius, but who exactly is paying for this?",
+          "literal_meaning": "Loin de moi l'idée de remettre en question ton génie, mais qui exactement paie pour ça ?",
+          "real_subtext": "Ton plan est absurde et tu n'as même pas pensé au budget — je te démonte devant tout le monde avec le sourire.",
+          "rule_explanation": "« Far be it from me to + verbe » est un bouclier sarcastique classique : on prétend s'effacer humblement juste avant de porter un coup chirurgical après le « but ».",
+          "youtube_id": null,
+          "start_sec": null,
+          "end_sec": null,
+          "questions": [
+            {
+              "prompt": "Quand un anglophone ouvre sa phrase par « Far be it from me to... », que s'apprête-t-il à faire ?",
+              "options": [
+                "Se retirer humblement du débat par respect pour l'expert",
+                "Faire exactement la critique qu'il prétend vouloir éviter, en mode sarcastique",
+                "Approuver le plan tout en demandant un délai supplémentaire"
+              ],
+              "answer_index": 1,
+              "explanation": "C'est une formule de fausse humilité : elle sert presque toujours à annoncer une objection cinglante."
+            },
+            {
+              "prompt": "Quel effet produit « your genius » juste avant la question finale ?",
+              "options": [
+                "L'excès de flatterie met en lumière l'absurdité d'un oubli financier basique",
+                "Il rappelle que le directeur a déjà réussi un projet similaire",
+                "Il cherche à détendre l'atmosphère avant de valider le budget"
+              ],
+              "answer_index": 0,
+              "explanation": "L'écart entre le compliment hyperbolique (« genius ») et la question terre-à-terre (« who is paying? ») ridiculise le plan sans élever la voix."
             }
           ]
         }
